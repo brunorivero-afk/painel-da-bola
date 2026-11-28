@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "28/11/2026 14:19",
+  "atualizado_em": "28/11/2026 20:16",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,16 +1131,6 @@
     {
       "sport": "volei",
       "date": "2026-11-28",
-      "time": "15:40",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Montes Claros x Monte Carmelo",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-11-28",
       "time": "18:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Guarulhos x Campinas",
@@ -1162,31 +1152,31 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 28.1,
+      "temp_max": 26.1,
       "temp_min": 20.6,
-      "chance_chuva": 77,
-      "condicao": "Pancadas de chuva"
-    },
-    {
-      "cidade": "Araruama",
-      "temp_max": 26.7,
-      "temp_min": 19.8,
       "chance_chuva": 97,
       "condicao": "Pancadas de chuva"
     },
     {
+      "cidade": "Araruama",
+      "temp_max": 26.2,
+      "temp_min": 19.8,
+      "chance_chuva": 97,
+      "condicao": "Pancadas de chuva fortes"
+    },
+    {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 23.8,
+      "temp_max": 23.7,
       "temp_min": 15.4,
       "chance_chuva": 100,
-      "condicao": "Trovoada"
+      "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 26.7,
+      "temp_max": 25.6,
       "temp_min": 15.5,
       "chance_chuva": 100,
-      "condicao": "Trovoada"
+      "condicao": "Pancadas de chuva"
     }
   ],
   "noticias": [
@@ -1218,6 +1208,7 @@
   ],
   "avisos": [
     "Falha ao buscar futebol na TV: Nenhum jogo de futebol encontrado no HTML (o site pode ter mudado de layout).",
-    "Futebol: mantendo dados do último sucesso."
+    "Futebol: mantendo dados do último sucesso.",
+    "Falha ao buscar notícias do Fluminense: Response status code does not indicate success: 429 (Too Many Requests)."
   ]
 }
