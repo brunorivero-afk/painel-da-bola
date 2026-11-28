@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "28/11/2026 05:49",
+  "atualizado_em": "28/11/2026 14:19",
   "jogos": [
     {
       "sport": "futebol",
@@ -1162,43 +1162,48 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 26.4,
-      "temp_min": 20.5,
-      "chance_chuva": 96,
+      "temp_max": 28.1,
+      "temp_min": 20.6,
+      "chance_chuva": 77,
       "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 25.4,
-      "temp_min": 20.7,
-      "chance_chuva": 86,
-      "condicao": "Garoa forte"
+      "temp_max": 26.7,
+      "temp_min": 19.8,
+      "chance_chuva": 97,
+      "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 23.1,
-      "temp_min": 15.6,
-      "chance_chuva": 98,
-      "condicao": "Pancadas de chuva"
+      "temp_max": 23.8,
+      "temp_min": 15.4,
+      "chance_chuva": 100,
+      "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 23.7,
-      "temp_min": 15.2,
-      "chance_chuva": 98,
-      "condicao": "Pancadas de chuva"
+      "temp_max": 26.7,
+      "temp_min": 15.5,
+      "chance_chuva": 100,
+      "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Cruzeiro vence o Fluminense no Maracanã e garante terceiro lugar do Brasileirão - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXBua0lrU0ZlZFJ1V2c0c20xVXNlSlRUb184d3dSZmJOTGhVMTZTOXFzU2U3T1lsbW1rbks3clpkdFVnYXJmc096c2F6S0pscndabm04UVFRaEpEX1hRTUZ4RjN1SElhMFFlTVdvYjFhNDlXS09aUnhfQy1Zb2dxZkhYVkRaeWdfajR5cG5qTUZUbXc5Sm5tQ3h3RlFRVmU0ZFc4aHh3?oc=5",
-      "data": "27/11 22:05"
+      "titulo": "Fluminense x Cruzeiro: onde assistir ao vivo, horário e escalações - ge",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOemxGVHVTY09wVlFMQUZxNl84a3hIVHRlQjlpVU5xbi1UQ2ZlUERsRUhGeU5PT1dSckh5bDlxOHdoTmFMS0NkRktqVDhfVmo5RG8zQVF6WFBfZm1CVnd3MjdyU0tXUnMzVWxJRk5HWG43OUQ0WEVVcnJDWHFaVWVYNXRqQ3FFUU54eGNJZThwZk9nTW9jdDhWUHlULXBrRUxyaUlFcE52czQweXZIUnZ6UEVIRXptUWZicXhNNVNHc1hTclVBSTZoYU43MjRYMnhZS0VNVUZreFrSAecBQVVfeXFMT3Q0Z2o0NE9NQ0lnTGRUSkpYamVJQk5XSEM4TDdsVDBjbzlGTnlMNXhFbDk2Nm4wdTZTMXZGT3lDdldHRzhreW5WeExvUFdMWmRyaDE3WnoyV0Yta29ZMkdsM3JQQUtWX1VfSkE0cXNMZ2ttQmJkNFgtV2s5M0xnQ0pSXzNocFRhM2tUX1I3N3dLZWNsLXJmUVJsXzVBMjdfbkx2ZndXUGdKT01UWW8wakYxMGZlb2hYcndFNllnU3Bud0gxYmJZVEVnNEc0RVRVX2ZzdVhtQXdaZmpBLU9tRnNobXFwN24w?oc=5",
+      "data": "27/11 06:00"
     },
     {
-      "titulo": "Ganso recusa primeira proposta do Fluminense, e renovação fica distante - ge",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaVVhVWU0N2tUUUNmSGtpbE9tUmJEZnhGOTFEdzRIYW1Wc2E3TUlQSTRzbnU4cFV2andyLW03d0IwcktEVXBBRldud1JLS2R0ejNKbzVDZFJQMFlUd2x2bmVXaFMxeEdNcUtaYWpiajNESk82STM2LUVxWkdXblFPS0xwdkFkNEJUTDA4eF9EZzlXdzdDQXc0SlpCMHU3aVZ5VGFlaHVMYXZBUXVReU92djdsYjczZUM5cTQ0S2MzLTJYYWZ3TkFvLVBUekt1cnRXT1hnZWRaNjDSAecBQVVfeXFMTlF5SkZsVGJpNFNVRnBvcGNEZ01kZUJpS1p5LXdZSlhaeFEwOFZXZGdOek9fU3h0eW1yYWQwMkpQRmotV3cxUDh1VUJqNTgyTkJyZFhqeU4zNFFpeUxORlhRNDlaOGd0VFJlSkJSZnZjbHZPV3RCOXlISUJENm5jdG5HMHFSaGdoSktiallMUWoxZUZnSDUzeHM2NWVoSlozZnRuRWViSDVZM2ZONGVQTVAyVURKWXhsQ19CNEFkX3VPV2hpdExNODdjS0tBTmJmcnBYd2lsNU94X0oyRlRBUkFkeUxjMFBz?oc=5",
-      "data": "28/11 07:00"
+      "titulo": "Fluminense sai atrás na final da Copa Rio Sub-15 - www.fluminense.com.br",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTGVuLWpqVTBtaHhWc1V0RklSbmtnSEFEWjZyT0xUQjRkUmFUNm1oQkNjQ3BPUHNqc3lSSWI4TGp4V3pmYkd5LVZsOFVLM181MWRCZU5vZnUteF82V2J5d0xzcjdCUE9JNXBWd2JBVFFsTFZIV25zdFQ5OEZmX2lVZkw2Z3JJVmhrVkNYMXBmRQ?oc=5",
+      "data": "28/11 16:00"
+    },
+    {
+      "titulo": "Sob erros e vaias, Hulk chega ao fundo do poço no Fluminense - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUUUyeE5udE43dDZjX1pJVVFUTHZIOXZiNUdUTm9ieW92bW1oZlNNQzlRbDFGRV9YeFpFZGgyMkVjMjJJYWVISW42bkpvdzZ5X1NnejFOYkVobDl6aGJEYkh4NUQ1V01fRU50MndkSkpUeHBEUUxfTFljM0JsM1BROWZCT2JiYVl4NEp0Zi1vb2p2X2JWVGdmckh2TGxLbS1SVURELVc0QXBlbXFaSjJKSkdEWXl3VTdwQUlxdGFB?oc=5",
+      "data": "28/11 13:00"
     },
     {
       "titulo": "Fluminense anuncia renovação de Thiago Silva: 'Vocês pediram e eu fico' - UOL",
@@ -1206,14 +1211,9 @@ window.PAINEL_DATA = {
       "data": "27/11 22:21"
     },
     {
-      "titulo": "Hulk critica torcedores do Fluminense: 'Nunca vi isso na minha vida' - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa3RmdjJUaTVLbVJMc19XXzBaN2FKS0owRTdYV2lMNnkxa1hoMDVmWUc2dXJBckhzTlViZGk4bFRLbHJTWk1ET1NMSU43NnZaUmJGcFRvVHpfY2dLbHFBb3FyY1NjUnlxNU5CTUZuZVl4ZUxrX2t4LVZfaUpCeWhLMjBiWXNmNnAwSGE0QjVyWjZ1enl1REZmT0VTSUN2SUhvbDVjaDNFVkFOMXc0VmZCTUJzc0FPVTdwV2c?oc=5",
-      "data": "28/11 01:23"
-    },
-    {
-      "titulo": "Fluminense abre caminho para possível saída de Kevin Serna - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOUJmTEhCRHY2dzJDb0JEZkNrajVYcVI4OUttMk5BVm1Rc1ExZndXc05Ldzk5NGZuLWxEUlhpdUs5SEJJZWF4UEIxZlZaZU5kbkZ0b05FT3lKdG03MWRzRjQtOWI4Y1NUZlhTb09UM0tkTUM4VDRnSVRONzQ1WkZwdmh2RlJvaGNYc2Ruc2RGVUdwZC16Y0ZUUm5pVW1DTWd6ODl1RGJXbDI1MWJfME5IOEhvMXRCdE5jRkZfN0pNZ09nVXNlU3M2VTBKSVlrdG84TUppX2dzdElQMVhOVkRNREswMA?oc=5",
-      "data": "27/11 21:48"
+      "titulo": "Fluminense anuncia renovação de Cano para garantir \"despedida à altura\" - CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYjdqYk56X1ZLbXNtZDdYVnNYdjZTYS15SGxEOFFNRW5XeFZBVzRadmpSeEs2NUpTUV9LYVRMOTZIMWluZnJFMUxNd05KMHZscHJTWDRaVkY2R25CUUxJMWk1ZURISkZsTUI3c2tYQk9DbTNHalBGTkR4c0l1cVVfZUc1WW9aVFVnejU0dmVDd3RCWFFKa0cydDZHVExQTk4tN01NdkV6RkJJWUlrM051SEhFYUoxZ2xVeUhGVmRTZ0FmOEFZcHc?oc=5",
+      "data": "27/11 23:49"
     }
   ],
   "avisos": [
