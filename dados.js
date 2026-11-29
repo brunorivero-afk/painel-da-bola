@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "28/11/2026 20:16",
+  "atualizado_em": "29/11/2026 02:18",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,17 +1130,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-11-28",
-      "time": "18:00",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Guarulhos x Campinas",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "time": "18:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Fluminense x Pinheiros",
@@ -1152,63 +1142,62 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 26.1,
-      "temp_min": 20.6,
-      "chance_chuva": 97,
+      "temp_max": 25.0,
+      "temp_min": 22.6,
+      "chance_chuva": 94,
       "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 26.2,
-      "temp_min": 19.8,
-      "chance_chuva": 97,
-      "condicao": "Pancadas de chuva fortes"
+      "temp_max": 25.0,
+      "temp_min": 22.8,
+      "chance_chuva": 90,
+      "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 23.7,
-      "temp_min": 15.4,
+      "temp_max": 25.9,
+      "temp_min": 19.1,
       "chance_chuva": 100,
-      "condicao": "Pancadas de chuva"
+      "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 25.6,
-      "temp_min": 15.5,
+      "temp_max": 21.0,
+      "temp_min": 17.7,
       "chance_chuva": 100,
-      "condicao": "Pancadas de chuva"
+      "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Fluminense x Cruzeiro: onde assistir ao vivo, horário e escalações - ge",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOemxGVHVTY09wVlFMQUZxNl84a3hIVHRlQjlpVU5xbi1UQ2ZlUERsRUhGeU5PT1dSckh5bDlxOHdoTmFMS0NkRktqVDhfVmo5RG8zQVF6WFBfZm1CVnd3MjdyU0tXUnMzVWxJRk5HWG43OUQ0WEVVcnJDWHFaVWVYNXRqQ3FFUU54eGNJZThwZk9nTW9jdDhWUHlULXBrRUxyaUlFcE52czQweXZIUnZ6UEVIRXptUWZicXhNNVNHc1hTclVBSTZoYU43MjRYMnhZS0VNVUZreFrSAecBQVVfeXFMT3Q0Z2o0NE9NQ0lnTGRUSkpYamVJQk5XSEM4TDdsVDBjbzlGTnlMNXhFbDk2Nm4wdTZTMXZGT3lDdldHRzhreW5WeExvUFdMWmRyaDE3WnoyV0Yta29ZMkdsM3JQQUtWX1VfSkE0cXNMZ2ttQmJkNFgtV2s5M0xnQ0pSXzNocFRhM2tUX1I3N3dLZWNsLXJmUVJsXzVBMjdfbkx2ZndXUGdKT01UWW8wakYxMGZlb2hYcndFNllnU3Bud0gxYmJZVEVnNEc0RVRVX2ZzdVhtQXdaZmpBLU9tRnNobXFwN24w?oc=5",
-      "data": "27/11 06:00"
+      "titulo": "Fluminense 0 x 1 Cruzeiro | Campeonato Brasileiro: melhores momentos - ge",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDlVYjBwMTQzeWlBT1BqYXJvSjZKbXdqTFNPeFFfWnE2dG5TcDJrVkp4cGpSYXZoY2h4eUZabHhoYkRBakFNdmlJZWFUdTRHVDNpZTNqQmpHNTdicU5FQXZuTF9EQXhUcTNfRnRaeFZwOVM4MmFtZ2pXcWxkWk9oaElZYmViLVEzVXVDRWdNY21tcmt2TDNRbQ?oc=5",
+      "data": "28/11 02:24"
     },
     {
-      "titulo": "Fluminense sai atrás na final da Copa Rio Sub-15 - www.fluminense.com.br",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTGVuLWpqVTBtaHhWc1V0RklSbmtnSEFEWjZyT0xUQjRkUmFUNm1oQkNjQ3BPUHNqc3lSSWI4TGp4V3pmYkd5LVZsOFVLM181MWRCZU5vZnUteF82V2J5d0xzcjdCUE9JNXBWd2JBVFFsTFZIV25zdFQ5OEZmX2lVZkw2Z3JJVmhrVkNYMXBmRQ?oc=5",
-      "data": "28/11 16:00"
+      "titulo": "Fluminense garante vaga direta na fase de grupos da Conmebol Libertadores 2027 - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa28tUTRVYzVueWV0NXpoN19SMnZHRlJ5dllJb0RudkxmYXE4a21DVFJvc3h0SEVPT2dUVkVWMTFGbVNQMjkteVBPcEk4eTlKYm54V0o0T1NqR2lyU0pzbkY2X3Niem45dUg4T0xBb0ZSZ2R0OTZuS3VuN1dUdENtWkNwdmdRUEpCVlhQN1dLdk9xLVdzVnEtMF9iZUdXOVpsWTRuc29OUmRKRWFXY2JRNjJrbTdSSlU?oc=5",
+      "data": "28/11 23:03"
     },
     {
-      "titulo": "Sob erros e vaias, Hulk chega ao fundo do poço no Fluminense - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUUUyeE5udE43dDZjX1pJVVFUTHZIOXZiNUdUTm9ieW92bW1oZlNNQzlRbDFGRV9YeFpFZGgyMkVjMjJJYWVISW42bkpvdzZ5X1NnejFOYkVobDl6aGJEYkh4NUQ1V01fRU50MndkSkpUeHBEUUxfTFljM0JsM1BROWZCT2JiYVl4NEp0Zi1vb2p2X2JWVGdmckh2TGxLbS1SVURELVc0QXBlbXFaSjJKSkdEWXl3VTdwQUlxdGFB?oc=5",
-      "data": "28/11 13:00"
+      "titulo": "Fluminense garante vaga na fase de grupos da Libertadores 2027 - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbzRpRTJTa2pjZ0RFSTdnMnRHUkVXR09iS1BIVUswUEhDb3cySF9KUXp3TFNrb0drWUlGeGRFRzc2by1VZ2pSc0FtMkg0NmRpbTFCR3ZVS1I5UmcxcHozOXVZaTVmT25VdERnem1BZnZpTG1fa1R4THBTZ0xSLXptM2paR1hOTW5BYmNTVVFjcHI3SnU3OUxkQ09mel84UmF2TVRTejZqSzBhNkxtVkwtbVpsUzJCbTBXaHc?oc=5",
+      "data": "28/11 22:34"
     },
     {
-      "titulo": "Fluminense anuncia renovação de Thiago Silva: 'Vocês pediram e eu fico' - UOL",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNalRxeE5pRnM0UEVvS1pLNUlxX1hQal9YQlFmSWlPeTdfYTVPaklPa2I1UzJyLW9Sc2xVSXo3aFhDRVg3ZGI1aEVMZHJjN3ZKcWZTUVJiVmVURHJKTzFxUlZYNmdGcmZXZTZON2ZJbFJyZUZBT2FvSXBMUVNsVjNtRlBYb1BlOVpIWG04T3JKV3kyY1pqZmsxVHotaXdJN2FKVzhOcy1nNV9mcjhRUzNmR053N2RaMUFNVzhkREVYbjJMbXJLM01JOEcxb0tSWmxLZU5XTFJWVQ?oc=5",
-      "data": "27/11 22:21"
+      "titulo": "Fluminense pode garantir vaga na fase de grupos da Libertadores contra o Cruzeiro; veja cenários - ge",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUFp2RUpmR0RBN3oxT2lKNTc4T3pkTktDMDNVck5iTHNBaTd4Q25ZS1ZxQ291SXh1bUR1VkxNbEo1U3RYSW5XUE9BRm10MnBIcmoxQTFlbHhORjAtU21TNFhUdUZpZDhsdXFsRXVJWmgzc0dTYnMzWXpEeHg4d3BfcTNQLVBxNTU3Q2lVc3pnT0gxd0Ztc3pFYVpRQXB4dldWUVJqVjk5YVp0eUViOXhPQzdMOUFCMVBHRWRCdmJpNjNPVUJUbU9DcmJXSGhCSjRsVjVWR2VCLS02NXZQSzNmSmx1LVVPZ29RU2FmSktPNUk1U2FsSTEzRENn0gGIAkFVX3lxTE11X3g3elJDS2JTSEotQnVwZHU1Wjl2NGdweVFIVUw1S19xTng0d1dFaXpKTGw4Wk9reFZHcEdBa2FVeXRsMzRSdGY4dkZaQ09NTWtNT3I5b3gxeHNRVWhXYXpLVU9jdmpZc081X2tJVTU2NVdHY1dSLXBjb3EzWV9OMDdVSE14eFAtNThjWkFiUldQWkFiWEtzTnBpRWZSX29Hb3RZckVqTk0zcnFsSWI0MnZEWHMxTHpFY3pvX0JCNnNpU044M2VIMjZ4aTlWdkNMUWhHQTVwYVhGSldjYW9OWko0R05aYVVzSUpWNktQcGpabk1iQlhPakQzN29CWUota25tZ1pqNA?oc=5",
+      "data": "27/11 14:00"
     },
     {
-      "titulo": "Fluminense anuncia renovação de Cano para garantir \"despedida à altura\" - CNN Brasil",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYjdqYk56X1ZLbXNtZDdYVnNYdjZTYS15SGxEOFFNRW5XeFZBVzRadmpSeEs2NUpTUV9LYVRMOTZIMWluZnJFMUxNd05KMHZscHJTWDRaVkY2R25CUUxJMWk1ZURISkZsTUI3c2tYQk9DbTNHalBGTkR4c0l1cVVfZUc1WW9aVFVnejU0dmVDd3RCWFFKa0cydDZHVExQTk4tN01NdkV6RkJJWUlrM051SEhFYUoxZ2xVeUhGVmRTZ0FmOEFZcHc?oc=5",
-      "data": "27/11 23:49"
+      "titulo": "Ganso recusa primeira proposta do Fluminense, e renovação fica distante - ge",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaVVhVWU0N2tUUUNmSGtpbE9tUmJEZnhGOTFEdzRIYW1Wc2E3TUlQSTRzbnU4cFV2andyLW03d0IwcktEVXBBRldud1JLS2R0ejNKbzVDZFJQMFlUd2x2bmVXaFMxeEdNcUtaYWpiajNESk82STM2LUVxWkdXblFPS0xwdkFkNEJUTDA4eF9EZzlXdzdDQXc0SlpCMHU3aVZ5VGFlaHVMYXZBUXVReU92djdsYjczZUM5cTQ0S2MzLTJYYWZ3TkFvLVBUekt1cnRXT1hnZWRaNjDSAecBQVVfeXFMTlF5SkZsVGJpNFNVRnBvcGNEZ01kZUJpS1p5LXdZSlhaeFEwOFZXZGdOek9fU3h0eW1yYWQwMkpQRmotV3cxUDh1VUJqNTgyTkJyZFhqeU4zNFFpeUxORlhRNDlaOGd0VFJlSkJSZnZjbHZPV3RCOXlISUJENm5jdG5HMHFSaGdoSktiallMUWoxZUZnSDUzeHM2NWVoSlozZnRuRWViSDVZM2ZONGVQTVAyVURKWXhsQ19CNEFkX3VPV2hpdExNODdjS0tBTmJmcnBYd2lsNU94X0oyRlRBUkFkeUxjMFBz?oc=5",
+      "data": "28/11 07:00"
     }
   ],
   "avisos": [
     "Falha ao buscar futebol na TV: Nenhum jogo de futebol encontrado no HTML (o site pode ter mudado de layout).",
-    "Futebol: mantendo dados do último sucesso.",
-    "Falha ao buscar notícias do Fluminense: Response status code does not indicate success: 429 (Too Many Requests)."
+    "Futebol: mantendo dados do último sucesso."
   ]
 };
