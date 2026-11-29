@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "29/11/2026 11:57",
+  "atualizado_em": "29/11/2026 19:01",
   "jogos": [
     {
       "sport": "futebol",
@@ -1252,38 +1252,38 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 25.7,
+      "temp_max": 25.4,
       "temp_min": 22.3,
       "chance_chuva": 100,
       "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 25.5,
+      "temp_max": 25.1,
       "temp_min": 22.2,
       "chance_chuva": 100,
       "condicao": "Pancadas de chuva fortes"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 26.2,
+      "temp_max": 25.4,
       "temp_min": 19.2,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 21.1,
-      "temp_min": 17.1,
+      "temp_max": 21.0,
+      "temp_min": 17.2,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Fluminense prioriza vendas para 2027, mas busca renovar com os ídolos Thiago Silva, Cano e Ganso; entenda cada caso - O GLOBO",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNQWZBRFY3X2dZT3RTcEVDLWRFcFN0OVhaaG5PWUZCd3IyZ3hsQm4xWEVKV3UzaGMyM1JPVnB5cDZSRUdSM3JTd1hzS1VaZXI4YmlkZm5GUHpNM2o5NmtfY0ZMMDVrSGUtU0E1OFFkVzl6UGVtY2k0MWZWdnJWZUF3dlE0RFF4SlljbFo4cjk3U21tUzY5WlcxRk9zbXF4VFRSeXRLM1NOTTdwS0MzcHdISEVkWllCZWZEZ2QyY1hXVjVLakhVWW5RMzJzTnNJWU9FbG9ESE1DQm44dVJVbUNLNVdKUEZ4SUpyWnI4Mi16RjhZZ2E5R0VxbUZvRFdYVWJUdGxBYTUzdXI5NXY5NnpueGdIUmd2SEYxS2fSAagCQVVfeXFMT0RLUEs0cHBqLXFUcDM2UHc2NTU4b0syZzUxeGJHcUdaMTdxUUFvWU9QVFY5QUlSeW9lOHZ3QVNhbnQxZmxPM2YwdGVUOXJNZnZsRDgxSGRqNUNKRnNnelhjdHZnbFFaTWxCd1ZRR3p1UVBuUHF6YllFYjdpUGc5OGRpT0JoNjZONVNzY0NLbHJ0SkpzMzEzVm5mUm9naWRvTlYzdEN6WklnRGlTQTFDUDNwZTk3UU9zeWk2ZkFBOTYycU1UMVJrSHRmeUpvZW9lcFo1X3BUS2hIYk1CT1UyX0lLUGc1bDZlalc5c2xJQWxGVWNPTXZpRDlURWlRYi12Q0tiRkRmNjI4SUN6Z2tnZUpYVHRSM0piMmJDWVNoS1BhTXpBQXR1eGE?oc=5",
-      "data": "26/11 05:00"
+      "titulo": "Fluminense mantém Ruan Sales e Wesley Natã com Marcão - Futebol Interior",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qaHNER3BQMXk3U2RTUXdsOUxKR2xycFVXOU01ajNtNzFNLWlELTZsVzVDR2NjMXZMZkY5c0dTNzI0NW82dkVySzhPcXR4Y3NEdWRONHFxY05OY202WXJBN3lZR0xHTXZTamwzU25TaFBKRkJ5eWUwOQ?oc=5",
+      "data": "29/11 19:18"
     },
     {
       "titulo": "Fluminense acerta extensão do contrato de Wesley Natã - Fluminense Football Club",
@@ -1291,19 +1291,19 @@ window.PAINEL_DATA = {
       "data": "27/11 19:10"
     },
     {
-      "titulo": "Fluminense mantém Ruan Sales e Wesley Natã no elenco principal durante férias do sub-20 - ge",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWm83TURMN054c3FHdkYzTXNSSWdDcElIMnFFU19YOE91eUVEY2xMOVN5UndVNEpXS2szaFpUXzFLOVlpTXhjelNSczFqLUl2aXIydVh0X3p5NlZaMG1tLVJWS0x2SVptWHRWWnRUakRmNEVxRnEyU0I5clIyTEh2ZEtrUHNwU3A0U3k0WXk4Y25ZVktnV1VxMGl5Z0x5NHRMU3dPZjhMWl9FMVpYN0p2V1lqOXB0Q2oteXZvWlh2NENyM1gwOGRQTkNXYVhYRi0zcDByZjF0Z0VSanJhdHVvdGtJSVBoQWJXZDBDSGtHTdIB_gFBVV95cUxQS1lNd2Z4YkRwYjZDQzhGSTdVZXlRTDlhT1Z1NlZlOXJrSVd4ekE0MU1ZSW1GY1pWdDdNbk9aekRmTjY1REVXa0thUGdnYVQ5ZG1CNVlxelozMUJzcWpFWV9wX2JDZEJPRWx0djIzOGN2am4yVXZVWXIxR0xrOGhZeU9FS3lMUmxKUUlFUGFFajFWdWVXQXIwVHBOT0R2M1VzdlZ4X25MYUlQUVFEaVdES0d0NE1EVjJWaEhycE0wUnU5VjJTOTdQSUlKaE5WMDg2Z2xiVkxBWTZYcExPYzVGejRhTmEyX0puZENFUEVoaUFBWkRyY0lCQ0lEUmhJUQ?oc=5",
-      "data": "29/11 13:00"
+      "titulo": "Fluminense fecha com atacante; Flamengo aceita vender Samuel Lino - www.jornalcruzeiro.com.br",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb3F0OWxjRW1hZ3NEMUFXWjJPYXZ4blBWZnFfMVMtaHNmTVdDUDhoRzFJcEY2ZzZRRDd0M3RqbW9GQUtMZG51OGk1azZPMnFsN1NOUF9JYk5YSlpHU3Z0ZWV5WXlkak1ldlduWUVvaHV4dUtqbzczQXpyX0ZHeDZFVzBiRXVYNjN2Q2FVWXc3NmZfenMzbWl3Vnp4NDFPYWFuckFpQ3pZWG95TlVKanNWZWljeEFMZ3A1c1V2ZXZILTRvNEpIWEdoejNFNXJ0dw?oc=5",
+      "data": "29/11 20:59"
     },
     {
-      "titulo": "Fluminense anuncia extensão de contrato de Wesley Natã - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUmZ4VnpHb2dfNlBYVmtJR1NDYkxFNGltZUIwV1dlUEpsUlNHUVBrTlMydTc5R3Jjd0ZYbHpSN0RPR1Y1RjI2WG9vVklQNHN0bEEwLTN6QzdtRWEyRUg0dW12Y0FVMm11RW84d3lla1pBNzBoNERSX2RoRXVaNnhWSVpVSEtPV2h0ZllRMnh6SHN2dkNJUTFlOFRYZw?oc=5",
-      "data": "27/11 19:20"
+      "titulo": "Fluminense pode fechar o Brasileiro em quarto com um empate - Futebol Interior",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IakZQeGJLWVRub2FuSTJtQ2RYUERNbTdmZElvdWRNWTIweGFpdXg2NEo3azd4c2wyX2pxaEdXU1J5LTlPSEl3TC1NME9WN3FVV0V3OXpYcklYSHFIYnFhTkF3UjRTUHEtTXZRTGk5STNHTVZJeFQ0dGE1QQ?oc=5",
+      "data": "29/11 19:00"
     },
     {
-      "titulo": "Fluminense garante vaga na fase de grupos da Libertadores 2027 - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbzRpRTJTa2pjZ0RFSTdnMnRHUkVXR09iS1BIVUswUEhDb3cySF9KUXp3TFNrb0drWUlGeGRFRzc2by1VZ2pSc0FtMkg0NmRpbTFCR3ZVS1I5UmcxcHozOXVZaTVmT25VdERnem1BZnZpTG1fa1R4THBTZ0xSLXptM2paR1hOTW5BYmNTVVFjcHI3SnU3OUxkQ09mel84UmF2TVRTejZqSzBhNkxtVkwtbVpsUzJCbTBXaHc?oc=5",
-      "data": "28/11 22:34"
+      "titulo": "Vaga na fase de grupos da Libertadores tem impacto direto no Fluminense em 2027; entenda - ge",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQ2R1a3NqTHk3SE5nQW1xVU9ody1vR1IxVjRWRGRKS0VTajE4cTdsVkQwUlB3eXc2X0JCaXVUUFVNTGg0VExKQjZtT3FYMzFxME5DckgydmJPU1Zyek1JN0hqMVZtSmY4b1BiS1JNdnExQjVSOENmZEdOZW9rNjV3UXQtbkgtWk1UektEcHg1R2xiN1VSZ3oxS2xQTUR6ajZiM2JyQlBINHZMNlBMaDhtcXNQYlpsc19hS0ItR09zUkEzM2RQdGZWanVUN3RxT2tMQVZzTEUtYWtxRDVSLWZCWC1JT1huR042NEZqNHdZZ9IB_gFBVV95cUxNd3R0SE1mS3hENFY3RXdkNUFCeHhSeFhZeHZkNk1hdXhVZXNYNFloeXdZWmRZNmJ1WS11VTMyQzNMZjAxaHRSakhyaURaX2ZhVVZiMzFCVmZlVjlxTTVYR2VHMlRjV0EtUVMzSnVSbEdjYXg1b3VIa3NLbDFIUUhMMGpxMjRZVzRtY2NUazF6VmViVlZCaVI4TFdsbE9mR3RySHRoYk5BbTc1VEg1eHVLcVhROFNGUlhIMG9DeXJ3dExOVURKdklpY0JGaGdod0NFeVpvZFI5VVB5VnkzTFpjX3BDeG9FaEhIRFl2NTk4N2llY21KMTZ2N29SNXQ4UQ?oc=5",
+      "data": "29/11 07:00"
     }
   ],
   "avisos": [
