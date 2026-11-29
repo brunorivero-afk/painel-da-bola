@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "29/11/2026 02:18",
+  "atualizado_em": "29/11/2026 11:57",
   "jogos": [
     {
       "sport": "futebol",
@@ -1137,63 +1137,173 @@
       "channels": [
         "SporTV2"
       ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-11-29",
+      "time": "18:10",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Brusque x Londrina",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-11-29",
+      "time": "20:30",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Cruzeiro x SESI-Bauru",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-11-29",
+      "time": "18:10",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Praia Clube x Minas",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-11-29",
+      "time": "20:30",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Goiás x São José",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-11-29",
+      "time": "18:10",
+      "competition": "Vôlei (SporTV2)",
+      "match": "SESC Flamengo x Pinheiros",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-11-29",
+      "time": "20:30",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Montes Claros x Guarulhos",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-11-29",
+      "time": "18:10",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Mackenzie x Brasília",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-11-29",
+      "time": "20:30",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Osasco x Minas",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-11-29",
+      "time": "15:15",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Vôlei de Praia - Itapema-SC",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-11-29",
+      "time": "16:05",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Vôlei de Praia - Itapema-SC",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-11-29",
+      "time": "18:10",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Fluminense x Brusque",
+      "channels": [
+        "SporTV2"
+      ]
     }
   ],
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 25.0,
-      "temp_min": 22.6,
-      "chance_chuva": 94,
+      "temp_max": 25.7,
+      "temp_min": 22.3,
+      "chance_chuva": 100,
       "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 25.0,
-      "temp_min": 22.8,
-      "chance_chuva": 90,
-      "condicao": "Pancadas de chuva"
+      "temp_max": 25.5,
+      "temp_min": 22.2,
+      "chance_chuva": 100,
+      "condicao": "Pancadas de chuva fortes"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 25.9,
-      "temp_min": 19.1,
+      "temp_max": 26.2,
+      "temp_min": 19.2,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 21.0,
-      "temp_min": 17.7,
+      "temp_max": 21.1,
+      "temp_min": 17.1,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Fluminense 0 x 1 Cruzeiro | Campeonato Brasileiro: melhores momentos - ge",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDlVYjBwMTQzeWlBT1BqYXJvSjZKbXdqTFNPeFFfWnE2dG5TcDJrVkp4cGpSYXZoY2h4eUZabHhoYkRBakFNdmlJZWFUdTRHVDNpZTNqQmpHNTdicU5FQXZuTF9EQXhUcTNfRnRaeFZwOVM4MmFtZ2pXcWxkWk9oaElZYmViLVEzVXVDRWdNY21tcmt2TDNRbQ?oc=5",
-      "data": "28/11 02:24"
+      "titulo": "Fluminense prioriza vendas para 2027, mas busca renovar com os ídolos Thiago Silva, Cano e Ganso; entenda cada caso - O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNQWZBRFY3X2dZT3RTcEVDLWRFcFN0OVhaaG5PWUZCd3IyZ3hsQm4xWEVKV3UzaGMyM1JPVnB5cDZSRUdSM3JTd1hzS1VaZXI4YmlkZm5GUHpNM2o5NmtfY0ZMMDVrSGUtU0E1OFFkVzl6UGVtY2k0MWZWdnJWZUF3dlE0RFF4SlljbFo4cjk3U21tUzY5WlcxRk9zbXF4VFRSeXRLM1NOTTdwS0MzcHdISEVkWllCZWZEZ2QyY1hXVjVLakhVWW5RMzJzTnNJWU9FbG9ESE1DQm44dVJVbUNLNVdKUEZ4SUpyWnI4Mi16RjhZZ2E5R0VxbUZvRFdYVWJUdGxBYTUzdXI5NXY5NnpueGdIUmd2SEYxS2fSAagCQVVfeXFMT0RLUEs0cHBqLXFUcDM2UHc2NTU4b0syZzUxeGJHcUdaMTdxUUFvWU9QVFY5QUlSeW9lOHZ3QVNhbnQxZmxPM2YwdGVUOXJNZnZsRDgxSGRqNUNKRnNnelhjdHZnbFFaTWxCd1ZRR3p1UVBuUHF6YllFYjdpUGc5OGRpT0JoNjZONVNzY0NLbHJ0SkpzMzEzVm5mUm9naWRvTlYzdEN6WklnRGlTQTFDUDNwZTk3UU9zeWk2ZkFBOTYycU1UMVJrSHRmeUpvZW9lcFo1X3BUS2hIYk1CT1UyX0lLUGc1bDZlalc5c2xJQWxGVWNPTXZpRDlURWlRYi12Q0tiRkRmNjI4SUN6Z2tnZUpYVHRSM0piMmJDWVNoS1BhTXpBQXR1eGE?oc=5",
+      "data": "26/11 05:00"
     },
     {
-      "titulo": "Fluminense garante vaga direta na fase de grupos da Conmebol Libertadores 2027 - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa28tUTRVYzVueWV0NXpoN19SMnZHRlJ5dllJb0RudkxmYXE4a21DVFJvc3h0SEVPT2dUVkVWMTFGbVNQMjkteVBPcEk4eTlKYm54V0o0T1NqR2lyU0pzbkY2X3Niem45dUg4T0xBb0ZSZ2R0OTZuS3VuN1dUdENtWkNwdmdRUEpCVlhQN1dLdk9xLVdzVnEtMF9iZUdXOVpsWTRuc29OUmRKRWFXY2JRNjJrbTdSSlU?oc=5",
-      "data": "28/11 23:03"
+      "titulo": "Fluminense acerta extensão do contrato de Wesley Natã - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWkkwb0psbkxGLVVUc3dHbUhTNHBnRUYwREFfWXVSNkI5QkZfM0F0dEdKamlzcG5xaENSTVNiVDRrNnA2cWZhTWVrQlZsQk1kYVFKTHdxT3k0Y2FHYy04NDhjQVdraUJKejRUaURSOVZZUDV5MVI1YUhqcFN1TGtRcDMySlNqSWVzb1QxUVBod2xmRWI3emc?oc=5",
+      "data": "27/11 19:10"
+    },
+    {
+      "titulo": "Fluminense mantém Ruan Sales e Wesley Natã no elenco principal durante férias do sub-20 - ge",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWm83TURMN054c3FHdkYzTXNSSWdDcElIMnFFU19YOE91eUVEY2xMOVN5UndVNEpXS2szaFpUXzFLOVlpTXhjelNSczFqLUl2aXIydVh0X3p5NlZaMG1tLVJWS0x2SVptWHRWWnRUakRmNEVxRnEyU0I5clIyTEh2ZEtrUHNwU3A0U3k0WXk4Y25ZVktnV1VxMGl5Z0x5NHRMU3dPZjhMWl9FMVpYN0p2V1lqOXB0Q2oteXZvWlh2NENyM1gwOGRQTkNXYVhYRi0zcDByZjF0Z0VSanJhdHVvdGtJSVBoQWJXZDBDSGtHTdIB_gFBVV95cUxQS1lNd2Z4YkRwYjZDQzhGSTdVZXlRTDlhT1Z1NlZlOXJrSVd4ekE0MU1ZSW1GY1pWdDdNbk9aekRmTjY1REVXa0thUGdnYVQ5ZG1CNVlxelozMUJzcWpFWV9wX2JDZEJPRWx0djIzOGN2am4yVXZVWXIxR0xrOGhZeU9FS3lMUmxKUUlFUGFFajFWdWVXQXIwVHBOT0R2M1VzdlZ4X25MYUlQUVFEaVdES0d0NE1EVjJWaEhycE0wUnU5VjJTOTdQSUlKaE5WMDg2Z2xiVkxBWTZYcExPYzVGejRhTmEyX0puZENFUEVoaUFBWkRyY0lCQ0lEUmhJUQ?oc=5",
+      "data": "29/11 13:00"
+    },
+    {
+      "titulo": "Fluminense anuncia extensão de contrato de Wesley Natã - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUmZ4VnpHb2dfNlBYVmtJR1NDYkxFNGltZUIwV1dlUEpsUlNHUVBrTlMydTc5R3Jjd0ZYbHpSN0RPR1Y1RjI2WG9vVklQNHN0bEEwLTN6QzdtRWEyRUg0dW12Y0FVMm11RW84d3lla1pBNzBoNERSX2RoRXVaNnhWSVpVSEtPV2h0ZllRMnh6SHN2dkNJUTFlOFRYZw?oc=5",
+      "data": "27/11 19:20"
     },
     {
       "titulo": "Fluminense garante vaga na fase de grupos da Libertadores 2027 - LANCE!",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbzRpRTJTa2pjZ0RFSTdnMnRHUkVXR09iS1BIVUswUEhDb3cySF9KUXp3TFNrb0drWUlGeGRFRzc2by1VZ2pSc0FtMkg0NmRpbTFCR3ZVS1I5UmcxcHozOXVZaTVmT25VdERnem1BZnZpTG1fa1R4THBTZ0xSLXptM2paR1hOTW5BYmNTVVFjcHI3SnU3OUxkQ09mel84UmF2TVRTejZqSzBhNkxtVkwtbVpsUzJCbTBXaHc?oc=5",
       "data": "28/11 22:34"
-    },
-    {
-      "titulo": "Fluminense pode garantir vaga na fase de grupos da Libertadores contra o Cruzeiro; veja cenários - ge",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUFp2RUpmR0RBN3oxT2lKNTc4T3pkTktDMDNVck5iTHNBaTd4Q25ZS1ZxQ291SXh1bUR1VkxNbEo1U3RYSW5XUE9BRm10MnBIcmoxQTFlbHhORjAtU21TNFhUdUZpZDhsdXFsRXVJWmgzc0dTYnMzWXpEeHg4d3BfcTNQLVBxNTU3Q2lVc3pnT0gxd0Ztc3pFYVpRQXB4dldWUVJqVjk5YVp0eUViOXhPQzdMOUFCMVBHRWRCdmJpNjNPVUJUbU9DcmJXSGhCSjRsVjVWR2VCLS02NXZQSzNmSmx1LVVPZ29RU2FmSktPNUk1U2FsSTEzRENn0gGIAkFVX3lxTE11X3g3elJDS2JTSEotQnVwZHU1Wjl2NGdweVFIVUw1S19xTng0d1dFaXpKTGw4Wk9reFZHcEdBa2FVeXRsMzRSdGY4dkZaQ09NTWtNT3I5b3gxeHNRVWhXYXpLVU9jdmpZc081X2tJVTU2NVdHY1dSLXBjb3EzWV9OMDdVSE14eFAtNThjWkFiUldQWkFiWEtzTnBpRWZSX29Hb3RZckVqTk0zcnFsSWI0MnZEWHMxTHpFY3pvX0JCNnNpU044M2VIMjZ4aTlWdkNMUWhHQTVwYVhGSldjYW9OWko0R05aYVVzSUpWNktQcGpabk1iQlhPakQzN29CWUota25tZ1pqNA?oc=5",
-      "data": "27/11 14:00"
-    },
-    {
-      "titulo": "Ganso recusa primeira proposta do Fluminense, e renovação fica distante - ge",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaVVhVWU0N2tUUUNmSGtpbE9tUmJEZnhGOTFEdzRIYW1Wc2E3TUlQSTRzbnU4cFV2andyLW03d0IwcktEVXBBRldud1JLS2R0ejNKbzVDZFJQMFlUd2x2bmVXaFMxeEdNcUtaYWpiajNESk82STM2LUVxWkdXblFPS0xwdkFkNEJUTDA4eF9EZzlXdzdDQXc0SlpCMHU3aVZ5VGFlaHVMYXZBUXVReU92djdsYjczZUM5cTQ0S2MzLTJYYWZ3TkFvLVBUekt1cnRXT1hnZWRaNjDSAecBQVVfeXFMTlF5SkZsVGJpNFNVRnBvcGNEZ01kZUJpS1p5LXdZSlhaeFEwOFZXZGdOek9fU3h0eW1yYWQwMkpQRmotV3cxUDh1VUJqNTgyTkJyZFhqeU4zNFFpeUxORlhRNDlaOGd0VFJlSkJSZnZjbHZPV3RCOXlISUJENm5jdG5HMHFSaGdoSktiallMUWoxZUZnSDUzeHM2NWVoSlozZnRuRWViSDVZM2ZONGVQTVAyVURKWXhsQ19CNEFkX3VPV2hpdExNODdjS0tBTmJmcnBYd2lsNU94X0oyRlRBUkFkeUxjMFBz?oc=5",
-      "data": "28/11 07:00"
     }
   ],
   "avisos": [
