@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "29/11/2026 19:01",
+  "atualizado_em": "30/11/2026 00:54",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,7 +1130,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "18:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Fluminense x Pinheiros",
@@ -1140,7 +1140,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Brusque x Londrina",
@@ -1150,7 +1150,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Cruzeiro x SESI-Bauru",
@@ -1160,7 +1160,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Praia Clube x Minas",
@@ -1170,7 +1170,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Goiás x São José",
@@ -1180,7 +1180,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "SESC Flamengo x Pinheiros",
@@ -1190,7 +1190,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Montes Claros x Guarulhos",
@@ -1200,7 +1200,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Mackenzie x Brasília",
@@ -1210,7 +1210,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Osasco x Minas",
@@ -1220,7 +1220,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "15:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Itapema-SC",
@@ -1230,7 +1230,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "16:05",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Itapema-SC",
@@ -1240,7 +1240,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Fluminense x Brusque",
@@ -1252,58 +1252,58 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 25.4,
-      "temp_min": 22.3,
-      "chance_chuva": 100,
-      "condicao": "Pancadas de chuva"
+      "temp_max": 26.2,
+      "temp_min": 22.2,
+      "chance_chuva": 86,
+      "condicao": "Trovoada"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 25.1,
+      "temp_max": 25.7,
       "temp_min": 22.2,
-      "chance_chuva": 100,
-      "condicao": "Pancadas de chuva fortes"
+      "chance_chuva": 78,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 25.4,
-      "temp_min": 19.2,
+      "temp_max": 25.0,
+      "temp_min": 18.6,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 21.0,
-      "temp_min": 17.2,
+      "temp_max": 23.3,
+      "temp_min": 17.3,
       "chance_chuva": 100,
-      "condicao": "Trovoada"
+      "condicao": "Pancadas de chuva"
     }
   ],
   "noticias": [
     {
-      "titulo": "Fluminense mantém Ruan Sales e Wesley Natã com Marcão - Futebol Interior",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qaHNER3BQMXk3U2RTUXdsOUxKR2xycFVXOU01ajNtNzFNLWlELTZsVzVDR2NjMXZMZkY5c0dTNzI0NW82dkVySzhPcXR4Y3NEdWRONHFxY05OY202WXJBN3lZR0xHTXZTamwzU25TaFBKRkJ5eWUwOQ?oc=5",
-      "data": "29/11 19:18"
+      "titulo": "Fluminense não terá quatro jogadores para o jogo contra o Bragantino; veja cada caso - ge",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTmxramJCelV2UDJKSlZUUGZDczB2SVZrQkt1ck1xc3pMcHFISkhfWnE3bTlsQlRuVThzUm4yTUxSYXZ6OXFxeXhxdGtCNWZBbkY0OEZUeEZhYnZONWFLUWExazRCdmFwLVVGOGNwS1hjVEtHblM0OVBoR0dYQmhkbHhwenNwSm5Vb3kzMVdKUGZ2cnZUSEpvaURLLVRuZlVySVZFN2dNbVRvSXl6Zm5SMlptVC1jdm5UeFZEM0ZoeFRzSUVIaDZHcUR3cmJLNW9zWjVtVDRud0VieGtYZnVvNW9uN1VJMV95OVHSAfgBQVVfeXFMTWhxbjUxUHB6MC1wU3A3NFpyYWtDUXFrZV9jSDBENTNveFlodmNrNVF2aGRRSUQyMzNubVRnY2c5Z0pQazBhc2dUeVFEclRFY2d2cE9nUDJOMk5sUkdkS0RlSmpXdHVwbmV4WmduS00yOE9XOFQwdjUwdFNKbm1KQjV4QXRVMWE4LVVYaFBqUnV4RGhweVRvb1ZSY3lWeWJ2VnZmaFNDNThBUE0xU1NRYnVLQzNGckVWWjlBcHZuM1g5aDlhSTc4QVlhRUxkZl8wcElUMFBfZkJON21CX3JlU3ZHLVJUSFZuV2pCQklxcGwzbVBlMlQ3Yjk?oc=5",
+      "data": "29/11 18:06"
     },
     {
-      "titulo": "Fluminense acerta extensão do contrato de Wesley Natã - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWkkwb0psbkxGLVVUc3dHbUhTNHBnRUYwREFfWXVSNkI5QkZfM0F0dEdKamlzcG5xaENSTVNiVDRrNnA2cWZhTWVrQlZsQk1kYVFKTHdxT3k0Y2FHYy04NDhjQVdraUJKejRUaURSOVZZUDV5MVI1YUhqcFN1TGtRcDMySlNqSWVzb1QxUVBod2xmRWI3emc?oc=5",
-      "data": "27/11 19:10"
+      "titulo": "Com gol relâmpago de Kaio Jorge, Cruzeiro vence Fluminense e crava 3º lugar - UOL",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSHpEUmRNcF9HZzJwTmJGcHJwTmNUc1FrSjRjTzFOOXU3eV9iemFMUERHQUY0NUVyMVVWUWFuazlUdWxuUVJ1QmR2SVAwNHlQVm5aaUF2d2tuMnBrQjNVNUl5S1FGeUYtVkFETGtiMUVsSDRIbENsVDBud2hvYU9IMC0wOEw2ZnZVSEs1aUtFT0tNbGtRYzdDcFNQM05WQS02amh3RHF6c3Y?oc=5",
+      "data": "28/11 00:56"
     },
     {
-      "titulo": "Fluminense fecha com atacante; Flamengo aceita vender Samuel Lino - www.jornalcruzeiro.com.br",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb3F0OWxjRW1hZ3NEMUFXWjJPYXZ4blBWZnFfMVMtaHNmTVdDUDhoRzFJcEY2ZzZRRDd0M3RqbW9GQUtMZG51OGk1azZPMnFsN1NOUF9JYk5YSlpHU3Z0ZWV5WXlkak1ldlduWUVvaHV4dUtqbzczQXpyX0ZHeDZFVzBiRXVYNjN2Q2FVWXc3NmZfenMzbWl3Vnp4NDFPYWFuckFpQ3pZWG95TlVKanNWZWljeEFMZ3A1c1V2ZXZILTRvNEpIWEdoejNFNXJ0dw?oc=5",
-      "data": "29/11 20:59"
+      "titulo": "Fluminense garante vaga direta na fase de grupos da Conmebol Libertadores 2027 - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa28tUTRVYzVueWV0NXpoN19SMnZHRlJ5dllJb0RudkxmYXE4a21DVFJvc3h0SEVPT2dUVkVWMTFGbVNQMjkteVBPcEk4eTlKYm54V0o0T1NqR2lyU0pzbkY2X3Niem45dUg4T0xBb0ZSZ2R0OTZuS3VuN1dUdENtWkNwdmdRUEpCVlhQN1dLdk9xLVdzVnEtMF9iZUdXOVpsWTRuc29OUmRKRWFXY2JRNjJrbTdSSlU?oc=5",
+      "data": "28/11 23:03"
     },
     {
-      "titulo": "Fluminense pode fechar o Brasileiro em quarto com um empate - Futebol Interior",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IakZQeGJLWVRub2FuSTJtQ2RYUERNbTdmZElvdWRNWTIweGFpdXg2NEo3azd4c2wyX2pxaEdXU1J5LTlPSEl3TC1NME9WN3FVV0V3OXpYcklYSHFIYnFhTkF3UjRTUHEtTXZRTGk5STNHTVZJeFQ0dGE1QQ?oc=5",
-      "data": "29/11 19:00"
+      "titulo": "Ganso responde diretoria do Fluminense após receber proposta por renovação - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUWRneHVsLVRLUk5nbTBPRWhfOXcwVG40ODd6eVhIU3hvZ1NwbjdZalcweVQ5Wkw2YkZPX2FrbXZjRU45ODBaTUppYWd1WFpGUnFVOEtFT1VmOU1GVG0tUFFzRlZUTHZ6Nk5fdXRVUno2Vkd1M2QwWUJ4UE9CaUVNcndoU3UzcTBaOC03cGlTaFVJRUVPa3p5dWZtcTR4UWV6RU1qQ1lWRE5mbnlOZVplbFpNc3BRNDYwT3BRNE1UYkp1U1pNMS1UOUdMc05aVTBFZWlrV215RVBrZ09vcVVfQkVjblp4WXNEYzBQZmJnQTk3cnBzdUx5eQ?oc=5",
+      "data": "29/11 22:34"
     },
     {
-      "titulo": "Vaga na fase de grupos da Libertadores tem impacto direto no Fluminense em 2027; entenda - ge",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQ2R1a3NqTHk3SE5nQW1xVU9ody1vR1IxVjRWRGRKS0VTajE4cTdsVkQwUlB3eXc2X0JCaXVUUFVNTGg0VExKQjZtT3FYMzFxME5DckgydmJPU1Zyek1JN0hqMVZtSmY4b1BiS1JNdnExQjVSOENmZEdOZW9rNjV3UXQtbkgtWk1UektEcHg1R2xiN1VSZ3oxS2xQTUR6ajZiM2JyQlBINHZMNlBMaDhtcXNQYlpsc19hS0ItR09zUkEzM2RQdGZWanVUN3RxT2tMQVZzTEUtYWtxRDVSLWZCWC1JT1huR042NEZqNHdZZ9IB_gFBVV95cUxNd3R0SE1mS3hENFY3RXdkNUFCeHhSeFhZeHZkNk1hdXhVZXNYNFloeXdZWmRZNmJ1WS11VTMyQzNMZjAxaHRSakhyaURaX2ZhVVZiMzFCVmZlVjlxTTVYR2VHMlRjV0EtUVMzSnVSbEdjYXg1b3VIa3NLbDFIUUhMMGpxMjRZVzRtY2NUazF6VmViVlZCaVI4TFdsbE9mR3RySHRoYk5BbTc1VEg1eHVLcVhROFNGUlhIMG9DeXJ3dExOVURKdklpY0JGaGdod0NFeVpvZFI5VVB5VnkzTFpjX3BDeG9FaEhIRFl2NTk4N2llY21KMTZ2N29SNXQ4UQ?oc=5",
-      "data": "29/11 07:00"
+      "titulo": "Título do Palmeiras garante vaga direta do Fluminense na Libertadores de 2027 - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbzRpRTJTa2pjZ0RFSTdnMnRHUkVXR09iS1BIVUswUEhDb3cySF9KUXp3TFNrb0drWUlGeGRFRzc2by1VZ2pSc0FtMkg0NmRpbTFCR3ZVS1I5UmcxcHozOXVZaTVmT25VdERnem1BZnZpTG1fa1R4THBTZ0xSLXptM2paR1hOTW5BYmNTVVFjcHI3SnU3OUxkQ09mel84UmF2TVRTejZqSzBhNkxtVkwtbVpsUzJCbTBXaHc?oc=5",
+      "data": "28/11 22:34"
     }
   ],
   "avisos": [
