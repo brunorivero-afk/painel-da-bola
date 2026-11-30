@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "30/11/2026 00:54",
+  "atualizado_em": "30/11/2026 11:50",
   "jogos": [
     {
       "sport": "futebol",
@@ -1252,31 +1252,31 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 26.2,
-      "temp_min": 22.2,
-      "chance_chuva": 86,
+      "temp_max": 26.8,
+      "temp_min": 22.3,
+      "chance_chuva": 95,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 25.7,
-      "temp_min": 22.2,
-      "chance_chuva": 78,
-      "condicao": "Garoa fraca"
+      "temp_max": 25.8,
+      "temp_min": 22.7,
+      "chance_chuva": 84,
+      "condicao": "Trovoada"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 25.0,
-      "temp_min": 18.6,
+      "temp_max": 25.3,
+      "temp_min": 19.1,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 23.3,
+      "temp_max": 25.2,
       "temp_min": 17.3,
       "chance_chuva": 100,
-      "condicao": "Pancadas de chuva"
+      "condicao": "Trovoada"
     }
   ],
   "noticias": [
@@ -1286,24 +1286,24 @@
       "data": "29/11 18:06"
     },
     {
-      "titulo": "Com gol relâmpago de Kaio Jorge, Cruzeiro vence Fluminense e crava 3º lugar - UOL",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSHpEUmRNcF9HZzJwTmJGcHJwTmNUc1FrSjRjTzFOOXU3eV9iemFMUERHQUY0NUVyMVVWUWFuazlUdWxuUVJ1QmR2SVAwNHlQVm5aaUF2d2tuMnBrQjNVNUl5S1FGeUYtVkFETGtiMUVsSDRIbENsVDBud2hvYU9IMC0wOEw2ZnZVSEs1aUtFT0tNbGtRYzdDcFNQM05WQS02amh3RHF6c3Y?oc=5",
-      "data": "28/11 00:56"
+      "titulo": "Fluminense x Cruzeiro: onde assistir ao vivo, horário e escalações - ge",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOemxGVHVTY09wVlFMQUZxNl84a3hIVHRlQjlpVU5xbi1UQ2ZlUERsRUhGeU5PT1dSckh5bDlxOHdoTmFMS0NkRktqVDhfVmo5RG8zQVF6WFBfZm1CVnd3MjdyU0tXUnMzVWxJRk5HWG43OUQ0WEVVcnJDWHFaVWVYNXRqQ3FFUU54eGNJZThwZk9nTW9jdDhWUHlULXBrRUxyaUlFcE52czQweXZIUnZ6UEVIRXptUWZicXhNNVNHc1hTclVBSTZoYU43MjRYMnhZS0VNVUZreFrSAecBQVVfeXFMT3Q0Z2o0NE9NQ0lnTGRUSkpYamVJQk5XSEM4TDdsVDBjbzlGTnlMNXhFbDk2Nm4wdTZTMXZGT3lDdldHRzhreW5WeExvUFdMWmRyaDE3WnoyV0Yta29ZMkdsM3JQQUtWX1VfSkE0cXNMZ2ttQmJkNFgtV2s5M0xnQ0pSXzNocFRhM2tUX1I3N3dLZWNsLXJmUVJsXzVBMjdfbkx2ZndXUGdKT01UWW8wakYxMGZlb2hYcndFNllnU3Bud0gxYmJZVEVnNEc0RVRVX2ZzdVhtQXdaZmpBLU9tRnNobXFwN24w?oc=5",
+      "data": "27/11 06:00"
     },
     {
-      "titulo": "Fluminense garante vaga direta na fase de grupos da Conmebol Libertadores 2027 - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa28tUTRVYzVueWV0NXpoN19SMnZHRlJ5dllJb0RudkxmYXE4a21DVFJvc3h0SEVPT2dUVkVWMTFGbVNQMjkteVBPcEk4eTlKYm54V0o0T1NqR2lyU0pzbkY2X3Niem45dUg4T0xBb0ZSZ2R0OTZuS3VuN1dUdENtWkNwdmdRUEpCVlhQN1dLdk9xLVdzVnEtMF9iZUdXOVpsWTRuc29OUmRKRWFXY2JRNjJrbTdSSlU?oc=5",
-      "data": "28/11 23:03"
+      "titulo": "Fluminense pode perder atacante para o exterior - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZUJPWVpmbFVPaXl5UFlOR0V6YXU4Tk9VbDU1SnRvbC1JU2xCM3lGUnZtLUowWUtybW5nQkZHQ3A4WndiOWYtV2x0Z1c5LTItLXlsWncyUEFndTJYZEVFTVRuRGF2a3J4Sy01bFBOVzRjeFBid3JtSENpQXlENkNUUnZhcXJuZDA4dG5XbHpEYUJoTEhXUldyT0N4eGxYcTFENnpId0QxTWtuSXFoRXMxdi1XRDBveHU5ZWNWRkl5b0k4cGZzR2xZelNhSHFrSUpnS2djQw?oc=5",
+      "data": "30/11 14:14"
     },
     {
-      "titulo": "Ganso responde diretoria do Fluminense após receber proposta por renovação - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUWRneHVsLVRLUk5nbTBPRWhfOXcwVG40ODd6eVhIU3hvZ1NwbjdZalcweVQ5Wkw2YkZPX2FrbXZjRU45ODBaTUppYWd1WFpGUnFVOEtFT1VmOU1GVG0tUFFzRlZUTHZ6Nk5fdXRVUno2Vkd1M2QwWUJ4UE9CaUVNcndoU3UzcTBaOC03cGlTaFVJRUVPa3p5dWZtcTR4UWV6RU1qQ1lWRE5mbnlOZVplbFpNc3BRNDYwT3BRNE1UYkp1U1pNMS1UOUdMc05aVTBFZWlrV215RVBrZ09vcVVfQkVjblp4WXNEYzBQZmJnQTk3cnBzdUx5eQ?oc=5",
-      "data": "29/11 22:34"
+      "titulo": "Fluminense enfrenta o Pinheiros pela Superliga Feminina 26/27 - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmpodkk3aG5nemJsek50NVBvS2dKbmsyNTI5LVM2NTVLTEdOWlVKeTEtM3pQelFLOWNvMjhRMXhTRGRHTkFrWnhWb09wZXgzLXEwdDBkdnFyTkJEZHNCdmNPS1VweDl2LTd4S3JfRGNnOWJyX2ZBR2F2bnJ4cmdKalI1WkNiREprYnMtb0FrNUF6anRtMTd6NkN6T3JyVjRz?oc=5",
+      "data": "30/11 13:00"
     },
     {
-      "titulo": "Título do Palmeiras garante vaga direta do Fluminense na Libertadores de 2027 - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbzRpRTJTa2pjZ0RFSTdnMnRHUkVXR09iS1BIVUswUEhDb3cySF9KUXp3TFNrb0drWUlGeGRFRzc2by1VZ2pSc0FtMkg0NmRpbTFCR3ZVS1I5UmcxcHozOXVZaTVmT25VdERnem1BZnZpTG1fa1R4THBTZ0xSLXptM2paR1hOTW5BYmNTVVFjcHI3SnU3OUxkQ09mel84UmF2TVRTejZqSzBhNkxtVkwtbVpsUzJCbTBXaHc?oc=5",
-      "data": "28/11 22:34"
+      "titulo": "Fluminense decide antecipar testes e adia férias dos jogadores - Correio Braziliense",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNDRPVk1CdmhYTHM5OWJDV1RRWjBacnFiNnhmU2NKdzJucU9kWkdKQ2NWVkgzUm5COTVqaGIxLWZTWEJpR2ZPRnl0RnEwU0hzUWdjQ1A3VVZaSkI3aUpYLVREZ0xUemJfQ3VqbnNiRjdoa2lmMEdfc0R1bUZJUFlsUjlELXRfU2NneXpaWUd1OWhoRDZmblJOUldlaFZUTzhzM0tSS2VEa0pPam9xQi02R3hWYUdiS0FzR09VLVN3UnNqQ2dFR0Z5SVl30gHPAUFVX3lxTE1CUkI5S1ZaSVJRQmEzUkFtd09ka29KaWtjUHZjY3YzRU56Z3VpeWg3UGRCd1IzaTNWaWxqYzBJbllvRjVVaENiXy1WR3pmVnZ4SndFZVUxdjJnM2lKM0tnTWRyS1E2UTJQYUFJenlUbmhwdndZdkpUSG1uTEZFdmwydjZ5c1l6UXFJUnJ3Y2Rsemk5bXB3VlVXc0pYVTZ4THJuQjlfTThlaHVjQkNZUDlkSGNLYmJTQzJDLWVEYlJGTGoycXJXVkZRVnB4T1Itbw?oc=5",
+      "data": "30/11 13:57"
     }
   ],
   "avisos": [
