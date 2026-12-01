@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "30/11/2026 11:50",
+  "atualizado_em": "01/12/2026 02:25",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,17 +1130,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-30",
-      "time": "18:15",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Fluminense x Pinheiros",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Brusque x Londrina",
@@ -1150,7 +1140,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Cruzeiro x SESI-Bauru",
@@ -1160,7 +1150,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Praia Clube x Minas",
@@ -1170,7 +1160,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Goiás x São José",
@@ -1180,7 +1170,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "SESC Flamengo x Pinheiros",
@@ -1190,7 +1180,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Montes Claros x Guarulhos",
@@ -1200,7 +1190,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Mackenzie x Brasília",
@@ -1210,7 +1200,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Osasco x Minas",
@@ -1220,7 +1210,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "time": "15:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Itapema-SC",
@@ -1230,7 +1220,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "time": "16:05",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Itapema-SC",
@@ -1240,7 +1230,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Fluminense x Brusque",
@@ -1252,58 +1242,58 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 26.8,
-      "temp_min": 22.3,
-      "chance_chuva": 95,
-      "condicao": "Trovoada"
+      "temp_max": 27.9,
+      "temp_min": 22.9,
+      "chance_chuva": 86,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 25.8,
-      "temp_min": 22.7,
-      "chance_chuva": 84,
-      "condicao": "Trovoada"
+      "temp_max": 27.3,
+      "temp_min": 23.3,
+      "chance_chuva": 98,
+      "condicao": "Garoa"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 25.3,
-      "temp_min": 19.1,
+      "temp_max": 25.1,
+      "temp_min": 19.4,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
       "temp_max": 25.2,
-      "temp_min": 17.3,
+      "temp_min": 18.8,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Fluminense não terá quatro jogadores para o jogo contra o Bragantino; veja cada caso - ge",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTmxramJCelV2UDJKSlZUUGZDczB2SVZrQkt1ck1xc3pMcHFISkhfWnE3bTlsQlRuVThzUm4yTUxSYXZ6OXFxeXhxdGtCNWZBbkY0OEZUeEZhYnZONWFLUWExazRCdmFwLVVGOGNwS1hjVEtHblM0OVBoR0dYQmhkbHhwenNwSm5Vb3kzMVdKUGZ2cnZUSEpvaURLLVRuZlVySVZFN2dNbVRvSXl6Zm5SMlptVC1jdm5UeFZEM0ZoeFRzSUVIaDZHcUR3cmJLNW9zWjVtVDRud0VieGtYZnVvNW9uN1VJMV95OVHSAfgBQVVfeXFMTWhxbjUxUHB6MC1wU3A3NFpyYWtDUXFrZV9jSDBENTNveFlodmNrNVF2aGRRSUQyMzNubVRnY2c5Z0pQazBhc2dUeVFEclRFY2d2cE9nUDJOMk5sUkdkS0RlSmpXdHVwbmV4WmduS00yOE9XOFQwdjUwdFNKbm1KQjV4QXRVMWE4LVVYaFBqUnV4RGhweVRvb1ZSY3lWeWJ2VnZmaFNDNThBUE0xU1NRYnVLQzNGckVWWjlBcHZuM1g5aDlhSTc4QVlhRUxkZl8wcElUMFBfZkJON21CX3JlU3ZHLVJUSFZuV2pCQklxcGwzbVBlMlQ3Yjk?oc=5",
-      "data": "29/11 18:06"
+      "titulo": "Cruzeiro vence Fluminense e confirma terceiro lugar do Brasileirão - Band",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQXRiTFVpMG1BTl82TktyX05ldy1mVlZSbzJiSnB2Y21sR2JSSTd0TlBoR3dqbFo2UlhHclNCNVpjMUxlZ1V2WUJMZzQ2bWRoWnFDRFY2dGFHTG9VMml3ZTdKaU1OMnJFeFNqU2MtV3A5NXBLYlZGS0JzZkRPOFRVcnRPUXV2MnduYkw3cDFmYlg5NWJOcHFWU2xSbE1sMFBDQUVraGcwRUxhYkJZR29XSzBmWEU1Z3lkR2FoOTZoY01mR21VRnc?oc=5",
+      "data": "28/11 00:57"
     },
     {
-      "titulo": "Fluminense x Cruzeiro: onde assistir ao vivo, horário e escalações - ge",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOemxGVHVTY09wVlFMQUZxNl84a3hIVHRlQjlpVU5xbi1UQ2ZlUERsRUhGeU5PT1dSckh5bDlxOHdoTmFMS0NkRktqVDhfVmo5RG8zQVF6WFBfZm1CVnd3MjdyU0tXUnMzVWxJRk5HWG43OUQ0WEVVcnJDWHFaVWVYNXRqQ3FFUU54eGNJZThwZk9nTW9jdDhWUHlULXBrRUxyaUlFcE52czQweXZIUnZ6UEVIRXptUWZicXhNNVNHc1hTclVBSTZoYU43MjRYMnhZS0VNVUZreFrSAecBQVVfeXFMT3Q0Z2o0NE9NQ0lnTGRUSkpYamVJQk5XSEM4TDdsVDBjbzlGTnlMNXhFbDk2Nm4wdTZTMXZGT3lDdldHRzhreW5WeExvUFdMWmRyaDE3WnoyV0Yta29ZMkdsM3JQQUtWX1VfSkE0cXNMZ2ttQmJkNFgtV2s5M0xnQ0pSXzNocFRhM2tUX1I3N3dLZWNsLXJmUVJsXzVBMjdfbkx2ZndXUGdKT01UWW8wakYxMGZlb2hYcndFNllnU3Bud0gxYmJZVEVnNEc0RVRVX2ZzdVhtQXdaZmpBLU9tRnNobXFwN24w?oc=5",
-      "data": "27/11 06:00"
+      "titulo": "Fluminense perde para o Pinheiros no tie-break pela Superliga Feminina - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ3E5VWJDVkh4M1dINFJBbHg1MUxZTjZZVWJfRWVZOE9MN1pfNENrZS10R3VwQjc3cW10UjNFVWwxc0hGMnd1d1NvSndsYWR4akc3YlJudVpRei05RnB5RW40R0hsbGJlZEtGeGoxMzdxUzZXcUpoWkxJN09odTA4SlJoSWdpclVfRkgwcm9TcFJmM2picVRqSGFHcWJiMlowSVlNWFVmMVN5VURo?oc=5",
+      "data": "01/12 01:03"
+    },
+    {
+      "titulo": "Fluminense inicia reformulação e atacantes se tornam negociáveis - CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLUJ4TnBCV1hCaDRxZENXQ0FqTkd3TGpSaThFQ0pGMlExelotZ3FrUW1DQU9jOTFvVk9CaTZRSFpaZDdzQkN6a0RhNHpsdzFUS0k5d0tkay1xU0VaNEJYbHBvQk9kbTRDWmdON3J5UTdlMElzSTNNcl9tX3pWSDJWZlpMaHFBMEhlYWJ6MGR4T01EenQyT2pHZmdXQktvUVpha2JoVDNNR09FYTlnUkQ5b2Q3VEdZc215eDdDemxTMA?oc=5",
+      "data": "30/11 18:52"
+    },
+    {
+      "titulo": "Atacantes do Fluminense mantém custo-benefício ruim em reta final da temporada e acendem alerta para 2027 - Extra online",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMjlBeTBmUUZUQ1hDb3NHNlZEeG9DUE04eU9WeVB5V2R1Tzg1WUxvOXg2X0V2U1FSX09aZUpiellMX0s2UjQ2MUxZUGYzcUxIQ3pfS3gxT0xxRGtUS1hWVmV0Y0RwQ0R2Y3BKc1hwbFZHakxIM1hZcVVnTEd6NE9sNUZ1V05XaXVqT0pneWFTcHhKM2VNcDhFZ1E1SkYwY3JYczNUZUg3YXhiTVJadDVPLW9NM0FzWUl1ck44SmJFWmt2YXd0SFBGT0FiSENOME5hM1E4MVlsdnNPNVJaZmRDdW1aeWQxYVR2WTVseUNZU1hLb3NxNmxSdmZVSkV0NDDSAY4CQVVfeXFMT3l6RWV0ZDM5X2ZhQ3lNUU1rdTRoV1N3Z1AzZnAxemszOXlMa3pmMW5MVEZSeWN1V3hWeXE3TDBkeDFTTC1TekhzZ0k2S3JqMEdkZXllN0ljVjU2MkUyTlM4UkxwazBYTjd3a1k5THdmTURNVlVkU2xzMWdBdmx2ZF9JTkYxNmVxVGZVRGpZdGptaGpySk9waWptLWQ1TF9URnFoZ2UzbWRDMjZrSlVEdVJhblBsSE9JRmdNTjFPSTkyWnFCV19BV3A5WHUwNmdZQ0tOM2lnT3ZKQmQyZVMyOWVnZi1wMnMxNllXczlkZ25MaV9jem5XWFlrV0d1WkpiWGpISUJaaF9TVUhRakF3?oc=5",
+      "data": "30/11 06:00"
     },
     {
       "titulo": "Fluminense pode perder atacante para o exterior - Terra",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZUJPWVpmbFVPaXl5UFlOR0V6YXU4Tk9VbDU1SnRvbC1JU2xCM3lGUnZtLUowWUtybW5nQkZHQ3A4WndiOWYtV2x0Z1c5LTItLXlsWncyUEFndTJYZEVFTVRuRGF2a3J4Sy01bFBOVzRjeFBid3JtSENpQXlENkNUUnZhcXJuZDA4dG5XbHpEYUJoTEhXUldyT0N4eGxYcTFENnpId0QxTWtuSXFoRXMxdi1XRDBveHU5ZWNWRkl5b0k4cGZzR2xZelNhSHFrSUpnS2djQw?oc=5",
       "data": "30/11 14:14"
-    },
-    {
-      "titulo": "Fluminense enfrenta o Pinheiros pela Superliga Feminina 26/27 - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmpodkk3aG5nemJsek50NVBvS2dKbmsyNTI5LVM2NTVLTEdOWlVKeTEtM3pQelFLOWNvMjhRMXhTRGRHTkFrWnhWb09wZXgzLXEwdDBkdnFyTkJEZHNCdmNPS1VweDl2LTd4S3JfRGNnOWJyX2ZBR2F2bnJ4cmdKalI1WkNiREprYnMtb0FrNUF6anRtMTd6NkN6T3JyVjRz?oc=5",
-      "data": "30/11 13:00"
-    },
-    {
-      "titulo": "Fluminense decide antecipar testes e adia férias dos jogadores - Correio Braziliense",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNDRPVk1CdmhYTHM5OWJDV1RRWjBacnFiNnhmU2NKdzJucU9kWkdKQ2NWVkgzUm5COTVqaGIxLWZTWEJpR2ZPRnl0RnEwU0hzUWdjQ1A3VVZaSkI3aUpYLVREZ0xUemJfQ3VqbnNiRjdoa2lmMEdfc0R1bUZJUFlsUjlELXRfU2NneXpaWUd1OWhoRDZmblJOUldlaFZUTzhzM0tSS2VEa0pPam9xQi02R3hWYUdiS0FzR09VLVN3UnNqQ2dFR0Z5SVl30gHPAUFVX3lxTE1CUkI5S1ZaSVJRQmEzUkFtd09ka29KaWtjUHZjY3YzRU56Z3VpeWg3UGRCd1IzaTNWaWxqYzBJbllvRjVVaENiXy1WR3pmVnZ4SndFZVUxdjJnM2lKM0tnTWRyS1E2UTJQYUFJenlUbmhwdndZdkpUSG1uTEZFdmwydjZ5c1l6UXFJUnJ3Y2Rsemk5bXB3VlVXc0pYVTZ4THJuQjlfTThlaHVjQkNZUDlkSGNLYmJTQzJDLWVEYlJGTGoycXJXVkZRVnB4T1Itbw?oc=5",
-      "data": "30/11 13:57"
     }
   ],
   "avisos": [
