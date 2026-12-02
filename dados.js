@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "01/12/2026 02:25",
+  "atualizado_em": "01/12/2026 22:01",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,16 +1131,6 @@ window.PAINEL_DATA = {
     {
       "sport": "volei",
       "date": "2026-12-01",
-      "time": "18:10",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Brusque x Londrina",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-01",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Cruzeiro x SESI-Bauru",
@@ -1271,33 +1261,37 @@ window.PAINEL_DATA = {
   ],
   "noticias": [
     {
-      "titulo": "Cruzeiro vence Fluminense e confirma terceiro lugar do Brasileirão - Band",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQXRiTFVpMG1BTl82TktyX05ldy1mVlZSbzJiSnB2Y21sR2JSSTd0TlBoR3dqbFo2UlhHclNCNVpjMUxlZ1V2WUJMZzQ2bWRoWnFDRFY2dGFHTG9VMml3ZTdKaU1OMnJFeFNqU2MtV3A5NXBLYlZGS0JzZkRPOFRVcnRPUXV2MnduYkw3cDFmYlg5NWJOcHFWU2xSbE1sMFBDQUVraGcwRUxhYkJZR29XSzBmWEU1Z3lkR2FoOTZoY01mR21VRnc?oc=5",
-      "data": "28/11 00:57"
+      "titulo": "O que fez o Fluminense quebrar a hegemonia do Flamengo no Carioca Feminino - UOL",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTy16VElpVExiS01DNWQ4SXNiaERMamItdXcxSzlZdE9jVncxODhhRTZxUms3XzBQUVNLY05vTXQzbk02LWRPeVEwT0g0V3paTDM4Vl9wSUY4SHo5NWY1Y3dnQnpvcUR1dmtrNlRzSjJUb1pQb05CRWY5SGJXdmE0M2VvWFFreWN6VkswVmJKTEUtX29Cdm4zOFRrOEs1eEgwVWlmTHh6d2Vscnk3MS1NNHZkWXB6TUFqSndXdUJiaVg3aGFscmJGOU9CZUIzNXF5M1h3NFRqMk92UllEbXdn?oc=5",
+      "data": "01/12 23:35"
     },
     {
-      "titulo": "Fluminense perde para o Pinheiros no tie-break pela Superliga Feminina - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ3E5VWJDVkh4M1dINFJBbHg1MUxZTjZZVWJfRWVZOE9MN1pfNENrZS10R3VwQjc3cW10UjNFVWwxc0hGMnd1d1NvSndsYWR4akc3YlJudVpRei05RnB5RW40R0hsbGJlZEtGeGoxMzdxUzZXcUpoWkxJN09odTA4SlJoSWdpclVfRkgwcm9TcFJmM2picVRqSGFHcWJiMlowSVlNWFVmMVN5VURo?oc=5",
-      "data": "01/12 01:03"
+      "titulo": "Campeãs do Carioca Feminino reforçam o Fluminense na Copinha - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc1RCTFFxQWZybHZIZWktUC1SV015SDV0UHhrb3k3ZzR5d0diejFCLXJwYmNsVUZrbjlMTE9tdnBRam52c1RaSk0tajdvRFQ3ZlhySHMwNVhyQXplOE5EdWYtR1IwSWJNUFEwbF81Wi1CYlhtdHd2alpoLTR6bG9RMGNfeFVYYmNTeFJUQmpYZ3U4X3c2MmRlSEZQSUVzdHc?oc=5",
+      "data": "01/12 23:33"
     },
     {
-      "titulo": "Fluminense inicia reformulação e atacantes se tornam negociáveis - CNN Brasil",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLUJ4TnBCV1hCaDRxZENXQ0FqTkd3TGpSaThFQ0pGMlExelotZ3FrUW1DQU9jOTFvVk9CaTZRSFpaZDdzQkN6a0RhNHpsdzFUS0k5d0tkay1xU0VaNEJYbHBvQk9kbTRDWmdON3J5UTdlMElzSTNNcl9tX3pWSDJWZlpMaHFBMEhlYWJ6MGR4T01EenQyT2pHZmdXQktvUVpha2JoVDNNR09FYTlnUkQ5b2Q3VEdZc215eDdDemxTMA?oc=5",
-      "data": "30/11 18:52"
+      "titulo": "Fluminense feminino supera Flamengo na final do Carioca e conquista segundo título da história - ge",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNR1RLY2ZFZVZmajhIcG0wQ3p4d05ITW9pVEhVNXJIRENPR3hHRkNPcWZmWUswYlQyVC1QQXhHWXNIYy0yVWNYdHdGdEJJZDdVSTdsSTd1dDlIbUgtSUxOMXF2elVlT0l3aHBubFlSX2loZ2I0SHNkazM1dlBjbl8wVFhXMDMxdzVBUlVhTnVwb25ncFJOMm4tZkpsVUhYNm5pd0JoSnowYi15dTF0MUY4YUthZGlQZl9oY3ZLT1JwV0NBVnU3U1pOY0VhdGxPd0ZBN25EOUR3Wkhlb1dvZzN0ZjJzR3lKVHNGbHFwOXJhaFFSeXVpTW1CaNIBhwJBVV95cUxOTVVycWtIdWVXMnBqMlVlYkpVNWlLWnFNMXl4UlJfX3E1ZWhjbU85azZpYVhsT19xWjBQVkxGOHEwbTFld040R1lMOXNxdFRPOXFpOVNRLXhfM2RsaEg0WHF1dGJtekYyUUJIU1dtNDBTUWxETmFRV2pFMkp1ZzVTSVZBUElFTWdBOUpoZUNfR3paR2FVQ05GRFpXdTJObG5FTXlPdXFCVnBGWm1oYW8xeGhiRGhDeUxfR0xUQW10OTlHaHYzYUx2ejlqV0VFOEpoeU9SN243dlYwdThJVWtIV2o3N1lEREFnTXlaOFhEZjRQYTBUTHIzVWRERHlvX3dndzVxcnU3TQ?oc=5",
+      "data": "30/11 20:02"
     },
     {
-      "titulo": "Atacantes do Fluminense mantém custo-benefício ruim em reta final da temporada e acendem alerta para 2027 - Extra online",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMjlBeTBmUUZUQ1hDb3NHNlZEeG9DUE04eU9WeVB5V2R1Tzg1WUxvOXg2X0V2U1FSX09aZUpiellMX0s2UjQ2MUxZUGYzcUxIQ3pfS3gxT0xxRGtUS1hWVmV0Y0RwQ0R2Y3BKc1hwbFZHakxIM1hZcVVnTEd6NE9sNUZ1V05XaXVqT0pneWFTcHhKM2VNcDhFZ1E1SkYwY3JYczNUZUg3YXhiTVJadDVPLW9NM0FzWUl1ck44SmJFWmt2YXd0SFBGT0FiSENOME5hM1E4MVlsdnNPNVJaZmRDdW1aeWQxYVR2WTVseUNZU1hLb3NxNmxSdmZVSkV0NDDSAY4CQVVfeXFMT3l6RWV0ZDM5X2ZhQ3lNUU1rdTRoV1N3Z1AzZnAxemszOXlMa3pmMW5MVEZSeWN1V3hWeXE3TDBkeDFTTC1TekhzZ0k2S3JqMEdkZXllN0ljVjU2MkUyTlM4UkxwazBYTjd3a1k5THdmTURNVlVkU2xzMWdBdmx2ZF9JTkYxNmVxVGZVRGpZdGptaGpySk9waWptLWQ1TF9URnFoZ2UzbWRDMjZrSlVEdVJhblBsSE9JRmdNTjFPSTkyWnFCV19BV3A5WHUwNmdZQ0tOM2lnT3ZKQmQyZVMyOWVnZi1wMnMxNllXczlkZ25MaV9jem5XWFlrV0d1WkpiWGpISUJaaF9TVUhRakF3?oc=5",
-      "data": "30/11 06:00"
+      "titulo": "Fluminense tem até o fim do ano para evitar pagamento milionário ao Santos - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMlktNmF2czhOWmd4clVWdDByQTRaRy1iMktnVTY1d19CMGZuUWpLQ01QMU1QOEo3dW9MekVraVFRc3J6a0tRWi1mdG9LbVFWeGNacHBtUW5oUHFHQXlPWGZKSEw5ZU1XNFVZQVZ5aVhVZXlJRGE2OWZ2eDh4SjdxZFFZcV93dktFOHJyazBpVjh6YjFsa2hBZzYzUk9zbWtBOVlYRjZGbVdRT2JMcTlVVHhVOFVZdzZWUHdIZWh4LW5lR2syM0l5MFRNRUhWS3AtNVplM2c5eUhPV1g2NHVaTXRJX3VYTVdvbDRSLTh4RzgyelltN3Q5Vw?oc=5",
+      "data": "02/12 00:36"
     },
     {
-      "titulo": "Fluminense pode perder atacante para o exterior - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZUJPWVpmbFVPaXl5UFlOR0V6YXU4Tk9VbDU1SnRvbC1JU2xCM3lGUnZtLUowWUtybW5nQkZHQ3A4WndiOWYtV2x0Z1c5LTItLXlsWncyUEFndTJYZEVFTVRuRGF2a3J4Sy01bFBOVzRjeFBid3JtSENpQXlENkNUUnZhcXJuZDA4dG5XbHpEYUJoTEhXUldyT0N4eGxYcTFENnpId0QxTWtuSXFoRXMxdi1XRDBveHU5ZWNWRkl5b0k4cGZzR2xZelNhSHFrSUpnS2djQw?oc=5",
-      "data": "30/11 14:14"
+      "titulo": "Red Bull Bragantino x Fluminense: onde assistir, horário e escalações - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWUtnZHFSek1aS1llcThqbl9pY0lTcllDX2ZWQzlZUXl0dTRQNUZpRmFJNGNtbjFIaXZlMHpUMXZqREw5NktySm5kVWVZcHFybDhWbXRzNk5uV1pPTDE5RVFEZVhmUGdaeF9lSU1Uc1lNX2NOZmZ1Wm44OXhvZWsxRnpncE1odlh1bVlpUVhDOXZyX1RPMW5WQlNTbUhfS2I2eDlCeXctelI2cFNROWtkRA?oc=5",
+      "data": "01/12 21:51"
     }
   ],
   "avisos": [
     "Falha ao buscar futebol na TV: Nenhum jogo de futebol encontrado no HTML (o site pode ter mudado de layout).",
-    "Futebol: mantendo dados do último sucesso."
+    "Futebol: mantendo dados do último sucesso.",
+    "Falha ao buscar clima de Rio de Janeiro: The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing.",
+    "Falha ao buscar clima de Araruama: The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing.",
+    "Falha ao buscar clima de Itaipava (Petrópolis): The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing.",
+    "Falha ao buscar clima de Teresópolis: The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing."
   ]
 };
