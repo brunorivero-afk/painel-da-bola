@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "01/12/2026 22:01",
+  "atualizado_em": "02/12/2026 20:45",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,27 +1130,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-01",
-      "time": "20:30",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Cruzeiro x SESI-Bauru",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-01",
-      "time": "18:10",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Praia Clube x Minas",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Goiás x São José",
@@ -1160,7 +1140,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "SESC Flamengo x Pinheiros",
@@ -1170,7 +1150,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Montes Claros x Guarulhos",
@@ -1180,7 +1160,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Mackenzie x Brasília",
@@ -1190,7 +1170,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Osasco x Minas",
@@ -1200,7 +1180,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "time": "15:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Itapema-SC",
@@ -1210,7 +1190,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "time": "16:05",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Itapema-SC",
@@ -1220,7 +1200,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Fluminense x Brusque",
@@ -1232,66 +1212,62 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 27.9,
-      "temp_min": 22.9,
-      "chance_chuva": 86,
-      "condicao": "Garoa fraca"
+      "temp_max": 34.6,
+      "temp_min": 23.7,
+      "chance_chuva": 80,
+      "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 27.3,
-      "temp_min": 23.3,
-      "chance_chuva": 98,
-      "condicao": "Garoa"
+      "temp_max": 34.1,
+      "temp_min": 24.0,
+      "chance_chuva": 64,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 25.1,
-      "temp_min": 19.4,
-      "chance_chuva": 100,
+      "temp_max": 27.4,
+      "temp_min": 19.8,
+      "chance_chuva": 94,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 25.2,
-      "temp_min": 18.8,
+      "temp_max": 27.9,
+      "temp_min": 18.9,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
+      "titulo": "Santos monitora situação de Ganso e pode ser destino de meia tricolor - O Dia",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVWpRYmVTZUhvdlpjX294eWg1WENIS2k3cmhYRE90d05vZ1VJbDJjS1dsSHM4WjlrYmM3MFFMaEEzbF9WYVNVZjI1NEVia3ZCc3NLekhJbGRQZ2FkQThzVUZ3Q2g5TFMwdXFvVWppbkFoZERUdVVpUjN4Y3YzZGlWeXZ1ZHlfNHBTQ016cUpheWFSUnNWTlJZZG9oWGliM0FTb0JUS1RvYURFWFVHQ0JBRFFyOGdjZDJ6ekxkei1RMzZrSkRUY20zZ0lJWUXSAdIBQVVfeXFMT1ZBWEtvRXlRX29NZnkwVXdDb1BLSlpGWXJJN09fTDRuUGRsT3o3MkZIVE5vZ0NvYVRKVGRaTVB0amZ0S01qOTVNbTVjTkdfTEpxeFpOMnU2T01oOXoyXzJMR0U0SUVTNWtrTFhwSkVKSjU0QXppaHVjWU9LWTh4OG4xdE13SXNTYlpxcVFZQzFPSmZKSkpkam4yaHBUYWVoMFdrR0Z2b2tCV19uYm5KUWFncFdQcW9xZkJWRy1zUTBRNTE3QU9zaTg4dFFnZG1EVHp3?oc=5",
+      "data": "02/12 20:40"
+    },
+    {
+      "titulo": "Ídolo do Fluminense auxilia Marcão em trabalho nos bastidores do clube - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRTVxZWxYTFp1N09uSkdyQTBJS3I0c3V2LTZsRUdhelI1UGIzakQ4WWQ3YkdJRWlqYVY2WFVJQTlBRGNDekZXeFpaZG1VMVRWTHpHZnlVR21XY0JSc1dYcVpIYllOWkFDbllEZWtiWlZibkZCSWdST3g3QWV0REdPT1JJV0dfZVZvTDhkbFM4VUVqZzQ4UjMzbFlVTVFpVmh5aHA4TFg1cnZLZWpEcWdWVnQ1X2paemV1dURpeWNnMVZ3STAxQjk0Uk5mMlVCSXdRVHpfcWtNdnRoN04teWVzbmN2ZXh5WXpNWWtKamZjaW9Zc1U?oc=5",
+      "data": "02/12 19:03"
+    },
+    {
+      "titulo": "Leilão de camisas do Fluminense com patch em homenagem ao Dia da Consciência Negra começa nesta quarta-feira - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeDhtaHpQNHFIRnMzRjNDVWtOXzFySTI5aExLQ2Z6LVdSQ2xlVGYyRnowNm5FTzQzb2pRVE1WRkN1Z1c4N0ZQcVJLdXExYVduODlOUVFPelpoSmhRelJVOS1TeVF3UmJPTV9qeW1CS255OUUzTG5WX2drYi1MNVVsLTc2aUY5STU0SkM1V0dGcG5BWUJHN2dyczVIUVQ1c3JLT1pYdWdXQllHY1RZZGF2UFFIUk4wNlBwLWxORjMwbDJIbDNja2FPeWh0UGpkbFNMdHZjUV9YcnZycnpvY2x3?oc=5",
+      "data": "02/12 20:58"
+    },
+    {
+      "titulo": "Escalação do Fluminense: Marcão treina dois times e deve optar por reservas - ge",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQmhrckR4Z0dmSS1pekRKOG4zVEFmYlNLWmxDdmNGZVFwbWVvSVNOTWZfZGJ1OUc1TkMwb2tyOFJSdGcwZ2ZMOFdmcFF3dFZ0YXMtaGZIcXZYSUh4N1doMHc2UlM0aldKaGw3a1NsM3RwQmJyUEZINTlrVFo2RVh1SmNXTDBWTnhyS2h0c0FCVzg4SUhpc2d3RWc0MUtwZTRtVkRxU0pNZndxRUxISGI5T2FCNlpfRXpUd2cwTXZCVUFkblhEeHFCamxnTm1XNk55YUlOQ0otdVAzR3JJWFHSAewBQVVfeXFMUG0wU0ZiWmQyODNFRFRRNmRLM3phenVJa0hNVF9ZZXNaWEw1ZGhLMjRkLUs3ZjlGLUM3dFBTYTFRMlhlY2RCQzVYQW5BdlNFOGx2WHdwVzhLLWdpaDNuOUlPOURpbGZCd2xzRmVFTFJZWHcyRGZUekFpQW03NmFoNWhqUzBqSXYtOWRxcWg3WjJja1kxa2JMWVRNTFdrVWVVODFHSUY0bE9WM3BCM01nWHVwaFJfY1pQdFZLaEtxdlBoR3l1MnExdHY0UXQ5QWhyZEVweUdtdjdfLVZOZERNNk5Ic1otazRSZ05WVUY?oc=5",
+      "data": "01/12 19:15"
+    },
+    {
       "titulo": "O que fez o Fluminense quebrar a hegemonia do Flamengo no Carioca Feminino - UOL",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTy16VElpVExiS01DNWQ4SXNiaERMamItdXcxSzlZdE9jVncxODhhRTZxUms3XzBQUVNLY05vTXQzbk02LWRPeVEwT0g0V3paTDM4Vl9wSUY4SHo5NWY1Y3dnQnpvcUR1dmtrNlRzSjJUb1pQb05CRWY5SGJXdmE0M2VvWFFreWN6VkswVmJKTEUtX29Cdm4zOFRrOEs1eEgwVWlmTHh6d2Vscnk3MS1NNHZkWXB6TUFqSndXdUJiaVg3aGFscmJGOU9CZUIzNXF5M1h3NFRqMk92UllEbXdn?oc=5",
-      "data": "01/12 23:35"
-    },
-    {
-      "titulo": "Campeãs do Carioca Feminino reforçam o Fluminense na Copinha - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc1RCTFFxQWZybHZIZWktUC1SV015SDV0UHhrb3k3ZzR5d0diejFCLXJwYmNsVUZrbjlMTE9tdnBRam52c1RaSk0tajdvRFQ3ZlhySHMwNVhyQXplOE5EdWYtR1IwSWJNUFEwbF81Wi1CYlhtdHd2alpoLTR6bG9RMGNfeFVYYmNTeFJUQmpYZ3U4X3c2MmRlSEZQSUVzdHc?oc=5",
-      "data": "01/12 23:33"
-    },
-    {
-      "titulo": "Fluminense feminino supera Flamengo na final do Carioca e conquista segundo título da história - ge",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNR1RLY2ZFZVZmajhIcG0wQ3p4d05ITW9pVEhVNXJIRENPR3hHRkNPcWZmWUswYlQyVC1QQXhHWXNIYy0yVWNYdHdGdEJJZDdVSTdsSTd1dDlIbUgtSUxOMXF2elVlT0l3aHBubFlSX2loZ2I0SHNkazM1dlBjbl8wVFhXMDMxdzVBUlVhTnVwb25ncFJOMm4tZkpsVUhYNm5pd0JoSnowYi15dTF0MUY4YUthZGlQZl9oY3ZLT1JwV0NBVnU3U1pOY0VhdGxPd0ZBN25EOUR3Wkhlb1dvZzN0ZjJzR3lKVHNGbHFwOXJhaFFSeXVpTW1CaNIBhwJBVV95cUxOTVVycWtIdWVXMnBqMlVlYkpVNWlLWnFNMXl4UlJfX3E1ZWhjbU85azZpYVhsT19xWjBQVkxGOHEwbTFld040R1lMOXNxdFRPOXFpOVNRLXhfM2RsaEg0WHF1dGJtekYyUUJIU1dtNDBTUWxETmFRV2pFMkp1ZzVTSVZBUElFTWdBOUpoZUNfR3paR2FVQ05GRFpXdTJObG5FTXlPdXFCVnBGWm1oYW8xeGhiRGhDeUxfR0xUQW10OTlHaHYzYUx2ejlqV0VFOEpoeU9SN243dlYwdThJVWtIV2o3N1lEREFnTXlaOFhEZjRQYTBUTHIzVWRERHlvX3dndzVxcnU3TQ?oc=5",
-      "data": "30/11 20:02"
-    },
-    {
-      "titulo": "Fluminense tem até o fim do ano para evitar pagamento milionário ao Santos - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMlktNmF2czhOWmd4clVWdDByQTRaRy1iMktnVTY1d19CMGZuUWpLQ01QMU1QOEo3dW9MekVraVFRc3J6a0tRWi1mdG9LbVFWeGNacHBtUW5oUHFHQXlPWGZKSEw5ZU1XNFVZQVZ5aVhVZXlJRGE2OWZ2eDh4SjdxZFFZcV93dktFOHJyazBpVjh6YjFsa2hBZzYzUk9zbWtBOVlYRjZGbVdRT2JMcTlVVHhVOFVZdzZWUHdIZWh4LW5lR2syM0l5MFRNRUhWS3AtNVplM2c5eUhPV1g2NHVaTXRJX3VYTVdvbDRSLTh4RzgyelltN3Q5Vw?oc=5",
-      "data": "02/12 00:36"
-    },
-    {
-      "titulo": "Red Bull Bragantino x Fluminense: onde assistir, horário e escalações - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWUtnZHFSek1aS1llcThqbl9pY0lTcllDX2ZWQzlZUXl0dTRQNUZpRmFJNGNtbjFIaXZlMHpUMXZqREw5NktySm5kVWVZcHFybDhWbXRzNk5uV1pPTDE5RVFEZVhmUGdaeF9lSU1Uc1lNX2NOZmZ1Wm44OXhvZWsxRnpncE1odlh1bVlpUVhDOXZyX1RPMW5WQlNTbUhfS2I2eDlCeXctelI2cFNROWtkRA?oc=5",
-      "data": "01/12 21:51"
+      "data": "01/12 23:32"
     }
   ],
   "avisos": [
     "Falha ao buscar futebol na TV: Nenhum jogo de futebol encontrado no HTML (o site pode ter mudado de layout).",
-    "Futebol: mantendo dados do último sucesso.",
-    "Falha ao buscar clima de Rio de Janeiro: The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing.",
-    "Falha ao buscar clima de Araruama: The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing.",
-    "Falha ao buscar clima de Itaipava (Petrópolis): The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing.",
-    "Falha ao buscar clima de Teresópolis: The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing."
+    "Futebol: mantendo dados do último sucesso."
   ]
 }
