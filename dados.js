@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "03/12/2026 20:27",
+  "atualizado_em": "04/12/2026 09:42",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,27 +1130,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-03",
-      "time": "18:10",
-      "competition": "Vôlei (SporTV2)",
-      "match": "SESC Flamengo x Pinheiros",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-03",
-      "time": "20:30",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Montes Claros x Guarulhos",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Mackenzie x Brasília",
@@ -1160,7 +1140,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Osasco x Minas",
@@ -1170,7 +1150,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "time": "15:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Itapema-SC",
@@ -1180,7 +1160,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "time": "16:05",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Itapema-SC",
@@ -1190,10 +1170,70 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Fluminense x Brusque",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-04",
+      "time": "10:20",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Vôlei de Praia - Itapema-SC",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-04",
+      "time": "11:10",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Vôlei de Praia - Itapema-SC",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-04",
+      "time": "15:30",
+      "competition": "Vôlei (SporTV2)",
+      "match": "SESI-Bauru x Goiás",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-04",
+      "time": "18:15",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Cruzeiro x Praia Clube",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-04",
+      "time": "20:30",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Minas x Campinas",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-04",
+      "time": "20:30",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Montes Claros x Guarulhos",
       "channels": [
         "SporTV2"
       ]
@@ -1202,58 +1242,58 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 25.3,
-      "temp_min": 22.3,
-      "chance_chuva": 100,
-      "condicao": "Pancadas de chuva"
+      "temp_max": 24.1,
+      "temp_min": 21.3,
+      "chance_chuva": 57,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 26.3,
-      "temp_min": 22.2,
-      "chance_chuva": 100,
-      "condicao": "Pancadas de chuva"
+      "temp_max": 24.1,
+      "temp_min": 21.9,
+      "chance_chuva": 31,
+      "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 25.2,
-      "temp_min": 18.1,
+      "temp_max": 21.0,
+      "temp_min": 16.5,
       "chance_chuva": 100,
       "condicao": "Garoa fraca"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 21.7,
-      "temp_min": 15.7,
+      "temp_max": 17.7,
+      "temp_min": 14.2,
       "chance_chuva": 100,
-      "condicao": "Pancadas de chuva"
+      "condicao": "Garoa"
     }
   ],
   "noticias": [
     {
-      "titulo": "Câmara do Rio aprova venda de potencial construtivo para reforma de Laranjeiras e CT do Fluminense - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMkg4ZjVWZVVybnY0THd2dFQxNUpza0R4cGhNNGpXLWt3clBSYU1wSG93UGJuZzNVMUNtcEk2VTJ2VER5VF9lNVoyT3RtSFFsZHVJdElwRzB2OHVTNElvRW1yUk9OMTNjeVZhMWVNRFpFV3ptZTNaOTl0OG9pNkhhaUxSRmh3OE5zTGpfODFvMlNUVTRrZUdqblJERzFfdUtvcmM3SXZrc0Z3dVY2LV90ajI0b1VmbEx6TnoyWm0tbjhaRjU3TEhJSldlbnh3Y2VRc3c?oc=5",
-      "data": "03/12 21:33"
-    },
-    {
-      "titulo": "Fluminense projeta R$ 228 milhões em venda de jogadores e redução da folha salarial em 30% para 2027 - ge",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPd0N6dGprYV9Vai1DbG1sZDY1RUloX3BrMS03dHBKLTYtcXNqS05DTWRfSXhhaUNvai1fbzhKY1hNR2ZMLWVxU2VkQUJvQ01iczkxZ0V0cTNyeDNUNnZpay1aMjNfU1RyTFo4b3ZxYkZHeHEwLTBtSU1jSG5sTjlpcHBHamNiNF9pelBVaFZuSzg1aWhsNlUxQmc1UU9ocEVKTTA3OWVtNkFvT0xUdGFncjFETEpWQWRldVpOaUNqbFVZVEhYYWk3QW93cC1wTnhBZEpQTUI4RlgyMG9QVXFZYXRRZVVuVXlCamV4LWJ6OElnSHo2dnc0eDB2S0E4dDJMcjJXX3B5TdIBlgJBVV95cUxQNG12eXJONURqdXJVUlY5Sld2cXdZZzE5SkZaeUhmSkl1ZWJwR1BBWjdYTVRmeGVndDg0OEtLQS15OXg4cTlRdHhqYm1rejZhUnV5YlhtUFg5Wm0wdzVmUHl1a0lxYjlkbDg4ZWZidzdTZnNRcVBjaE95S0ZwRUJwT29DY1VlQUtCYUswZWdDZU5pZzh0aGRvWnFUVWRsWjhpYVhSVjc1dWg1Wmx3dTRlS2tnS0pCYUNRa1JXNTM1MTFBdFlLRDZYbXBwU1VzQk91b1l1QklKcFJMZ1o5Wmp4TTZRQ0szcDFyY1hHR2t6eXBjWmlBbHptRWQ0N3phdENOQzdjN2tUeDNjLW9iekxHVG9WOFY3dw?oc=5",
-      "data": "03/12 09:00"
-    },
-    {
-      "titulo": "Atacante do Fluminense dá adeus e faz declaração emocionante - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQ1cyQS1mYUlCbTZZY3FkOGFKOTVWNmZzdUY1Njhfel9Ia2c3c1NCckZsV0hKUTdUWXk3dGNpVFgtS05FR0o5STdOM01uZWVLRnpQZk9kU3c2c3I0Sk1JVEttdHhJQzhwV3NNNmFsQ2FEUjJKS0pLZlpLTEIwamhQV3FfYlNnYVhHSy12QUVaSVJvV2k1UnZaZEpyNFJDdzdCX3Z2T29IalFxNFQtYjEzcEc0dTJaZTRKX2tWQjJFZHhEVlNwOWc0bTRLZlZ6V0FoSlRGRm1DYmR2Ni02Z1A4d1QyYW1Mdw?oc=5",
-      "data": "01/12 23:36"
-    },
-    {
-      "titulo": "Martinelli diz que não tem proposta e garante foco no Fluminense - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONzFYa09jMjM3dXlkd1hOVWE5UGtMZWQ4dGl0VThpaFlGYi1zdjlpU2l2UTY3Rk9NM3o4cWJBRGRySWNUZE5jWEJMZEtqUndnVzEwMEFHUi1BcFZOVU93bk41Xy1UWkVvVDNEdU1fVzI0djNQMU05M0ticTBVV3VxWW9tN053RzlTN2NLTzE1N3YxYmlOSEZuOExLOUgyYnFjZmtKdUI1TVZ1cE92ODk5aVFMc19pYXhweVZPR3RCbGdmNm9qcnfSAcsBQVVfeXFMTnVlR0w4SHBhRWdPQ0VOZEVNVXJ6WVhVcS1leG96VDhld0tLeGp5Q3AtQmp2ODdJclhWVVJsaERsSEhMTWNFZEcyMTV2Z1dnUTZmX21DV01rdkNVemEyM1NFenExcEhKX2JaR3dWTEJwV3NvQ21LVTlxVFp1VEVHZV9wMVJlUTRfa0pqZHNCVVlmN0J6OEwxR2VHYXZ6RkNrTERtZmRmNFE3ZVpFcXpPblh5RGZtQkh1eG9NTGhfTnppUHdKTG45d2NwNms?oc=5",
-      "data": "03/12 16:30"
-    },
-    {
       "titulo": "Bragantino x Fluminense: onde assistir ao vivo, horário e escalações - ge",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQM0hBR2JFZWtTZzU0UkpGRl9TbEZUcXA4a1Yzd0NvTVpPcm9zZ20wdmhLaExzZVRHa3RPX21ERjBYUUkwb01lTjBsQVlWbWRnZ2RkOTE1R2JCQnplOE9XeVpiQl9hZ1NTZkhpTExpMm9yZ2JNWW5XQmo5YVBzd05FZG5EeUhMWEFITDV0TVljMnhTVFd1NkotcmdRUkdSWFBwS0JCdDg5c1laLTJCd0J0dW1SQkQyeUJUcGtDd0hBYzh2LUlzUHlLOE50aDZzZjA0SmdIZURWb1N3WG1mQVFhXzBDOEw2RkJZNEVWTmxIOG9oTm9iaW50VFJR0gGIAkFVX3lxTFA2WFEzLTVGS21hNWM1aUZJR0VFS3RXcVlia1hUaGp5RzN4VnVDb3h1YUNCa0hwVVJrRnNMcTBZb1RQZk9TVEJQQjZ2dXNkRGtoMGsxaXlUZkxqN2ltcnk3MkJSNThYemJCajFpUk5KZjFSNVhSRl9tUjhpWURIV0EtZ3JlRUx4UFFRS0dQdFoxSmlHRldlU2VvUnVVYVJJb3UtZ2JkelhwLVllNGZnVjEtOXV0TlRwSFJRQnRHQUdGZ0d4c1B5VUhDMjdZZzZqM1ZDb3Foc0FjU2NtYnc1b3p3d2pFVUQzRnZHaTVxbTZlY1dydGJybHlVMEEyMGVyWmdaT0JpY21ZdA?oc=5",
       "data": "02/12 06:00"
+    },
+    {
+      "titulo": "Martinelli recebe o prêmio Bola de Prata de melhor volante do Campeonato Brasileiro - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRkJMWnZ4Y2Y4S0hUM2x0aElScENDbzNmbEtwRjkyN0NTMEotLWtnSndqREYxSWRyeHNxZk8tOC03VnFFQXZNWUNvU05JOGFOWEplRUhOX0Vtb1ZCMmhFNk9GdmRZLWtNYUpubWtudmZBM1hMdjBlTnNKc3dVUVZHN1FsZk8zWEd6bnJwMEYtZno4MFRaRi1xdF9JYVVpeE11MnljVmllZWhwclYwaFlPaktzTGJIeEkyZEJtcWRR?oc=5",
+      "data": "03/12 17:02"
+    },
+    {
+      "titulo": "Santos monitora situação de Ganso e pode ser destino de meia tricolor - O Dia",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVWpRYmVTZUhvdlpjX294eWg1WENIS2k3cmhYRE90d05vZ1VJbDJjS1dsSHM4WjlrYmM3MFFMaEEzbF9WYVNVZjI1NEVia3ZCc3NLekhJbGRQZ2FkQThzVUZ3Q2g5TFMwdXFvVWppbkFoZERUdVVpUjN4Y3YzZGlWeXZ1ZHlfNHBTQ016cUpheWFSUnNWTlJZZG9oWGliM0FTb0JUS1RvYURFWFVHQ0JBRFFyOGdjZDJ6ekxkei1RMzZrSkRUY20zZ0lJWUXSAdIBQVVfeXFMT1ZBWEtvRXlRX29NZnkwVXdDb1BLSlpGWXJJN09fTDRuUGRsT3o3MkZIVE5vZ0NvYVRKVGRaTVB0amZ0S01qOTVNbTVjTkdfTEpxeFpOMnU2T01oOXoyXzJMR0U0SUVTNWtrTFhwSkVKSjU0QXppaHVjWU9LWTh4OG4xdE13SXNTYlpxcVFZQzFPSmZKSkpkam4yaHBUYWVoMFdrR0Z2b2tCV19uYm5KUWFncFdQcW9xZkJWRy1zUTBRNTE3QU9zaTg4dFFnZG1EVHp3?oc=5",
+      "data": "02/12 20:40"
+    },
+    {
+      "titulo": "Fluminense descarta negociar Martinelli com o Palmeiras; entenda - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZEZXYmJvalJGY3FWSVkwTDV5Q083cmFiQ2ZpYmRpQ0pLeHFUXzAyT1B2aGtfblBfZkRkNkRWa01ZeTIwaUZKNklQVWxPRVVOZnRNZktpU3J4X0dIVDFqeXJwcUg4ZTNlalBreTU3WnM1bVBOd2pLX2NRRHhVSy0tQ0NPWjRDWXVNWG5zN185U3RWSVZmRUpyNTBOQS1JM1gtVnk0aW4zZzAyZ0tYWTdZOXAzMk9hVXJydlZ6MjZxazRpekNJOU55eWpuaDhUQzJIZGJxRE5leTg5ZFE4M0ZJVHBROHBLS21YcHpMMnV6NXBYV050TTZJSlZ4MA?oc=5",
+      "data": "03/12 10:28"
+    },
+    {
+      "titulo": "FSA vence clássico contra o Fluminense e mantém chance de avançar no Baianão Sub-13 - Folha do Estado da Bahia",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTFJON045X1ZYSHNEb3p4TjVOSHBVUndvRU94WVdNemxULVVUVFNPQlZjTFpieXpKMWRpbm1ZNHg4OHJwTmxKTHNWbnRCT2JkS18zZzBjUlByQTBLaUo3N1NIX2hSNFhpM0JjTWNWS2pZUGoybVk4eHc5SDNWOXNMa21YOXljeWNET2lfUFBvNXFvWFZXbkxua3FPeTd2RjBjQ3JKSm5lLTM2QkJaNnFhMWU5M2xGVDlhdW9NSHViZU5TYnBkcmdlSg?oc=5",
+      "data": "04/12 01:14"
     }
   ],
   "avisos": [
