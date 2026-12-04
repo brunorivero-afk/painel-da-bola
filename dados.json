@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "04/12/2026 09:42",
+  "atualizado_em": "04/12/2026 18:19",
   "jogos": [
     {
       "sport": "futebol",
@@ -1242,43 +1242,48 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 24.1,
-      "temp_min": 21.3,
+      "temp_max": 24.3,
+      "temp_min": 21.1,
       "chance_chuva": 57,
       "condicao": "Garoa fraca"
     },
     {
       "cidade": "Araruama",
       "temp_max": 24.1,
-      "temp_min": 21.9,
+      "temp_min": 21.7,
       "chance_chuva": 31,
       "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 21.0,
+      "temp_max": 21.2,
       "temp_min": 16.5,
-      "chance_chuva": 100,
+      "chance_chuva": 97,
       "condicao": "Garoa fraca"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 17.7,
+      "temp_max": 17.4,
       "temp_min": 14.2,
-      "chance_chuva": 100,
-      "condicao": "Garoa"
+      "chance_chuva": 99,
+      "condicao": "Garoa fraca"
     }
   ],
   "noticias": [
     {
-      "titulo": "Bragantino x Fluminense: onde assistir ao vivo, horário e escalações - ge",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQM0hBR2JFZWtTZzU0UkpGRl9TbEZUcXA4a1Yzd0NvTVpPcm9zZ20wdmhLaExzZVRHa3RPX21ERjBYUUkwb01lTjBsQVlWbWRnZ2RkOTE1R2JCQnplOE9XeVpiQl9hZ1NTZkhpTExpMm9yZ2JNWW5XQmo5YVBzd05FZG5EeUhMWEFITDV0TVljMnhTVFd1NkotcmdRUkdSWFBwS0JCdDg5c1laLTJCd0J0dW1SQkQyeUJUcGtDd0hBYzh2LUlzUHlLOE50aDZzZjA0SmdIZURWb1N3WG1mQVFhXzBDOEw2RkJZNEVWTmxIOG9oTm9iaW50VFJR0gGIAkFVX3lxTFA2WFEzLTVGS21hNWM1aUZJR0VFS3RXcVlia1hUaGp5RzN4VnVDb3h1YUNCa0hwVVJrRnNMcTBZb1RQZk9TVEJQQjZ2dXNkRGtoMGsxaXlUZkxqN2ltcnk3MkJSNThYemJCajFpUk5KZjFSNVhSRl9tUjhpWURIV0EtZ3JlRUx4UFFRS0dQdFoxSmlHRldlU2VvUnVVYVJJb3UtZ2JkelhwLVllNGZnVjEtOXV0TlRwSFJRQnRHQUdGZ0d4c1B5VUhDMjdZZzZqM1ZDb3Foc0FjU2NtYnc1b3p3d2pFVUQzRnZHaTVxbTZlY1dydGJybHlVMEEyMGVyWmdaT0JpY21ZdA?oc=5",
-      "data": "02/12 06:00"
+      "titulo": "Kauã Elias abre o jogo sobre saída do Fluminense: “Salário ia triplicar” - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNVM0dGloTDFDb3FqRVZ3UUQ1NUhXalI3NnVqSWRvSGhDeGFEUmtDOXVkVkMtMXJUVXhJS3JVTERQenZaSl9mVDd4ODlqQzRFRVdRTE5TNldHVkY1TmgwcXVfa2Y3aXBsNF9OYUJ6ckdpcWgxc1FSOVdqUVBhcDVXOEZuTGM1cHF2ck90ZFpBSmgtd3J5YUEyclVnSkY?oc=5",
+      "data": "04/12 01:30"
     },
     {
-      "titulo": "Martinelli recebe o prêmio Bola de Prata de melhor volante do Campeonato Brasileiro - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRkJMWnZ4Y2Y4S0hUM2x0aElScENDbzNmbEtwRjkyN0NTMEotLWtnSndqREYxSWRyeHNxZk8tOC03VnFFQXZNWUNvU05JOGFOWEplRUhOX0Vtb1ZCMmhFNk9GdmRZLWtNYUpubWtudmZBM1hMdjBlTnNKc3dVUVZHN1FsZk8zWEd6bnJwMEYtZno4MFRaRi1xdF9JYVVpeE11MnljVmllZWhwclYwaFlPaktzTGJIeEkyZEJtcWRR?oc=5",
-      "data": "03/12 17:02"
+      "titulo": "Ganso vive noite apagada em meio à novela no Fluminense; saiba situação do jogador - ge",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRm1HeU5QUzBjZFZMczFSQm5DWlgwUFFNRWFzdjMycWs0akt0dTVFMVpxakVtblBHR2J2UjJWVW91ekg3SVNaNVFGQnFrQkdjZVZFam9vbDVVZXpwbGpfemJ4YUxyS0NvNFZoVkxrUDczdnExdENLX1VKSklDY3c1RzNIV29WYTFPZTItMHF6NUtFOVRIRk83M2hKbjZKSlhtWjRpRHk3STBUbDdES3ljblF4RjlwNVR5TXNBcHN3UDZ2SHV3a3BPdnFTZFJJMGt6U29vZElqLWhmQ191TVRXLWNHRHJEZ3fSAfYBQVVfeXFMTjV5SXlyV2V3X2F0cy1KbmFkQUlPOHRLNndMX1VPTG9RWFZPdmtSS2otTC1xVDJOaU1VN3I2eGl1ZkpTbkFid3FSVWVVSjRQWWxxc3gwU2RIM2hIVzE2NWFmZU56SmZFLVREYU5kWXNSUnhQbGtyRGdJTG5lT3BoRnk3Z0ZHaFJlME5BMThWLVFiaHdlUXdyTVpjZXhqR3BZaDZUaWtEZm81UkpWa1R3aUtLNm1aNElxTEhiRVBpOExuMC1vb21uRVgyV01GQ29PenJ2aF9fN09MWXVxV0ZuVEpfUmc5Q04yOUJ3UWdPLTJMOXV5dFpn?oc=5",
+      "data": "03/12 15:00"
+    },
+    {
+      "titulo": "Neymar expressa desejo de ter Ganso no Santos: “Só falar com o CEO” - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEIzMXB3blFsX1BGNUJ2dGJsLTJsLTNWSjMta3FERFFfYkhoU21uOU9TRFBJNmpvb2Qwa2xpd04wck03aTVXOFN1V0d1S0EwQ2xLNmpHVFdzUk9JVXI4MmZsU05MNldoTUhFTDI2LWNOejVVaF95T3FaVUJDTVAwWU41cVNkYUx5a3FKUXhXZ3E3SUJvYXc?oc=5",
+      "data": "04/12 20:10"
     },
     {
       "titulo": "Santos monitora situação de Ganso e pode ser destino de meia tricolor - O Dia",
@@ -1286,14 +1291,9 @@
       "data": "02/12 20:40"
     },
     {
-      "titulo": "Fluminense descarta negociar Martinelli com o Palmeiras; entenda - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZEZXYmJvalJGY3FWSVkwTDV5Q083cmFiQ2ZpYmRpQ0pLeHFUXzAyT1B2aGtfblBfZkRkNkRWa01ZeTIwaUZKNklQVWxPRVVOZnRNZktpU3J4X0dIVDFqeXJwcUg4ZTNlalBreTU3WnM1bVBOd2pLX2NRRHhVSy0tQ0NPWjRDWXVNWG5zN185U3RWSVZmRUpyNTBOQS1JM1gtVnk0aW4zZzAyZ0tYWTdZOXAzMk9hVXJydlZ6MjZxazRpekNJOU55eWpuaDhUQzJIZGJxRE5leTg5ZFE4M0ZJVHBROHBLS21YcHpMMnV6NXBYV050TTZJSlZ4MA?oc=5",
-      "data": "03/12 10:28"
-    },
-    {
-      "titulo": "FSA vence clássico contra o Fluminense e mantém chance de avançar no Baianão Sub-13 - Folha do Estado da Bahia",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTFJON045X1ZYSHNEb3p4TjVOSHBVUndvRU94WVdNemxULVVUVFNPQlZjTFpieXpKMWRpbm1ZNHg4OHJwTmxKTHNWbnRCT2JkS18zZzBjUlByQTBLaUo3N1NIX2hSNFhpM0JjTWNWS2pZUGoybVk4eHc5SDNWOXNMa21YOXljeWNET2lfUFBvNXFvWFZXbkxua3FPeTd2RjBjQ3JKSm5lLTM2QkJaNnFhMWU5M2xGVDlhdW9NSHViZU5TYnBkcmdlSg?oc=5",
-      "data": "04/12 01:14"
+      "titulo": "Câmara do Rio aprova venda de potencial construtivo para reforma de Laranjeiras e CT do Fluminense - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMkg4ZjVWZVVybnY0THd2dFQxNUpza0R4cGhNNGpXLWt3clBSYU1wSG93UGJuZzNVMUNtcEk2VTJ2VER5VF9lNVoyT3RtSFFsZHVJdElwRzB2OHVTNElvRW1yUk9OMTNjeVZhMWVNRFpFV3ptZTNaOTl0OG9pNkhhaUxSRmh3OE5zTGpfODFvMlNUVTRrZUdqblJERzFfdUtvcmM3SXZrc0Z3dVY2LV90ajI0b1VmbEx6TnoyWm0tbjhaRjU3TEhJSldlbnh3Y2VRc3c?oc=5",
+      "data": "03/12 21:33"
     }
   ],
   "avisos": [
