@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "05/12/2026 00:17",
+  "atualizado_em": "05/12/2026 09:52",
   "jogos": [
     {
       "sport": "futebol",
@@ -1222,58 +1222,58 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 24.4,
-      "temp_min": 19.7,
-      "chance_chuva": 76,
-      "condicao": "Garoa"
+      "temp_max": 25.1,
+      "temp_min": 21.1,
+      "chance_chuva": 91,
+      "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 25.0,
-      "temp_min": 20.4,
-      "chance_chuva": 28,
-      "condicao": "Garoa fraca"
+      "temp_max": 25.3,
+      "temp_min": 21.0,
+      "chance_chuva": 30,
+      "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 19.9,
-      "temp_min": 14.9,
-      "chance_chuva": 98,
+      "temp_max": 20.0,
+      "temp_min": 15.2,
+      "chance_chuva": 97,
       "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 19.7,
-      "temp_min": 12.8,
-      "chance_chuva": 89,
-      "condicao": "Garoa forte"
+      "temp_max": 19.5,
+      "temp_min": 13.0,
+      "chance_chuva": 97,
+      "condicao": "Pancadas de chuva"
     }
   ],
   "noticias": [
+    {
+      "titulo": "Mercado da bola do Fluminense para 2027: veja reforços, saídas e negociações do clube - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMkhYTENBSDVOQ1VWajRrVXpIa3J2czZVTy1mS0VKcVRkTGN4TWctMGNlV2RmYjcxN0JSVTRCblhyU005SEpZOGRWOXY1V2lzV0RYUW90UjNya1BqUnVBa1ZveHVmNVF5czJnUXZqRGNZZENuNlZNeklaMUNMR0F2TWJ4YmQ0ZWZOeFA2X05jbjh4bkVlSjlhWXFxRTRBVEU2QWw1VWpZSkZRUnNQQXNVTmdCVi0wY0cwelREU1FRU05BdHJwNUFuaFZ0LTBXRW9WSWFPdHUwaHZzZmN0S2lvLXVCaEFkZ1BVWUdBSDdFOFdfS1BrUERuSDY1M1pVck5Ha05r?oc=5",
+      "data": "05/12 12:44"
+    },
+    {
+      "titulo": "Em fim de contrato com o Fluminense, Ganso admite possibilidade de voltar ao Santos: \"Neymar quer conversar\" - ge",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORXN1V2Vsc1JITGltTnpHVnc4Y3BnZGtaV1VqU1ZOQ2tyOVA5UWZYWGlnQ0M4bUdUenVldWtCcjhKNnBoZmNSNnFBZUFFMUJ2RkwyZXg0TV9JUmFpM3NlT3JLRVgybVJYQmE4aWRYdmRSSWY3RGd1dHkxLUZXMklIa3JLVWN3aG9oOW1MMll4UEFhaHNocHRzWlhkLTdvWTUteHhpSzRkWDJWRzJxRGJqRVVRZjNJTHY2TWk4N0ROTVJXRFZobE5vMDJIMEh2ZzFmYWdrbjVmZThuUnpEVVByVW5vYVNlOW9iSmRwVmt5WklSNmk0WUtDc3doVHZkbW9jNHRMUjBR0gGUAkFVX3lxTE5DMlZNN2hyRUJTY0dZZ25ZN2tBVTVLRWV2MzVtQlkyczJ6b1Nxakk0bjkwdFE3MUswTkZXU3RET3lmR2gxSFFJYUwyWmpocHBHdlBtM2JadFFLR2NyMnRuVUFtd1dyeHhjX1lGcUI1SW9GbVUtSTV6bEo5ckhkbWpQN2V4U3FmVmNGeWJTRHFRYmhsVEp1OFpFSXJiYjdxWUp0TlFEaDVkWWJKcnhBQzV5c3l3WHVMMlhONUExejZ4OENxNUFzRUVBVWsta29HTFBqRmFGT2Z4Qml0aTBLS1NOREVpVDExTzN2RGdsUThYalpLeGl1NWZfX1hwYlV2blVfSFk3cFhMa1dkRG9BdGZaMXhBeQ?oc=5",
+      "data": "04/12 19:42"
+    },
     {
       "titulo": "Áudio vazado de Thiago Silva gera atrito nos bastidores do Fluminense - O Dia",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObTE4d3BXTG1jQzBIUXJxTkRYb0ZvcXowVjR0VzJkb1VVTXNRVFVJNUZDV3NNTmVHTUVJaC1IcjNxSHFpV3BzWlByWEtfWmlXWGY0N251Ukc3M19sanVDVld3cG5ZRXRaLVh0SldLWmJDdEMwMERzaXNJTjdPY0ItWEpacmVBWkh0TXVTaURsTHlCN3gxM3JwMWo2Uko5V0JYSktTd281a0wzNHFYaGJ2aFJJNDBhQlJBY1pza2prdGVVUDlGNXZzY2NmY2vSAdIBQVVfeXFMUEdsa1Y0OXJUTGY5V0dtS0VXWmxxTEVUekUwaHAtQlQwZHFhOG1qc0RZMmNFVm50VWpiOXVjblNlZzRzSnA2UmNpbW10MFRucFl0OUwyT2s4TFdscjVudVRnakllSHgwV1ItT25IaXlYTXlzb2poMFpWbDdPbnRaSEpvMDZ1UkhlclcwaTFOUUh1bFBxblpRRnJoaTlhY2hFUVpfdHZYSTZZeHU5blJBMjl1cXR2UXh4ci1fbWgwd0hqZ2t3Q0ktQ3JxSlNESmgtTTNR?oc=5",
       "data": "04/12 22:31"
     },
     {
-      "titulo": "Fluminense vence o Olympico pela Liga Ouro de Basquete - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWUJpOFQ3QjRoMERBWGs4eW53NktqaWhyNWFRaXNTRXhtRXpfcHBmTmhJODJIWnlnaEV1VllFQk56YU1uQ2VqZ1dzamJteE8zZ21VUmV2V20zbnNXRnJMQndYM1RwMDYxVnRMMkNmRU9uQ3lBb3M5U2tlbksyNHhLSEJwWkJkU1o1bTZhSzU4cDhUa3E1QTUw?oc=5",
-      "data": "05/12 02:13"
+      "titulo": "Sub-15 tricolor disputa Fla-Flu decisivo da Copa Rio neste sábado - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYjJsLXVZLTY0d3pycllDM3Utc0NocHhQUWRzRGowMWtBdW4za1FtdDdQN0hNNnBZdURaYkdnUzJzVWN4cmJoVUdlNTVnM0NDUmZpR0ZzbDRZbFZSdUQ1cFg4Y0FSNE1qOGwzTmNCRlA1Y1VQTmVlWk56aEZWQkpIdmtaUmFWSkZjSl9tVFNqV2FERGxzUGlUWlpxQjV2Q3VYLUJmUm9B?oc=5",
+      "data": "04/12 21:00"
     },
     {
-      "titulo": "Contratações do Fluminense para 2027: veja quem chega, quem fica e quem vai embora - ge",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUlZ2Yjc3cmZmbXVnbklDZ1hoZkE1RGJIUUdyeXJ4aThjS0R2MHp0VWFZTUtEYm5td3RGcEw2OWxNLU1Sd3NvU0xpWU1JM3FWOE5ZbHpQY3IxX0NkNlhyTThYZy01dWV0ZXR5WEVQaVRIRTN2azdVckhOcWRHclZybmxvSWZRQjNlN1NIbk54d2syMHk2U1EtMmFmTVJPcVlfUVIzNVZvb2p2b2ZWekFUZXpNM2Vwd1RvaVJYOHJEMWQxZHRXcXA2djZuNHRWYmFTemM4Q2NRNGZMT2RyX0VQREtDVUVBUdIB9AFBVV95cUxNRzBBY25lWmdENXRLa3pVanNsVDJLM3FPNy01NEowNDZYR1BCT0J0RHVBUHhmNzlRbkVvX1NLRllkWVFPUlZJc1lxR0tRTWV1b2lZbUg0bmlodmdHQjVXcElROGdEVlNGeDhaYUpfNFhFNkZLaGJmRnVaZjVWWjBnWlhHZ0pmU29IWEZ0QlVuYWxMcTJiRWk4anNSdUUwQ00wQ0JxZGstcjh1REpKMU1BUzV6NDZMeFlmSC1ldkp3ZHg5T3g1c1NkTW1ncnBncWgza1ZVRzl1REFzNktpOU93N0NnRzZIdFI0YlJmUUMyUVVkWlgw?oc=5",
-      "data": "04/12 14:34"
-    },
-    {
-      "titulo": "Fluminense planeja reduzir a folha salarial em 30% em 2027 - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZm9lTVVmVzd1UGhNb3hzSXFLVC1RSURFT3ZpR1VDUUZwSWpaYXoxdnVxZ3JTTEdWbnh6ZC1pc0xrck9HOGdMNW9ZVFVNR25aMTBRV2t3aXJQU0ZVYVlnQjVPV29SY1pKeEM0VmhoRWI5QTVLaEtOZHp1UzlFaFJ2WHo2aTBWemxnUXhXazdRRWtaYXlLdzZfa0g2RVhRMnlPTzJ3eFlpS1NzUGNkYzhMOWJKUHJUZ1lYUXNRUWlLSTV3aE5iYWRBUk5fNDNBbms0LWM2S1NKVGNIWnhIQ0NZLU5n?oc=5",
-      "data": "04/12 13:06"
-    },
-    {
-      "titulo": "Soteldo recebe sondagens de 2 clubes estrangeiros - Diário do Rio",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHVzU3Fib2FUQmE0U0p6NTdRN3dLa0JhcFdLWGdKb2NkSGZORkFvTG1vNHdLdnlYNGo3TlNmSWRlcTNiaC02VnhpcUJYTXYyaEJ3R1ROMF9UVmJzY3N1OVp6SDBEOUtkVXNWMV90eFVhY0VZcjlab213V2gwcUppQ0JXUy1GR0lTZHAxc3VnTDQyZzluSFpaZXowSTIxUWdmN3IxWGFDbkRSRGh6?oc=5",
-      "data": "03/12 22:21"
+      "titulo": "Câmara do Rio aprova projeto para reforma das Laranjeiras, sede do Fluminense - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZHFoTjNkTGZhM0U5Y1hFcklRZnkyaERIUHV2U0xUXy0zejIya0JSZmZKdnNTNVZhTzBoLU8wTUR1LW5EQnpOa1oxVm9EZEo0TVVzVElCeUlpTUpaOXBlRWZhUVROb0Zfc3dhQXlFT1NBN2Vxa1lXdmhyV3A2eVJtTjhPTXUxUXB2MFp2UUlYR0tHWFZiTGMyY1Y5VWhQLUFqNWdFemlLaEtldzNtZWkwdTdwYTdSc2s2?oc=5",
+      "data": "04/12 17:42"
     }
   ],
   "avisos": [
