@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "05/12/2026 09:52",
+  "atualizado_em": "05/12/2026 18:05",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,26 +1131,6 @@ window.PAINEL_DATA = {
     {
       "sport": "volei",
       "date": "2026-12-05",
-      "time": "15:15",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Vôlei de Praia - Itapema-SC",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-05",
-      "time": "16:05",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Vôlei de Praia - Itapema-SC",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-05",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Fluminense x Brusque",
@@ -1223,42 +1203,47 @@ window.PAINEL_DATA = {
     {
       "cidade": "Rio de Janeiro",
       "temp_max": 25.1,
-      "temp_min": 21.1,
-      "chance_chuva": 91,
-      "condicao": "Nublado"
+      "temp_min": 20.1,
+      "chance_chuva": 58,
+      "condicao": "Garoa"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 25.3,
-      "temp_min": 21.0,
-      "chance_chuva": 30,
-      "condicao": "Nublado"
+      "temp_max": 24.8,
+      "temp_min": 20.6,
+      "chance_chuva": 8,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 20.0,
+      "temp_max": 18.2,
       "temp_min": 15.2,
-      "chance_chuva": 97,
-      "condicao": "Pancadas de chuva"
+      "chance_chuva": 88,
+      "condicao": "Garoa forte"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 19.5,
+      "temp_max": 18.7,
       "temp_min": 13.0,
-      "chance_chuva": 97,
+      "chance_chuva": 80,
       "condicao": "Pancadas de chuva"
     }
   ],
   "noticias": [
     {
-      "titulo": "Mercado da bola do Fluminense para 2027: veja reforços, saídas e negociações do clube - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMkhYTENBSDVOQ1VWajRrVXpIa3J2czZVTy1mS0VKcVRkTGN4TWctMGNlV2RmYjcxN0JSVTRCblhyU005SEpZOGRWOXY1V2lzV0RYUW90UjNya1BqUnVBa1ZveHVmNVF5czJnUXZqRGNZZENuNlZNeklaMUNMR0F2TWJ4YmQ0ZWZOeFA2X05jbjh4bkVlSjlhWXFxRTRBVEU2QWw1VWpZSkZRUnNQQXNVTmdCVi0wY0cwelREU1FRU05BdHJwNUFuaFZ0LTBXRW9WSWFPdHUwaHZzZmN0S2lvLXVCaEFkZ1BVWUdBSDdFOFdfS1BrUERuSDY1M1pVck5Ha05r?oc=5",
-      "data": "05/12 12:44"
+      "titulo": "Clube inglês sinaliza oferta de mais de R$ 40 mi por promessa do Fluminense - UOL",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLV9XRG5PSFdaYkdEaUNKN093V0hUSWVHRmNlUW9nUDdNVnpiWGtNS0JMMWN6Ml9UZUJxMks0S3J6THZGUnBKc3BWVDU2Y3pfdDZ1eEFZR1lQUU03UGpnUTA5SmJqZExnaVRyRzVQTTNFV0ZZSWh5WElWZ2pCQTMtd3AxZkZfdmdnYWNrTjNvOEZDazVlYnhIRXVwMnlpTy0wcllnMFVKcFNjcDJYUjhIazZMR0RUTzhRNUJSTjVfX3ZZY3FrMlNMdlo0X0I2c1AwRDBXcmFJN2kxTm53N0dV?oc=5",
+      "data": "05/12 19:46"
     },
     {
-      "titulo": "Em fim de contrato com o Fluminense, Ganso admite possibilidade de voltar ao Santos: \"Neymar quer conversar\" - ge",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORXN1V2Vsc1JITGltTnpHVnc4Y3BnZGtaV1VqU1ZOQ2tyOVA5UWZYWGlnQ0M4bUdUenVldWtCcjhKNnBoZmNSNnFBZUFFMUJ2RkwyZXg0TV9JUmFpM3NlT3JLRVgybVJYQmE4aWRYdmRSSWY3RGd1dHkxLUZXMklIa3JLVWN3aG9oOW1MMll4UEFhaHNocHRzWlhkLTdvWTUteHhpSzRkWDJWRzJxRGJqRVVRZjNJTHY2TWk4N0ROTVJXRFZobE5vMDJIMEh2ZzFmYWdrbjVmZThuUnpEVVByVW5vYVNlOW9iSmRwVmt5WklSNmk0WUtDc3doVHZkbW9jNHRMUjBR0gGUAkFVX3lxTE5DMlZNN2hyRUJTY0dZZ25ZN2tBVTVLRWV2MzVtQlkyczJ6b1Nxakk0bjkwdFE3MUswTkZXU3RET3lmR2gxSFFJYUwyWmpocHBHdlBtM2JadFFLR2NyMnRuVUFtd1dyeHhjX1lGcUI1SW9GbVUtSTV6bEo5ckhkbWpQN2V4U3FmVmNGeWJTRHFRYmhsVEp1OFpFSXJiYjdxWUp0TlFEaDVkWWJKcnhBQzV5c3l3WHVMMlhONUExejZ4OENxNUFzRUVBVWsta29HTFBqRmFGT2Z4Qml0aTBLS1NOREVpVDExTzN2RGdsUThYalpLeGl1NWZfX1hwYlV2blVfSFk3cFhMa1dkRG9BdGZaMXhBeQ?oc=5",
-      "data": "04/12 19:42"
+      "titulo": "Fluminense finaliza testes físicos e exames antes das férias; entenda o protocolo - ge",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLWhDM0xFbTJPdU13VHZZMlFxVlcwa0h6cTZmbG81N1ZJMTQwZldFcGFsak1YVS1hdlF3Rlc5M3VfaG5fZW1Mek5UdzdYNVVabmdGOGw1bkU4cDhab012UVRjM2drRXNZc3lUZUUyNnZaM1ozRUlFblN1dFBJc1d0UDFZU3dQWHZPYVgyUlBzcy1IV25aNzJpLWxFSU5nSHdCVlNuVDFKRGlqcldKRjRhcURpTnEtRUFwUXZESktubldaY0VtT25USVRWeVNqNWxkYmFycWZ1elBkVE1oQkJuZ1F3R2xtQdIB9AFBVV95cUxQZHFtd25fbDk1VmZETXBlNEJ5WVFLYjBzeW56MGF5U3lja1lMRTBRYnBKNy1jZmktbFRVQjNuSWtnTHMweGtHeWVSNTF0al8yd2RxclF2QmV1SDNJemhsS2NtUEJ4TGFvZ3BuRGxxYVBuNThDY0NWbzRKTGlkS2lJVkx0NHlTUnFZc2ozQjRoUm5ocWZIams3SzAySEZfc3FMeTJHUHNoYmM1ZlhWRUltMEhlNkJvcl8ybzVtNENNcEh4cWN2NTAtTEIwVzBYQkNUTDBnbWJPVHhJVXRSYlFfZF9NYk11Z1VRQTVZRkZvYjdBRzBx?oc=5",
+      "data": "05/12 19:17"
+    },
+    {
+      "titulo": "Conselho Fiscal aprova orçamento do Fluminense e cobra cortes mais amplos - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSlVlSDhkQUhSZlBLTXN1cjQxaDBwcklETzBFWUlxaDg4WU1ZSzlOTkJUdlVYbjM0S2ljSlZfSV9mNE5LdlhPcWtGUnNnVHl4VkNteE5Lbk5BbWJBcndKc3lZclV1TkJoUW5QTHJJdVZqUEdyWTgxMWNZaC1fbDBLaXo1blEyUTYxR3RlZE1aZXVTc1VTcDIyQzBHM0F6STVZMVFpSlBTelh5bmJMSUtoTDBSS1lzeFMyaU9DYUduUnZoTkhmdkkyWW1aZWpGdDM3MWpFWHJrV3R5d1B0azMyYURzYkk1NmJEZE1ub2dmSzZmTlFlM3pN?oc=5",
+      "data": "05/12 19:15"
     },
     {
       "titulo": "Áudio vazado de Thiago Silva gera atrito nos bastidores do Fluminense - O Dia",
@@ -1266,14 +1251,9 @@ window.PAINEL_DATA = {
       "data": "04/12 22:31"
     },
     {
-      "titulo": "Sub-15 tricolor disputa Fla-Flu decisivo da Copa Rio neste sábado - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYjJsLXVZLTY0d3pycllDM3Utc0NocHhQUWRzRGowMWtBdW4za1FtdDdQN0hNNnBZdURaYkdnUzJzVWN4cmJoVUdlNTVnM0NDUmZpR0ZzbDRZbFZSdUQ1cFg4Y0FSNE1qOGwzTmNCRlA1Y1VQTmVlWk56aEZWQkpIdmtaUmFWSkZjSl9tVFNqV2FERGxzUGlUWlpxQjV2Q3VYLUJmUm9B?oc=5",
-      "data": "04/12 21:00"
-    },
-    {
-      "titulo": "Câmara do Rio aprova projeto para reforma das Laranjeiras, sede do Fluminense - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZHFoTjNkTGZhM0U5Y1hFcklRZnkyaERIUHV2U0xUXy0zejIya0JSZmZKdnNTNVZhTzBoLU8wTUR1LW5EQnpOa1oxVm9EZEo0TVVzVElCeUlpTUpaOXBlRWZhUVROb0Zfc3dhQXlFT1NBN2Vxa1lXdmhyV3A2eVJtTjhPTXUxUXB2MFp2UUlYR0tHWFZiTGMyY1Y5VWhQLUFqNWdFemlLaEtldzNtZWkwdTdwYTdSc2s2?oc=5",
-      "data": "04/12 17:42"
+      "titulo": "Fluminense encara o Corinthians pelas quartas de final da Copinha Feminina - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM1NiVW05blQ5cElVOGFxcVo1Mk16Q3FQeWxpWFVHQ3hQb1dkc1pqZ3VkUnAtUV94NFo0QnBvLWFYWVdMYmpuOXEwZGtMdFBhN0loX2ZTaFpIN0hRSUFRWlo1aFFBaWpBZG5JZ1E5NmYzdlZZdW16Qk5FY1RoOVItVXFORFRHWGt5aXZEVmJmSFcta3Bya1pZLXNIYzdkMjVVaU5WVGxpMnJuOFZDeWloVGJ3?oc=5",
+      "data": "05/12 13:35"
     }
   ],
   "avisos": [
