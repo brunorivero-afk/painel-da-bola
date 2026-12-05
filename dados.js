@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "04/12/2026 18:19",
+  "atualizado_em": "05/12/2026 00:17",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,27 +1130,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-04",
-      "time": "18:10",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Mackenzie x Brasília",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-04",
-      "time": "20:30",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Osasco x Minas",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "time": "15:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Itapema-SC",
@@ -1160,7 +1140,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "time": "16:05",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Itapema-SC",
@@ -1170,7 +1150,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Fluminense x Brusque",
@@ -1180,7 +1160,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "time": "10:20",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Itapema-SC",
@@ -1190,7 +1170,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "time": "11:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Itapema-SC",
@@ -1200,7 +1180,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "time": "15:30",
       "competition": "Vôlei (SporTV2)",
       "match": "SESI-Bauru x Goiás",
@@ -1210,7 +1190,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "time": "18:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Cruzeiro x Praia Clube",
@@ -1220,7 +1200,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Minas x Campinas",
@@ -1230,7 +1210,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Montes Claros x Guarulhos",
@@ -1242,58 +1222,58 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 24.3,
-      "temp_min": 21.1,
-      "chance_chuva": 57,
-      "condicao": "Garoa fraca"
+      "temp_max": 24.4,
+      "temp_min": 19.7,
+      "chance_chuva": 76,
+      "condicao": "Garoa"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 24.1,
-      "temp_min": 21.7,
-      "chance_chuva": 31,
-      "condicao": "Nublado"
+      "temp_max": 25.0,
+      "temp_min": 20.4,
+      "chance_chuva": 28,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 21.2,
-      "temp_min": 16.5,
-      "chance_chuva": 97,
-      "condicao": "Garoa fraca"
+      "temp_max": 19.9,
+      "temp_min": 14.9,
+      "chance_chuva": 98,
+      "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 17.4,
-      "temp_min": 14.2,
-      "chance_chuva": 99,
-      "condicao": "Garoa fraca"
+      "temp_max": 19.7,
+      "temp_min": 12.8,
+      "chance_chuva": 89,
+      "condicao": "Garoa forte"
     }
   ],
   "noticias": [
     {
-      "titulo": "Kauã Elias abre o jogo sobre saída do Fluminense: “Salário ia triplicar” - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNVM0dGloTDFDb3FqRVZ3UUQ1NUhXalI3NnVqSWRvSGhDeGFEUmtDOXVkVkMtMXJUVXhJS3JVTERQenZaSl9mVDd4ODlqQzRFRVdRTE5TNldHVkY1TmgwcXVfa2Y3aXBsNF9OYUJ6ckdpcWgxc1FSOVdqUVBhcDVXOEZuTGM1cHF2ck90ZFpBSmgtd3J5YUEyclVnSkY?oc=5",
-      "data": "04/12 01:30"
+      "titulo": "Áudio vazado de Thiago Silva gera atrito nos bastidores do Fluminense - O Dia",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObTE4d3BXTG1jQzBIUXJxTkRYb0ZvcXowVjR0VzJkb1VVTXNRVFVJNUZDV3NNTmVHTUVJaC1IcjNxSHFpV3BzWlByWEtfWmlXWGY0N251Ukc3M19sanVDVld3cG5ZRXRaLVh0SldLWmJDdEMwMERzaXNJTjdPY0ItWEpacmVBWkh0TXVTaURsTHlCN3gxM3JwMWo2Uko5V0JYSktTd281a0wzNHFYaGJ2aFJJNDBhQlJBY1pza2prdGVVUDlGNXZzY2NmY2vSAdIBQVVfeXFMUEdsa1Y0OXJUTGY5V0dtS0VXWmxxTEVUekUwaHAtQlQwZHFhOG1qc0RZMmNFVm50VWpiOXVjblNlZzRzSnA2UmNpbW10MFRucFl0OUwyT2s4TFdscjVudVRnakllSHgwV1ItT25IaXlYTXlzb2poMFpWbDdPbnRaSEpvMDZ1UkhlclcwaTFOUUh1bFBxblpRRnJoaTlhY2hFUVpfdHZYSTZZeHU5blJBMjl1cXR2UXh4ci1fbWgwd0hqZ2t3Q0ktQ3JxSlNESmgtTTNR?oc=5",
+      "data": "04/12 22:31"
     },
     {
-      "titulo": "Ganso vive noite apagada em meio à novela no Fluminense; saiba situação do jogador - ge",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRm1HeU5QUzBjZFZMczFSQm5DWlgwUFFNRWFzdjMycWs0akt0dTVFMVpxakVtblBHR2J2UjJWVW91ekg3SVNaNVFGQnFrQkdjZVZFam9vbDVVZXpwbGpfemJ4YUxyS0NvNFZoVkxrUDczdnExdENLX1VKSklDY3c1RzNIV29WYTFPZTItMHF6NUtFOVRIRk83M2hKbjZKSlhtWjRpRHk3STBUbDdES3ljblF4RjlwNVR5TXNBcHN3UDZ2SHV3a3BPdnFTZFJJMGt6U29vZElqLWhmQ191TVRXLWNHRHJEZ3fSAfYBQVVfeXFMTjV5SXlyV2V3X2F0cy1KbmFkQUlPOHRLNndMX1VPTG9RWFZPdmtSS2otTC1xVDJOaU1VN3I2eGl1ZkpTbkFid3FSVWVVSjRQWWxxc3gwU2RIM2hIVzE2NWFmZU56SmZFLVREYU5kWXNSUnhQbGtyRGdJTG5lT3BoRnk3Z0ZHaFJlME5BMThWLVFiaHdlUXdyTVpjZXhqR3BZaDZUaWtEZm81UkpWa1R3aUtLNm1aNElxTEhiRVBpOExuMC1vb21uRVgyV01GQ29PenJ2aF9fN09MWXVxV0ZuVEpfUmc5Q04yOUJ3UWdPLTJMOXV5dFpn?oc=5",
-      "data": "03/12 15:00"
+      "titulo": "Fluminense vence o Olympico pela Liga Ouro de Basquete - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWUJpOFQ3QjRoMERBWGs4eW53NktqaWhyNWFRaXNTRXhtRXpfcHBmTmhJODJIWnlnaEV1VllFQk56YU1uQ2VqZ1dzamJteE8zZ21VUmV2V20zbnNXRnJMQndYM1RwMDYxVnRMMkNmRU9uQ3lBb3M5U2tlbksyNHhLSEJwWkJkU1o1bTZhSzU4cDhUa3E1QTUw?oc=5",
+      "data": "05/12 02:13"
     },
     {
-      "titulo": "Neymar expressa desejo de ter Ganso no Santos: “Só falar com o CEO” - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEIzMXB3blFsX1BGNUJ2dGJsLTJsLTNWSjMta3FERFFfYkhoU21uOU9TRFBJNmpvb2Qwa2xpd04wck03aTVXOFN1V0d1S0EwQ2xLNmpHVFdzUk9JVXI4MmZsU05MNldoTUhFTDI2LWNOejVVaF95T3FaVUJDTVAwWU41cVNkYUx5a3FKUXhXZ3E3SUJvYXc?oc=5",
-      "data": "04/12 20:10"
+      "titulo": "Contratações do Fluminense para 2027: veja quem chega, quem fica e quem vai embora - ge",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUlZ2Yjc3cmZmbXVnbklDZ1hoZkE1RGJIUUdyeXJ4aThjS0R2MHp0VWFZTUtEYm5td3RGcEw2OWxNLU1Sd3NvU0xpWU1JM3FWOE5ZbHpQY3IxX0NkNlhyTThYZy01dWV0ZXR5WEVQaVRIRTN2azdVckhOcWRHclZybmxvSWZRQjNlN1NIbk54d2syMHk2U1EtMmFmTVJPcVlfUVIzNVZvb2p2b2ZWekFUZXpNM2Vwd1RvaVJYOHJEMWQxZHRXcXA2djZuNHRWYmFTemM4Q2NRNGZMT2RyX0VQREtDVUVBUdIB9AFBVV95cUxNRzBBY25lWmdENXRLa3pVanNsVDJLM3FPNy01NEowNDZYR1BCT0J0RHVBUHhmNzlRbkVvX1NLRllkWVFPUlZJc1lxR0tRTWV1b2lZbUg0bmlodmdHQjVXcElROGdEVlNGeDhaYUpfNFhFNkZLaGJmRnVaZjVWWjBnWlhHZ0pmU29IWEZ0QlVuYWxMcTJiRWk4anNSdUUwQ00wQ0JxZGstcjh1REpKMU1BUzV6NDZMeFlmSC1ldkp3ZHg5T3g1c1NkTW1ncnBncWgza1ZVRzl1REFzNktpOU93N0NnRzZIdFI0YlJmUUMyUVVkWlgw?oc=5",
+      "data": "04/12 14:34"
     },
     {
-      "titulo": "Santos monitora situação de Ganso e pode ser destino de meia tricolor - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVWpRYmVTZUhvdlpjX294eWg1WENIS2k3cmhYRE90d05vZ1VJbDJjS1dsSHM4WjlrYmM3MFFMaEEzbF9WYVNVZjI1NEVia3ZCc3NLekhJbGRQZ2FkQThzVUZ3Q2g5TFMwdXFvVWppbkFoZERUdVVpUjN4Y3YzZGlWeXZ1ZHlfNHBTQ016cUpheWFSUnNWTlJZZG9oWGliM0FTb0JUS1RvYURFWFVHQ0JBRFFyOGdjZDJ6ekxkei1RMzZrSkRUY20zZ0lJWUXSAdIBQVVfeXFMT1ZBWEtvRXlRX29NZnkwVXdDb1BLSlpGWXJJN09fTDRuUGRsT3o3MkZIVE5vZ0NvYVRKVGRaTVB0amZ0S01qOTVNbTVjTkdfTEpxeFpOMnU2T01oOXoyXzJMR0U0SUVTNWtrTFhwSkVKSjU0QXppaHVjWU9LWTh4OG4xdE13SXNTYlpxcVFZQzFPSmZKSkpkam4yaHBUYWVoMFdrR0Z2b2tCV19uYm5KUWFncFdQcW9xZkJWRy1zUTBRNTE3QU9zaTg4dFFnZG1EVHp3?oc=5",
-      "data": "02/12 20:40"
+      "titulo": "Fluminense planeja reduzir a folha salarial em 30% em 2027 - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZm9lTVVmVzd1UGhNb3hzSXFLVC1RSURFT3ZpR1VDUUZwSWpaYXoxdnVxZ3JTTEdWbnh6ZC1pc0xrck9HOGdMNW9ZVFVNR25aMTBRV2t3aXJQU0ZVYVlnQjVPV29SY1pKeEM0VmhoRWI5QTVLaEtOZHp1UzlFaFJ2WHo2aTBWemxnUXhXazdRRWtaYXlLdzZfa0g2RVhRMnlPTzJ3eFlpS1NzUGNkYzhMOWJKUHJUZ1lYUXNRUWlLSTV3aE5iYWRBUk5fNDNBbms0LWM2S1NKVGNIWnhIQ0NZLU5n?oc=5",
+      "data": "04/12 13:06"
     },
     {
-      "titulo": "Câmara do Rio aprova venda de potencial construtivo para reforma de Laranjeiras e CT do Fluminense - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMkg4ZjVWZVVybnY0THd2dFQxNUpza0R4cGhNNGpXLWt3clBSYU1wSG93UGJuZzNVMUNtcEk2VTJ2VER5VF9lNVoyT3RtSFFsZHVJdElwRzB2OHVTNElvRW1yUk9OMTNjeVZhMWVNRFpFV3ptZTNaOTl0OG9pNkhhaUxSRmh3OE5zTGpfODFvMlNUVTRrZUdqblJERzFfdUtvcmM3SXZrc0Z3dVY2LV90ajI0b1VmbEx6TnoyWm0tbjhaRjU3TEhJSldlbnh3Y2VRc3c?oc=5",
-      "data": "03/12 21:33"
+      "titulo": "Soteldo recebe sondagens de 2 clubes estrangeiros - Diário do Rio",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHVzU3Fib2FUQmE0U0p6NTdRN3dLa0JhcFdLWGdKb2NkSGZORkFvTG1vNHdLdnlYNGo3TlNmSWRlcTNiaC02VnhpcUJYTXYyaEJ3R1ROMF9UVmJzY3N1OVp6SDBEOUtkVXNWMV90eFVhY0VZcjlab213V2gwcUppQ0JXUy1GR0lTZHAxc3VnTDQyZzluSFpaZXowSTIxUWdmN3IxWGFDbkRSRGh6?oc=5",
+      "data": "03/12 22:21"
     }
   ],
   "avisos": [
