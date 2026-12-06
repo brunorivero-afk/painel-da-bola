@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "05/12/2026 18:05",
+  "atualizado_em": "05/12/2026 23:55",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,16 +1131,6 @@ window.PAINEL_DATA = {
     {
       "sport": "volei",
       "date": "2026-12-05",
-      "time": "18:10",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Fluminense x Brusque",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-05",
       "time": "10:20",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Itapema-SC",
@@ -1203,42 +1193,42 @@ window.PAINEL_DATA = {
     {
       "cidade": "Rio de Janeiro",
       "temp_max": 25.1,
-      "temp_min": 20.1,
-      "chance_chuva": 58,
-      "condicao": "Garoa"
+      "temp_min": 20.0,
+      "chance_chuva": 90,
+      "condicao": "Chuva fraca"
     },
     {
       "cidade": "Araruama",
       "temp_max": 24.8,
-      "temp_min": 20.6,
-      "chance_chuva": 8,
+      "temp_min": 20.2,
+      "chance_chuva": 51,
       "condicao": "Garoa fraca"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
       "temp_max": 18.2,
       "temp_min": 15.2,
-      "chance_chuva": 88,
-      "condicao": "Garoa forte"
+      "chance_chuva": 100,
+      "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Teresópolis",
       "temp_max": 18.7,
       "temp_min": 13.0,
-      "chance_chuva": 80,
+      "chance_chuva": 98,
       "condicao": "Pancadas de chuva"
     }
   ],
   "noticias": [
     {
-      "titulo": "Clube inglês sinaliza oferta de mais de R$ 40 mi por promessa do Fluminense - UOL",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLV9XRG5PSFdaYkdEaUNKN093V0hUSWVHRmNlUW9nUDdNVnpiWGtNS0JMMWN6Ml9UZUJxMks0S3J6THZGUnBKc3BWVDU2Y3pfdDZ1eEFZR1lQUU03UGpnUTA5SmJqZExnaVRyRzVQTTNFV0ZZSWh5WElWZ2pCQTMtd3AxZkZfdmdnYWNrTjNvOEZDazVlYnhIRXVwMnlpTy0wcllnMFVKcFNjcDJYUjhIazZMR0RUTzhRNUJSTjVfX3ZZY3FrMlNMdlo0X0I2c1AwRDBXcmFJN2kxTm53N0dV?oc=5",
-      "data": "05/12 19:46"
+      "titulo": "Thiago Silva envia áudio por engano e causa mal-estar no Fluminense - UOL",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdVFiODAxWG1pN0NjZTZBaFVDYnNYRkZERWhDN2RjU2FwZ3lNRzhSUGRfWmdnei0wR3luXzBPRVE0M1YxRWtTaTUwbktjUHRyYXE5eUY2RkpyVl9uaTl4ZXhwVlRkZ2JEWHlvTGZQblJwZVNHNjI3MkhhemxKbTdYeU1aeTNyaWY3TzVvQ0RyaG5sWU9XLWNCYmFOQ2JZMDVFblZqcEtFTkhnYVZCc0d1VjBxbzVLajdyRmQ2THVQQ190MHc?oc=5",
+      "data": "05/12 21:00"
     },
     {
-      "titulo": "Fluminense finaliza testes físicos e exames antes das férias; entenda o protocolo - ge",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLWhDM0xFbTJPdU13VHZZMlFxVlcwa0h6cTZmbG81N1ZJMTQwZldFcGFsak1YVS1hdlF3Rlc5M3VfaG5fZW1Mek5UdzdYNVVabmdGOGw1bkU4cDhab012UVRjM2drRXNZc3lUZUUyNnZaM1ozRUlFblN1dFBJc1d0UDFZU3dQWHZPYVgyUlBzcy1IV25aNzJpLWxFSU5nSHdCVlNuVDFKRGlqcldKRjRhcURpTnEtRUFwUXZESktubldaY0VtT25USVRWeVNqNWxkYmFycWZ1elBkVE1oQkJuZ1F3R2xtQdIB9AFBVV95cUxQZHFtd25fbDk1VmZETXBlNEJ5WVFLYjBzeW56MGF5U3lja1lMRTBRYnBKNy1jZmktbFRVQjNuSWtnTHMweGtHeWVSNTF0al8yd2RxclF2QmV1SDNJemhsS2NtUEJ4TGFvZ3BuRGxxYVBuNThDY0NWbzRKTGlkS2lJVkx0NHlTUnFZc2ozQjRoUm5ocWZIams3SzAySEZfc3FMeTJHUHNoYmM1ZlhWRUltMEhlNkJvcl8ybzVtNENNcEh4cWN2NTAtTEIwVzBYQkNUTDBnbWJPVHhJVXRSYlFfZF9NYk11Z1VRQTVZRkZvYjdBRzBx?oc=5",
-      "data": "05/12 19:17"
+      "titulo": "Contratações do Fluminense para 2027: veja quem chega, quem fica e quem vai embora - ge",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUlZ2Yjc3cmZmbXVnbklDZ1hoZkE1RGJIUUdyeXJ4aThjS0R2MHp0VWFZTUtEYm5td3RGcEw2OWxNLU1Sd3NvU0xpWU1JM3FWOE5ZbHpQY3IxX0NkNlhyTThYZy01dWV0ZXR5WEVQaVRIRTN2azdVckhOcWRHclZybmxvSWZRQjNlN1NIbk54d2syMHk2U1EtMmFmTVJPcVlfUVIzNVZvb2p2b2ZWekFUZXpNM2Vwd1RvaVJYOHJEMWQxZHRXcXA2djZuNHRWYmFTemM4Q2NRNGZMT2RyX0VQREtDVUVBUdIB9AFBVV95cUxNRzBBY25lWmdENXRLa3pVanNsVDJLM3FPNy01NEowNDZYR1BCT0J0RHVBUHhmNzlRbkVvX1NLRllkWVFPUlZJc1lxR0tRTWV1b2lZbUg0bmlodmdHQjVXcElROGdEVlNGeDhaYUpfNFhFNkZLaGJmRnVaZjVWWjBnWlhHZ0pmU29IWEZ0QlVuYWxMcTJiRWk4anNSdUUwQ00wQ0JxZGstcjh1REpKMU1BUzV6NDZMeFlmSC1ldkp3ZHg5T3g1c1NkTW1ncnBncWgza1ZVRzl1REFzNktpOU93N0NnRzZIdFI0YlJmUUMyUVVkWlgw?oc=5",
+      "data": "04/12 14:34"
     },
     {
       "titulo": "Conselho Fiscal aprova orçamento do Fluminense e cobra cortes mais amplos - Terra",
@@ -1246,9 +1236,9 @@ window.PAINEL_DATA = {
       "data": "05/12 19:15"
     },
     {
-      "titulo": "Áudio vazado de Thiago Silva gera atrito nos bastidores do Fluminense - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObTE4d3BXTG1jQzBIUXJxTkRYb0ZvcXowVjR0VzJkb1VVTXNRVFVJNUZDV3NNTmVHTUVJaC1IcjNxSHFpV3BzWlByWEtfWmlXWGY0N251Ukc3M19sanVDVld3cG5ZRXRaLVh0SldLWmJDdEMwMERzaXNJTjdPY0ItWEpacmVBWkh0TXVTaURsTHlCN3gxM3JwMWo2Uko5V0JYSktTd281a0wzNHFYaGJ2aFJJNDBhQlJBY1pza2prdGVVUDlGNXZzY2NmY2vSAdIBQVVfeXFMUEdsa1Y0OXJUTGY5V0dtS0VXWmxxTEVUekUwaHAtQlQwZHFhOG1qc0RZMmNFVm50VWpiOXVjblNlZzRzSnA2UmNpbW10MFRucFl0OUwyT2s4TFdscjVudVRnakllSHgwV1ItT25IaXlYTXlzb2poMFpWbDdPbnRaSEpvMDZ1UkhlclcwaTFOUUh1bFBxblpRRnJoaTlhY2hFUVpfdHZYSTZZeHU5blJBMjl1cXR2UXh4ci1fbWgwd0hqZ2t3Q0ktQ3JxSlNESmgtTTNR?oc=5",
-      "data": "04/12 22:31"
+      "titulo": "Mercado da bola do Fluminense para 2027: veja reforços, saídas e negociações do clube - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMkhYTENBSDVOQ1VWajRrVXpIa3J2czZVTy1mS0VKcVRkTGN4TWctMGNlV2RmYjcxN0JSVTRCblhyU005SEpZOGRWOXY1V2lzV0RYUW90UjNya1BqUnVBa1ZveHVmNVF5czJnUXZqRGNZZENuNlZNeklaMUNMR0F2TWJ4YmQ0ZWZOeFA2X05jbjh4bkVlSjlhWXFxRTRBVEU2QWw1VWpZSkZRUnNQQXNVTmdCVi0wY0cwelREU1FRU05BdHJwNUFuaFZ0LTBXRW9WSWFPdHUwaHZzZmN0S2lvLXVCaEFkZ1BVWUdBSDdFOFdfS1BrUERuSDY1M1pVck5Ha05r?oc=5",
+      "data": "05/12 12:44"
     },
     {
       "titulo": "Fluminense encara o Corinthians pelas quartas de final da Copinha Feminina - Fluminense Football Club",
