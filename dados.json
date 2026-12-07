@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "06/12/2026 22:41",
+  "atualizado_em": "07/12/2026 07:54",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,7 +1130,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "time": "18:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Cruzeiro x Praia Clube",
@@ -1140,7 +1140,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Minas x Campinas",
@@ -1150,7 +1150,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "time": "09:50",
       "competition": "Vôlei (SporTV2)",
       "match": "NEC Red Rockets Kawasaki x Eczacibasi Peron Istanbul",
@@ -1160,7 +1160,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "time": "13:20",
       "competition": "Vôlei (SporTV2)",
       "match": "Vakifbank Sk x Zhetysu VC",
@@ -1170,7 +1170,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "time": "16:40",
       "competition": "Vôlei (SporTV2)",
       "match": "SESI-Bauru x Al Ahly SC",
@@ -1180,7 +1180,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "time": "20:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Osasco x Club Alianza Lima",
@@ -1190,7 +1190,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "time": "09:50",
       "competition": "Vôlei (SporTV2)",
       "match": "Vakifbank Sk x Al Ahly",
@@ -1200,7 +1200,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "time": "13:20",
       "competition": "Vôlei (SporTV2)",
       "match": "NEC Red Rockets Kawasaki x Club Alianza Lima",
@@ -1210,7 +1210,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Brasília x Londrina",
@@ -1220,7 +1220,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Paulistano Barueri x Fluminense",
@@ -1230,7 +1230,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "time": "09:50",
       "competition": "Vôlei (SporTV2)",
       "match": "Al Ahly x Zhetysu VC",
@@ -1240,7 +1240,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "time": "13:20",
       "competition": "Vôlei (SporTV2)",
       "match": "Eczacibasi Peron Istanbul x Club Alianza Lima",
@@ -1250,7 +1250,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "time": "16:40",
       "competition": "Vôlei (SporTV2)",
       "match": "Vakifbank Sk x SESI-Bauru",
@@ -1260,7 +1260,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "time": "19:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Cruzeiro x Goiás",
@@ -1272,31 +1272,31 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 22.8,
-      "temp_min": 20.0,
-      "chance_chuva": 100,
-      "condicao": "Garoa forte"
+      "temp_max": 30.0,
+      "temp_min": 21.4,
+      "chance_chuva": 60,
+      "condicao": "Garoa"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 22.7,
-      "temp_min": 20.0,
-      "chance_chuva": 100,
-      "condicao": "Pancadas de chuva"
+      "temp_max": 30.7,
+      "temp_min": 21.8,
+      "chance_chuva": 63,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 17.9,
-      "temp_min": 14.9,
-      "chance_chuva": 100,
-      "condicao": "Chuva fraca"
+      "temp_max": 23.8,
+      "temp_min": 17.0,
+      "chance_chuva": 86,
+      "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 18.8,
-      "temp_min": 14.9,
-      "chance_chuva": 100,
-      "condicao": "Chuva fraca"
+      "temp_max": 23.8,
+      "temp_min": 17.1,
+      "chance_chuva": 88,
+      "condicao": "Pancadas de chuva"
     }
   ],
   "noticias": [
@@ -1306,24 +1306,24 @@
       "data": "06/12 11:01"
     },
     {
-      "titulo": "GRÊMIO 1 X 2 PALMEIRAS – MELHORES MOMENTOS – FINAL COPA DO BRASIL 2026 - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR3dNNDJsM0lfWHBTUW9NMXFndm51NlJPUVpXRU5LWllsZzJzdm1JV1hGb0h1dk90RFk0UTlNZDlqZlNmZ1JxQzJsdHJxMGZncXNKdkQ1MHVlc1dnUUVmcThjNENxRlA2bG9qRVhIcEdfbnVSNmZJSlVuM3JSaGNBVUlnczk5MEUyOGRFeWlyc09wbGM5RU9ROXRZbmFtUjQ?oc=5",
-      "data": "06/12 22:50"
-    },
-    {
-      "titulo": "Coritiba encaminha compra de atacante do Fluminense - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdFJySEdyV09GUTVTMnd2TGZlQ1BpQ1pBTk8teHlncVNNQzJRUEZ5V3dwWUZRMVVtVV9MRnJzSTFmUm4zMTZUZ1J3QzJ1SThJTmhJQ2xXelBIM216MlB1aXZXLWtnTjUtcVBtQVg0MWt1Rng3Y2hINUIyVnRodmptek00Y3dDRlNVRmo5WkNTTHZYcmNUQ1BYTE9kREp5SHVTVGNoUk5rOHJRWDZ0QWNCLTE5M0pfVjRNUlJtM19vNG9WWV9FYThVdlppQWtvWjljLXgyZHliWFowdw?oc=5",
-      "data": "06/12 21:24"
-    },
-    {
-      "titulo": "Santos aguarda definição do futuro de Soteldo para receber valores do Fluminense - ge",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbDUyMk55Q2tZYjVNdkM2eHcwRFpWUDRlczVUc3BpT2FXb3llWHNMT2tLa2dTcDJwNkhUaC1qcW52c1VJWTE3SHRULVE3SFU2eWF2VkVFZFhmRjZxQlJEV2sxTkZoMjZkUHZWaTEtWWpiMFVTd0xyazRSSWd6R2Zuc2U3UUNsMGF1THE1eExzdjVhaXVIbTdEQmY5SlJ3R1BYN2lvM25qemxuVVh1R0JwMEhIVEExeFpVRHZPUDktOVR4NVVObXJFQjBrNDRvcHpFMmszSk1ORTJjVUZId0pibmNaSUQwY3RHdGJ5bUNQdkVhOEVPQUQ4SU1R0gGIAkFVX3lxTE03TXQxRmZnRHJiTmJaVWlrUW1aMUpYNmQtSFBjTlN0WnVPeXVLQWhfaXJPU1A2aVg2YXItNTZVTDdfN0hqbGNOb3Q0ZHhxX2hnQzFJMWJldC1EMjgwX21nTUpMU281LUJ3a3d1ZUNRaDhUb20wSTBEQm9lZVRRQ2lZMEJqb0FhampQRHhyempzeHBNenU4VkVDTVh2bnh3NF91WXotVHV3RHRrRTVwODBnNGp1YzluLVVBd0QxX1lRenRINFk0U1BIUWFUMHJEVzdqS001SERFOHpOTTFkdjM3Y3kxTXZ0N0tUa1JCNUM2T0RaaW1vMWo5XzdLbjlfZ01Bby13OXhTbA?oc=5",
-      "data": "06/12 07:00"
+      "titulo": "Qual foi o gol mais bonito do Fluminense em 2026? Veja candidatos e vote na enquete - ge",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaWdWRnladS1DNHRNVWNoVlRqbVZ2aDBGeTBXRERaS0s2TC02b0w3R3BRbjBGOGhfT2JXdTZmUER2TnhVWHJRNHBGdTl1YnRGWW9KbThWME1veEhVZlpHSml2VDhoYkdkTVlvZ2lFam40WG5RRm1zRWJCNVF6Wl9EUzN6N05ORW5oVVF1TldOd1M4TlBxSTZTU1pFblRRLTB0dHZKTHNxMnFVVmtzOU1TYk1kN1FUOVNLQlNoTi16N3NLVGIySXBqUE54djVCUEp2WGlLQVlUMTNLMFhKTTVOZEN6eGd0aHg10gH3AUFVX3lxTE9qZXNwOWY2UzFvTnNIU2hTUm1ncldvdDFsc1dNNFIxLWN1a0JQT0VlQ2t4Wmp1T0s2MjE2Wk9obVNxSDZEcEtOd3ZlZzB4VE5MT2h6VGNScnlxSVZweVBiRDBXbGxkTjlLNFNfZ2RrRDNVeHVDZUJmSXkwVnlWb0VjU2JlUUxnYWozdFpiTk9Bc1NaNmNKa1dYZGJEX0JuVVhidmV0ZDZjYW93ME8tc0kySVFyODh0WlowaWk1Y1pCRnJTQ0xTUmo0aVZMNzZsS2ZqaVRXVFdDN2MwMk4xaldMV1hfMndLYjZrV1VMa3Q0ZTA1a0RPM28?oc=5",
+      "data": "07/12 07:00"
     },
     {
       "titulo": "Thiago Silva envia áudio por engano e causa mal-estar no Fluminense - UOL",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdVFiODAxWG1pN0NjZTZBaFVDYnNYRkZERWhDN2RjU2FwZ3lNRzhSUGRfWmdnei0wR3luXzBPRVE0M1YxRWtTaTUwbktjUHRyYXE5eUY2RkpyVl9uaTl4ZXhwVlRkZ2JEWHlvTGZQblJwZVNHNjI3MkhhemxKbTdYeU1aeTNyaWY3TzVvQ0RyaG5sWU9XLWNCYmFOQ2JZMDVFblZqcEtFTkhnYVZCc0d1VjBxbzVLajdyRmQ2THVQQ190MHc?oc=5",
       "data": "05/12 21:00"
+    },
+    {
+      "titulo": "Fluminense bate o Brusque Vôlei e volta a vencer na Superliga Feminina - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWNxdk1fNGdNcWUxUTRNa05HbWtBWmlYeEpPdWFyOUFXZ0VneEZpU0pCbi1xNUh2V3dpaHVkeUVRQUpzMGNLZHl3QmFXa21HcmY0ZGlXbDFTRlJVR0p4SnNCaWVZS0VrQVhSSWVLU1JDRHpDNkdLcVE2YjNobXRwN08zdWdlbFB1WXd2d01DaDZNdEZlU0VXYk9fSmVFN3RhUUhOZElFd3V3MUI1?oc=5",
+      "data": "06/12 00:10"
+    },
+    {
+      "titulo": "Veja as possíveis 'barcas' de Botafogo, Flamengo, Fluminense e Vasco - O Dia",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQnJ3OVpFUEJDNUZaWU42U0s3c0pvVmJLT2J3ZUNvX21OMi10NGhMX0dGSlBzWjFSa3JDcHZseWdnYW5TWl9zaWtoR2xrMGkwdG9lSGV6ZjFZai1ucF83VDlDNFZ2UEt5cThZZnpFM3Z4QV91ZC0wMU9IdFliQkVnU3RGUmNmYW5Ub3paZ0N2T1lRUUstWGlhT3JZbmdpektkLWMtUjc3b3g4MVdGNjJabkIybVVjQ0XSAbwBQVVfeXFMTUJTXzUwV1FVdmxGOUVFTWRjdENwc0taWjhuUjNTT3NNVGNWV2tRVkFRa0ttQU92U25CTVhkUkxjcFlNVDNWSGpnRXZWNHpqak9hUDNfOGY5SzlFLTh5a1JaWnBiTDlmMWV5M2tyN1lnQkZXQ2FueWtiREpXREc1enowY0FUdWJPWUYxR2p5emFlMlVQbXBzaHAtbnA2c3hveTFZUEI4eVRyeFJIMEVFREpIYTZTSUh0TV91VzI?oc=5",
+      "data": "06/12 11:00"
     }
   ],
   "avisos": [
