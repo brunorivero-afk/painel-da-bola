@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "06/12/2026 16:47",
+  "atualizado_em": "06/12/2026 22:41",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,16 +1131,6 @@ window.PAINEL_DATA = {
     {
       "sport": "volei",
       "date": "2026-12-06",
-      "time": "15:40",
-      "competition": "Vôlei (SporTV2)",
-      "match": "SESI-Bauru x Goiás",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-06",
       "time": "18:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Cruzeiro x Praia Clube",
@@ -1284,22 +1274,22 @@ window.PAINEL_DATA = {
       "cidade": "Rio de Janeiro",
       "temp_max": 22.8,
       "temp_min": 20.0,
-      "chance_chuva": 96,
+      "chance_chuva": 100,
       "condicao": "Garoa forte"
     },
     {
       "cidade": "Araruama",
       "temp_max": 22.7,
       "temp_min": 20.0,
-      "chance_chuva": 98,
-      "condicao": "Chuva fraca"
+      "chance_chuva": 100,
+      "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 18.0,
+      "temp_max": 17.9,
       "temp_min": 14.9,
       "chance_chuva": 100,
-      "condicao": "Pancadas de chuva"
+      "condicao": "Chuva fraca"
     },
     {
       "cidade": "Teresópolis",
@@ -1311,29 +1301,29 @@ window.PAINEL_DATA = {
   ],
   "noticias": [
     {
-      "titulo": "Clube inglês sinaliza oferta milionária por Riquelme, do Fluminense - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSXlONjNZeFpkX0stSkx1RHk4dDhwUGtnQ3FjZ2x6alpaSTB2OVlrSTQtTmRab1o3ekpsdHByZVFHUHBUUnVLeXg3cFpZS3I5R0piV2IybmdpZEZGeE41X25OQjB4NnJTV0lfajFwcU5rRGpHZ012dTV3T0lFNDNiZERkN2NGRmUwMzlDbFQzaHVNYzFVUzQ4Rw?oc=5",
-      "data": "06/12 00:48"
+      "titulo": "Canobbio vai render bom lucro ao Fluminense - Terra",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNk1ZVFR4MEh2LWk2TUlETS1kamZNenhVbGNBY2c3T0YzWW9XeG1WNFc2N2hvcWlsZ244VjZmYlRPeFhjUXFCbG5xTDVJbXRJYWJWSGRya2h3UVpocHFYaXhTRXhQVk84dVAtdTEwTndkQ2lLZ0FBa3Q2X2RQNGtsOVRlWXRiX1ZtaUFFRzBKeHBEaURkbHJ2WDdDY1hjTVV4NUtWWUdpdVlVbnJhZTBLUnBhbTY4YlBVeWhFUlFJNF9DS0xFcDk1ZGhld0NtS1U?oc=5",
+      "data": "06/12 11:01"
     },
     {
-      "titulo": "Renovação de Ganso com o Fluminense: entenda o cenário e o interesse do Santos - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZEZ5U2hLLTBPSGFMUmV1eUp1ckNZbjF0b3lwUUVmSEliSk56enZZREV5Rm5RbnFRcG1Va19lV2ZjekcxNTBQTGktM2p6VkR2bWNCNXJJUnpDVDF5Uzh3dHQ2Z0pTLWNCOHNRSEFZVHhYWVlDd3gyaUxtejZocy1xWk5rcEJXamMtNE9fVXhkRjhCaGZnbTZkamJCQXhDWGtIQmpEQ0R4RQ?oc=5",
-      "data": "06/12 18:57"
+      "titulo": "GRÊMIO 1 X 2 PALMEIRAS – MELHORES MOMENTOS – FINAL COPA DO BRASIL 2026 - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR3dNNDJsM0lfWHBTUW9NMXFndm51NlJPUVpXRU5LWllsZzJzdm1JV1hGb0h1dk90RFk0UTlNZDlqZlNmZ1JxQzJsdHJxMGZncXNKdkQ1MHVlc1dnUUVmcThjNENxRlA2bG9qRVhIcEdfbnVSNmZJSlVuM3JSaGNBVUlnczk5MEUyOGRFeWlyc09wbGM5RU9ROXRZbmFtUjQ?oc=5",
+      "data": "06/12 22:50"
     },
     {
-      "titulo": "Atleta deixa o Fluminense com um gol e investimento de R$ 14 milhões sem retorno - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYlhCYVFJQkxseGFPM2R6S0NDbkh4X2U2UkdVUE5hUk5Pb3lXQnl3TjhXNzEtckVEeFc1bkZqWGQ4VVYtcEdOdS15djNzcDJ4RjVRdWx0cmVveU5QejNFcWRweGltcktSMm5tSkM4NWktSmZqZTA3a24zSGdGcHpLa082cDVscTAwOTYxeEY0anVkcGVrdDVkVGYxSkR1RkdpaDVHVy1PZF9uUQ?oc=5",
-      "data": "06/12 15:26"
-    },
-    {
-      "titulo": "Questionado por rival, Hulk diz: \"Quero títulos com o Fluminense\" - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM25DdVp1eUtKTkZBcUVnUmx3MGhnWGd5OTI3cEI2TjlEOHRSRW90SmRHYU1VTFlockdqZXMzN2FXeGJLOGloVkNQVm9haHhjWnY3M0ZrbEVzYUlJcU5RTlgxVnZLWHZaaEVmY1JYTncyVGVMcHQzUnk0THlDS2YwVF80a1l2R0hMWkRiM3ZRVjZ5bDdyOHBtYTFMVG56RFlKYnVTXw?oc=5",
-      "data": "06/12 17:41"
+      "titulo": "Coritiba encaminha compra de atacante do Fluminense - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdFJySEdyV09GUTVTMnd2TGZlQ1BpQ1pBTk8teHlncVNNQzJRUEZ5V3dwWUZRMVVtVV9MRnJzSTFmUm4zMTZUZ1J3QzJ1SThJTmhJQ2xXelBIM216MlB1aXZXLWtnTjUtcVBtQVg0MWt1Rng3Y2hINUIyVnRodmptek00Y3dDRlNVRmo5WkNTTHZYcmNUQ1BYTE9kREp5SHVTVGNoUk5rOHJRWDZ0QWNCLTE5M0pfVjRNUlJtM19vNG9WWV9FYThVdlppQWtvWjljLXgyZHliWFowdw?oc=5",
+      "data": "06/12 21:24"
     },
     {
       "titulo": "Santos aguarda definição do futuro de Soteldo para receber valores do Fluminense - ge",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbDUyMk55Q2tZYjVNdkM2eHcwRFpWUDRlczVUc3BpT2FXb3llWHNMT2tLa2dTcDJwNkhUaC1qcW52c1VJWTE3SHRULVE3SFU2eWF2VkVFZFhmRjZxQlJEV2sxTkZoMjZkUHZWaTEtWWpiMFVTd0xyazRSSWd6R2Zuc2U3UUNsMGF1THE1eExzdjVhaXVIbTdEQmY5SlJ3R1BYN2lvM25qemxuVVh1R0JwMEhIVEExeFpVRHZPUDktOVR4NVVObXJFQjBrNDRvcHpFMmszSk1ORTJjVUZId0pibmNaSUQwY3RHdGJ5bUNQdkVhOEVPQUQ4SU1R0gGIAkFVX3lxTE03TXQxRmZnRHJiTmJaVWlrUW1aMUpYNmQtSFBjTlN0WnVPeXVLQWhfaXJPU1A2aVg2YXItNTZVTDdfN0hqbGNOb3Q0ZHhxX2hnQzFJMWJldC1EMjgwX21nTUpMU281LUJ3a3d1ZUNRaDhUb20wSTBEQm9lZVRRQ2lZMEJqb0FhampQRHhyempzeHBNenU4VkVDTVh2bnh3NF91WXotVHV3RHRrRTVwODBnNGp1YzluLVVBd0QxX1lRenRINFk0U1BIUWFUMHJEVzdqS001SERFOHpOTTFkdjM3Y3kxTXZ0N0tUa1JCNUM2T0RaaW1vMWo5XzdLbjlfZ01Bby13OXhTbA?oc=5",
       "data": "06/12 07:00"
+    },
+    {
+      "titulo": "Thiago Silva envia áudio por engano e causa mal-estar no Fluminense - UOL",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdVFiODAxWG1pN0NjZTZBaFVDYnNYRkZERWhDN2RjU2FwZ3lNRzhSUGRfWmdnei0wR3luXzBPRVE0M1YxRWtTaTUwbktjUHRyYXE5eUY2RkpyVl9uaTl4ZXhwVlRkZ2JEWHlvTGZQblJwZVNHNjI3MkhhemxKbTdYeU1aeTNyaWY3TzVvQ0RyaG5sWU9XLWNCYmFOQ2JZMDVFblZqcEtFTkhnYVZCc0d1VjBxbzVLajdyRmQ2THVQQ190MHc?oc=5",
+      "data": "05/12 21:00"
     }
   ],
   "avisos": [
