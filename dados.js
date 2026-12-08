@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "07/12/2026 07:54",
+  "atualizado_em": "07/12/2026 21:16",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,16 +1131,6 @@ window.PAINEL_DATA = {
     {
       "sport": "volei",
       "date": "2026-12-07",
-      "time": "18:15",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Cruzeiro x Praia Clube",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-07",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Minas x Campinas",
@@ -1272,58 +1262,58 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 30.0,
-      "temp_min": 21.4,
-      "chance_chuva": 60,
-      "condicao": "Garoa"
+      "temp_max": 28.4,
+      "temp_min": 21.1,
+      "chance_chuva": 100,
+      "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 30.7,
+      "temp_max": 32.1,
       "temp_min": 21.8,
-      "chance_chuva": 63,
-      "condicao": "Garoa fraca"
+      "chance_chuva": 100,
+      "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 23.8,
-      "temp_min": 17.0,
-      "chance_chuva": 86,
-      "condicao": "Pancadas de chuva"
+      "temp_max": 24.2,
+      "temp_min": 16.9,
+      "chance_chuva": 100,
+      "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 23.8,
+      "temp_max": 23.3,
       "temp_min": 17.1,
-      "chance_chuva": 88,
-      "condicao": "Pancadas de chuva"
+      "chance_chuva": 100,
+      "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Canobbio vai render bom lucro ao Fluminense - Terra",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNk1ZVFR4MEh2LWk2TUlETS1kamZNenhVbGNBY2c3T0YzWW9XeG1WNFc2N2hvcWlsZ244VjZmYlRPeFhjUXFCbG5xTDVJbXRJYWJWSGRya2h3UVpocHFYaXhTRXhQVk84dVAtdTEwTndkQ2lLZ0FBa3Q2X2RQNGtsOVRlWXRiX1ZtaUFFRzBKeHBEaURkbHJ2WDdDY1hjTVV4NUtWWUdpdVlVbnJhZTBLUnBhbTY4YlBVeWhFUlFJNF9DS0xFcDk1ZGhld0NtS1U?oc=5",
-      "data": "06/12 11:01"
+      "titulo": "Ignácio, Savarino, Igor Rabello, Lucho Acosta, Otávio, Alisson, Renê, Samuel Xavier, Ganso, Cano, Hulk, Thiago Silva e Fábio: os 13 jogadores do Fluminense com 30 anos ou mais no elenco em 2026 - Terra",
+      "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQdXhXUVZfbk5XU050MVlYcnlPMjFfTkdLVENydzQ3VFU3T05pNHNiMkxQRk1kTGhydVhyNU1jdnhzYXNaZ0N1ckFUaWVoZkQwaXhuNmw4LTA2ZzBORjQ3M1YzSm5xbU5nTmFpN0o1VTFZRTF1RTkxWkliMGxDMktpX0ZMcDFNWV9PUWtSU3k0S1QzSk9MWnQ1YjZhYWlXOFZpM2o4dVM5cVI0NXRyaExqNXNlQlNHSjJPcFlOMm1STzBoZjU0UFcyWmlKYl8xcVhTOV9VX19GeUljV3NtaXRYT3FhU3dwS1NJUlkyMWQ4aW9BbEcxUmhLY1hqRFVibGFnYzFNd3YxNVlOVTFsLV9IYTVDbUY2RklQeVFGdFpsMUFRaUh5MzV3aE85cTBqa2VJWGgzR2RxbksyeElzTzZaeERNRm1GTkdUNzZBQlkwNDFPd2VWOUJHUzBYNmkzYXlBOTFXdXlOYzd3c2J2VHAwU1MwcExwbURlanBoSU81WkhWdEFXamRV?oc=5",
+      "data": "06/12 20:36"
     },
     {
-      "titulo": "Qual foi o gol mais bonito do Fluminense em 2026? Veja candidatos e vote na enquete - ge",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaWdWRnladS1DNHRNVWNoVlRqbVZ2aDBGeTBXRERaS0s2TC02b0w3R3BRbjBGOGhfT2JXdTZmUER2TnhVWHJRNHBGdTl1YnRGWW9KbThWME1veEhVZlpHSml2VDhoYkdkTVlvZ2lFam40WG5RRm1zRWJCNVF6Wl9EUzN6N05ORW5oVVF1TldOd1M4TlBxSTZTU1pFblRRLTB0dHZKTHNxMnFVVmtzOU1TYk1kN1FUOVNLQlNoTi16N3NLVGIySXBqUE54djVCUEp2WGlLQVlUMTNLMFhKTTVOZEN6eGd0aHg10gH3AUFVX3lxTE9qZXNwOWY2UzFvTnNIU2hTUm1ncldvdDFsc1dNNFIxLWN1a0JQT0VlQ2t4Wmp1T0s2MjE2Wk9obVNxSDZEcEtOd3ZlZzB4VE5MT2h6VGNScnlxSVZweVBiRDBXbGxkTjlLNFNfZ2RrRDNVeHVDZUJmSXkwVnlWb0VjU2JlUUxnYWozdFpiTk9Bc1NaNmNKa1dYZGJEX0JuVVhidmV0ZDZjYW93ME8tc0kySVFyODh0WlowaWk1Y1pCRnJTQ0xTUmo0aVZMNzZsS2ZqaVRXVFdDN2MwMk4xaldMV1hfMndLYjZrV1VMa3Q0ZTA1a0RPM28?oc=5",
-      "data": "07/12 07:00"
+      "titulo": "Thiago Silva, do Fluminense, conclui curso da UEFA e conquista Licença A para treinadores - ge",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTzNiSFZxMDZnbHVTQWtGTWtpMzNDTVQxX05hN2dlZU5yOVpzNFM2c0ZOeWNOVzNraHB3bFMzTmI1WFNaVklNWnNFWF8wdmdXZkxMbHZMNGE0OEJKQnA3MGFHSnE0MC05Tkl5eEZQQ3NVYnlXcDNtWE5UdGRraVNyTmxiTTBMRjZKSXdvOVI2ZVBuOGhtMHR0U0h5eUxuNGhmYjNFZ3psYW5Cd2ZfS2xKbjZudXBTNGJRa2tPNlJCMnR1QjBjNWdnWmVnMENGWmJPRE04WXZ2bEhGTkNpaFl6OEhmX2FwaDc4clZpZU4xRdIB_gFBVV95cUxQQWZDWmJQRk5QUVdseGNwX3JrR2s5SU1yMmFoY2tfb1VUSGh6Y1RrN1VLSzdycktRaUJ5NkZSaE1uZVY4ZzY0SGJVY3B0ODJJTmVFMG1meGhHWk9oZy1pSVRtRTk3SjZOSzJGTks3dXZfNDM4TDlTWlRMWGtud1NiQmxFcVI3TWVvQmZQQVF0YlZ3TTl2RktUdjVhR1pONHd0NE54dnhmMW9KS1I2MWlaOXpFV1lJTFdNZENYTzJacVdUZXJYUVNMc2MyTTRfdUJkUXJUUWZGWTlrRXh2M2hNc1Uzd3o0RHJRZGN2UlBmWDh0UHFESy10ZUU2ZUdKUQ?oc=5",
+      "data": "07/12 20:34"
     },
     {
-      "titulo": "Thiago Silva envia áudio por engano e causa mal-estar no Fluminense - UOL",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdVFiODAxWG1pN0NjZTZBaFVDYnNYRkZERWhDN2RjU2FwZ3lNRzhSUGRfWmdnei0wR3luXzBPRVE0M1YxRWtTaTUwbktjUHRyYXE5eUY2RkpyVl9uaTl4ZXhwVlRkZ2JEWHlvTGZQblJwZVNHNjI3MkhhemxKbTdYeU1aeTNyaWY3TzVvQ0RyaG5sWU9XLWNCYmFOQ2JZMDVFblZqcEtFTkhnYVZCc0d1VjBxbzVLajdyRmQ2THVQQ190MHc?oc=5",
-      "data": "05/12 21:00"
+      "titulo": "Savarino faz balanço de seu primeiro ano no Fluminense: 'Sei que posso' - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQclVqVGtjNnEyUE5HZHdLcV9DRGd4Y2Q3RWpJRWFjY2lkWXR0S3kzRjRyQmNzZ2JjTGVxS0UteHRYZzdFblRzXzRLdC0wU2drTFBjYVZmV2hqWG1XMm94RjBXdGtRb3VUX1R6OVdBYjNQbnd2TTJPS3lOMXBTZlBwZjkwN3ZTRDV4dE9ZNm5Db1llLVVTUDFmMDVYbVZ2MUQ5Rjl6YnJpYVRHdk02MGc?oc=5",
+      "data": "07/12 21:54"
     },
     {
-      "titulo": "Fluminense bate o Brusque Vôlei e volta a vencer na Superliga Feminina - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWNxdk1fNGdNcWUxUTRNa05HbWtBWmlYeEpPdWFyOUFXZ0VneEZpU0pCbi1xNUh2V3dpaHVkeUVRQUpzMGNLZHl3QmFXa21HcmY0ZGlXbDFTRlJVR0p4SnNCaWVZS0VrQVhSSWVLU1JDRHpDNkdLcVE2YjNobXRwN08zdWdlbFB1WXd2d01DaDZNdEZlU0VXYk9fSmVFN3RhUUhOZElFd3V3MUI1?oc=5",
-      "data": "06/12 00:10"
+      "titulo": "Fluminense-PI confirma saída do zagueiro Gabriel Biloca e do volante Rian antes do início da temporada - ge",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcEFjN3BCVkRyZDc4QzhPRU5zbDMtcy1FV0lrY3FOWWtDZEdZeF82UjJmS2F4WFpSdzNiXzR2OUtYTnVLem5hUXhaRVNJX2g1Vi1uM3VQVUxQM253MGtaajdpU0VES01kY2dYMG1yVDZ3eVJVYlpSZkZtbXZVRXkzWm9UYXQ3YjVWX0ZGVlVXZmdxR1ZJU2lubnZpVjRXMDdNejllRE95MktIUXFYUS01OGg4c2gzMTRxT3V4aEdybXV4MGJ4WFBKMDJpSzhZOEd4ZjNLdlJZYy13aXRjQkY5WEpTZ2lQQlZrNTJ5bnZ5bExvb0FnTEhnTFZRci16NDUwc3JveDIxRFQ1b3fSAZoCQVVfeXFMUHdJTjBUR1UxOEpwY0VJbEc2d3pmeG1oSG5hanBDVDlMLTk5TnVHbktVcTVhS25QVkVBSkhJQkVRMVA5YzRaMS1adHFwYWkxXzVEOHNMQkVRWlhWczIwM1VkS1ZFWDFlRmNfZmp3dDltLW5nc0M0MzQ3OUZ2OWhHcmgwN2dhMVRoa0tKMVBSY2JCVzViN240ZzlnMlVqLTk5aEJwYWVrQUtGOVNKWEdTR1E0YWVYMVRzb0t4LUdmWjlQVVpHTDVSVmhnaFZKREg2LXhCYU1GaTlYVUc3Rld6V01WQXc3ZjFSNmdORzctbHhHdnd3WWZjT1A0aUpBVnJhN3Q0VU1SaHBlMUo1S2o1UGp6bHh6T1VTOGRn?oc=5",
+      "data": "07/12 21:16"
     },
     {
-      "titulo": "Veja as possíveis 'barcas' de Botafogo, Flamengo, Fluminense e Vasco - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQnJ3OVpFUEJDNUZaWU42U0s3c0pvVmJLT2J3ZUNvX21OMi10NGhMX0dGSlBzWjFSa3JDcHZseWdnYW5TWl9zaWtoR2xrMGkwdG9lSGV6ZjFZai1ucF83VDlDNFZ2UEt5cThZZnpFM3Z4QV91ZC0wMU9IdFliQkVnU3RGUmNmYW5Ub3paZ0N2T1lRUUstWGlhT3JZbmdpektkLWMtUjc3b3g4MVdGNjJabkIybVVjQ0XSAbwBQVVfeXFMTUJTXzUwV1FVdmxGOUVFTWRjdENwc0taWjhuUjNTT3NNVGNWV2tRVkFRa0ttQU92U25CTVhkUkxjcFlNVDNWSGpnRXZWNHpqak9hUDNfOGY5SzlFLTh5a1JaWnBiTDlmMWV5M2tyN1lnQkZXQ2FueWtiREpXREc1enowY0FUdWJPWUYxR2p5emFlMlVQbXBzaHAtbnA2c3hveTFZUEI4eVRyeFJIMEVFREpIYTZTSUh0TV91VzI?oc=5",
-      "data": "06/12 11:00"
+      "titulo": "Heroína do título de 24, Thainá volta a ser decisiva na Copinha Feminina - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcnRBX2RtMkxqeUFlYWhlaDFfelRuUnpHVGRTbjk2dXNEUUVBZkFZS2ZVb2V6Q3BqdFRZYUR5eUlhMDF1VmRmMmR4T2tQWDdUc0lQNm1PRGRwYktNaThwLTU1emhKTlpTYXFwbU41bnRLUzZLS3RsUy1XdUlURXBtdjBCdmlQZTBWYmlZeGgwZGtUeUlSLWJMcHZMMkpKU2RVd1dvaU1oSm43Q3M0alE?oc=5",
+      "data": "07/12 16:58"
     }
   ],
   "avisos": [
