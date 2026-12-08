@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "08/12/2026 08:34",
+  "atualizado_em": "08/12/2026 19:59",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,36 +1131,6 @@
     {
       "sport": "volei",
       "date": "2026-12-08",
-      "time": "09:50",
-      "competition": "Vôlei (SporTV2)",
-      "match": "NEC Red Rockets Kawasaki x Eczacibasi Peron Istanbul",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-08",
-      "time": "13:20",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Vakifbank Sk x Zhetysu VC",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-08",
-      "time": "16:40",
-      "competition": "Vôlei (SporTV2)",
-      "match": "SESI-Bauru x Al Ahly SC",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-08",
       "time": "20:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Osasco x Club Alianza Lima",
@@ -1252,58 +1222,58 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 28.0,
-      "temp_min": 22.1,
-      "chance_chuva": 53,
-      "condicao": "Poucas nuvens"
+      "temp_max": 28.5,
+      "temp_min": 22.3,
+      "chance_chuva": 57,
+      "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 28.2,
+      "temp_max": 28.0,
       "temp_min": 21.9,
-      "chance_chuva": 51,
+      "chance_chuva": 47,
       "condicao": "Poucas nuvens"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 27.2,
-      "temp_min": 16.4,
+      "temp_max": 28.4,
+      "temp_min": 17.3,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 24.6,
-      "temp_min": 17.5,
+      "temp_max": 25.1,
+      "temp_min": 17.6,
       "chance_chuva": 100,
-      "condicao": "Pancadas de chuva"
+      "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Thiago Silva envia áudio por engano e causa mal-estar no Fluminense - UOL",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdVFiODAxWG1pN0NjZTZBaFVDYnNYRkZERWhDN2RjU2FwZ3lNRzhSUGRfWmdnei0wR3luXzBPRVE0M1YxRWtTaTUwbktjUHRyYXE5eUY2RkpyVl9uaTl4ZXhwVlRkZ2JEWHlvTGZQblJwZVNHNjI3MkhhemxKbTdYeU1aeTNyaWY3TzVvQ0RyaG5sWU9XLWNCYmFOQ2JZMDVFblZqcEtFTkhnYVZCc0d1VjBxbzVLajdyRmQ2THVQQ190MHc?oc=5",
-      "data": "05/12 21:00"
+      "titulo": "Fluminense estende empréstimo de Santi Moreno ao Dallas FC até o fim de 2027 - ge",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaDFJOXJwS3gxSzdKVkE3dmUxU3lfeFBrNUI3MHhVZnhlVWwwNmVwNEIySDVoNmpvaTVKYmc4NE1IMTlsdFZwM2JkQl9CeWl0WlhxREw4cWFlNlZsVmwyamVibUxaLU5ZV3VsLVY0M0ZqNUJtZzZJZVV0aVNKazc0ZDlkTDJpaUw1MEItWFF1enpvdmxPajk1Z0hRMW45X0lBaFNLbV81RGFhcHQyZzhlSkVZUEltRlNDamJXLVRSbHVZQnVyd3JLLXNtS0NQcmtOZVVNNk13M2NGNk83UzBES9IB7wFBVV95cUxNeUZVYkVuemxmXzZLTXZBZjhmNVFJbHpucGdvOXNBT3MtaUNIRjhHZlZoM25GdzZPbkNkX0pFUHhhNXQwMXdFY1JpZG81U1VFVDduV0k2cWNOYUcxMFFVSW1iZ1FKZjBmMzc4SjFDYUNOMVhKR2JDdEZsV1pOc3B4OEx4THpNLW45dmVXLUtlWFROblQzVmFIczdKMXN0RnVNMkZ6MVVCTXg5VE1qMGpILUF6Z1hEQVIxZzZkSU5laEc3Tkdreko1Z2xWOFJRc2dQUmpNbHc3RnROYzRxUDF4RFc3OWtnN0J6cUJjRWZFaw?oc=5",
+      "data": "08/12 20:13"
     },
     {
-      "titulo": "Thiago Silva, do Fluminense, conclui curso da UEFA e conquista Licença A para treinadores - ge",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTzNiSFZxMDZnbHVTQWtGTWtpMzNDTVQxX05hN2dlZU5yOVpzNFM2c0ZOeWNOVzNraHB3bFMzTmI1WFNaVklNWnNFWF8wdmdXZkxMbHZMNGE0OEJKQnA3MGFHSnE0MC05Tkl5eEZQQ3NVYnlXcDNtWE5UdGRraVNyTmxiTTBMRjZKSXdvOVI2ZVBuOGhtMHR0U0h5eUxuNGhmYjNFZ3psYW5Cd2ZfS2xKbjZudXBTNGJRa2tPNlJCMnR1QjBjNWdnWmVnMENGWmJPRE04WXZ2bEhGTkNpaFl6OEhmX2FwaDc4clZpZU4xRdIB_gFBVV95cUxQQWZDWmJQRk5QUVdseGNwX3JrR2s5SU1yMmFoY2tfb1VUSGh6Y1RrN1VLSzdycktRaUJ5NkZSaE1uZVY4ZzY0SGJVY3B0ODJJTmVFMG1meGhHWk9oZy1pSVRtRTk3SjZOSzJGTks3dXZfNDM4TDlTWlRMWGtud1NiQmxFcVI3TWVvQmZQQVF0YlZ3TTl2RktUdjVhR1pONHd0NE54dnhmMW9KS1I2MWlaOXpFV1lJTFdNZENYTzJacVdUZXJYUVNMc2MyTTRfdUJkUXJUUWZGWTlrRXh2M2hNc1Uzd3o0RHJRZGN2UlBmWDh0UHFESy10ZUU2ZUdKUQ?oc=5",
-      "data": "07/12 20:34"
+      "titulo": "Martinelli, do Fluminense, entra na mira de cinco clubes europeus - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3A2NGpnd1NhakxUQjEwTW1TenhjS0FaVjJCMUk4TDdrSkdUemlMakpDWlFVR2U0LTUtZjR2aDlXU25zLVhKUUI4ZnQxb0VpYXA0VS1hQkFTd1UtNDJXb1Qya3Vubk1PbjBoSjUwS1BiRmJxeFQ5NHZxa04tbFFUYmppUU9WaVdXZS1FcnR2LXZtQXI3NGhFX3NacVVsY0k0dktiQTcyVQ?oc=5",
+      "data": "08/12 22:38"
     },
     {
-      "titulo": "Ignácio, Savarino, Igor Rabello, Lucho Acosta, Otávio, Alisson, Renê, Samuel Xavier, Ganso, Cano, Hulk, Thiago Silva e Fábio: os 13 jogadores do Fluminense com 30 anos ou mais no elenco em 2026 - Terra",
-      "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQdXhXUVZfbk5XU050MVlYcnlPMjFfTkdLVENydzQ3VFU3T05pNHNiMkxQRk1kTGhydVhyNU1jdnhzYXNaZ0N1ckFUaWVoZkQwaXhuNmw4LTA2ZzBORjQ3M1YzSm5xbU5nTmFpN0o1VTFZRTF1RTkxWkliMGxDMktpX0ZMcDFNWV9PUWtSU3k0S1QzSk9MWnQ1YjZhYWlXOFZpM2o4dVM5cVI0NXRyaExqNXNlQlNHSjJPcFlOMm1STzBoZjU0UFcyWmlKYl8xcVhTOV9VX19GeUljV3NtaXRYT3FhU3dwS1NJUlkyMWQ4aW9BbEcxUmhLY1hqRFVibGFnYzFNd3YxNVlOVTFsLV9IYTVDbUY2RklQeVFGdFpsMUFRaUh5MzV3aE85cTBqa2VJWGgzR2RxbksyeElzTzZaeERNRm1GTkdUNzZBQlkwNDFPd2VWOUJHUzBYNmkzYXlBOTFXdXlOYzd3c2J2VHAwU1MwcExwbURlanBoSU81WkhWdEFXamRV?oc=5",
-      "data": "06/12 20:36"
+      "titulo": "Martinelli tranquiliza torcida do Fluminense sobre chance de saída: \"Não tem nada\" - ge",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWlZicUlvazBtdEE4bTNmVTlUak4yU254YXgxcEpUUVRwUEd5ZDl2d2JKUmU5MnhoVG1jTmZCbWNER0VlczBMREthNGlvZG5LeE1vaWhhdFFTX3NpbGE2bGZ5dnFLd0U4LTFNeVhyVUkzcW1pUTdyM1E4ZG5tMUtSUlhxWE50Tkoxc2NORmJSVXRoZlVZR29jVlFWbzNNM0JnWmlQSnRobnkzdjFVSnlLbTFJdnlYMnlDTE41MDMxR0lSc0FLNXZaeXUxMjdGSFZZRmZUdUtYNl8tbnpYUmNxZnM2RGrSAfMBQVVfeXFMUDVQTVRleGlEOEV6ZUdLLXlvcXI3cWsxWk5UazZQTkxxdWNRVy1fQV80VWdQdndNYXY4ZGdhcVE1b0R0eklvWC1oNlZHRnBHUi1qZ3dSQk5lTnk2Ums5MEZtWEJ6MklfaVZWRm1jazhRVnFaX1Fwc1Myc25ON1V1Q3dvZXhyVHpIeU9BOTZfWkRpRGFyaGQ4dG9hMXhkMl9hMk9OM0JvdDF1ZHd4c0VJZm9RVm9ZT19HbE4wcVl3RWI0SlA3SGdWY2xoMldETi1ZbFVHNEZqbzVsVnhXWnpZQVU3bmExQVRxcE1mWExrUzdFV2E4?oc=5",
+      "data": "08/12 17:21"
     },
     {
-      "titulo": "Fluminense terá nova camisa tricolor para 2027 em janeiro - ge",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRm1pQzl2Ymk1dm5SN0R3MjByb2JJR2ktY2NId3cyX1BhYW1rVGkwX003SWRvazB0dG9qZzZFVVJtTnF2NXl0cy01MXVOOGFJRWNrY0tuM2RNX0h1emk0WVU0bmxEc2dfVDlROVp1TXVlcDlJb2tTSUFlX0xrQUwybTRLYVpoRWV3d1JkSHE1UzhBN1NCRGZ0cmptTXE3UlZHX01CeEx0ODhfQVZ2RFFWSE1nNkdsWXgzRW91QUhGSDlicWg3NEFJ0gHWAUFVX3lxTE0xaC13NWFWZjBMVHE1OTFTbS1GZEdlWHdBTERyTlFCdUpRM0QtRXY4R0F5bHlKelZsVXltNk0yTURpZ3ctcDhFZTQtMHZXajVJamFJWUpQdzY3UkpmaEtGSkNSM1dZdEdOcG1GTi1DWUxweXpfR2lQcThva2UtMzB2VmQzNmpMM0g5OFdFTEZzQUlDYkxZeDZFQ0xVNEhNSnVFOV9FZi1IYnJBakNpSjZqZDZfWDNsYlJQVE9jMTlYRWxHWnZyRkVHRnctaDNTSUZ6TmM2cUE?oc=5",
-      "data": "07/12 16:46"
+      "titulo": "Clube da Inglaterra tem interesse na contratação de Martinelli - O Dia",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZVRPaHdaVlhvVUl3a09Ga1JzQWtJRlpVTUY5aHJlS0FRcjVqenRMSjlqeXZNV3RpRW9rWnZwZFBWLS1BczYtWmFhU0tMb1BRNzZhaVVudWRaeU92anBiQ1pWWnVNSEEzY083cEdWV2JSS2lSczBpNHdNbVJvSWdYWjFZeGNZZWNsVkw1UWFiVTRVekVmanlINzl5dWRMczI0NXIyaVhRQTR0cDRSb2w2SHl6NExEVEVyMTJ5VGZpX0F6SWPSAcgBQVVfeXFMTWVQbFAxYVFKQmF6SVIxRzhGRnRTWldCcGRHVmdrTFBMSW5sbGRsbWlwMUhsbl9RSmtmR3ZnenZrdWZFa1VsY24xNnhoeGQyOWpnb0ZvMFpyWmhZZGk0bWk4cVhHZHlFclFPTVBYaFZ6QlAtWTlaVnVZOEt3dFNHZWRJZVM3ZWpsTUQ1bjJLQlR6TGhIVVBpeHJZRnpuZkZfUTB5VHZYV3BhV3NDOVlRVWpsMWRZQlZxVkFJbldYQTRmd1JMX0lfY0E?oc=5",
+      "data": "08/12 17:18"
     },
     {
-      "titulo": "Fluminense prepara coleção especial de uniformes para 2027 - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVXV5NTUzUXlSNWt6Y0R3N1oxaGRaRWhoUVRnbXlIT19DSHM1a19zTHpPMTJWLTc2cnoyMm8wSlkwbTRGdVV0cGlPRHBMTVc2a2dnZ2pSSjMyWXFjTW1HVm1welVuaV8wNGpwd1pzMFhjb3lYaC1oT3MyVU5GZmt1WVJMczRyLVZCdXdMYkF2aWlDM2k4TlhPVnM4WHlhQ0pnanJYRFRZcjJOUFh0aXo2Vy1wdTlpVW9tRU5xdUxzdWdrVVJfUzlwNXlvZy0zUnd5bUdKQnloS3ZvaVY0S0djRUNSZw?oc=5",
-      "data": "07/12 18:25"
+      "titulo": "Clube da Série A tem dificuldades, e Lavega pode voltar ao Fluminense - O Dia",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0oxaFJaeGF6T2xhbXdPNzc0U29hVC1vbjV2bk1RcWtEd0FkbVNveDJBdlRzcXpjdGUySlRWQ244R0EyakF3WGRuNXREdlhYSEh4b1J1dnR3ekI3OEJaeThaZzlzR1hBZnp4UHNWMXpua2x4VXI0M3dJUHRkbGVSUkZBSURUUEpDT3NibV9FeTc1dFFabjA0WWdjbk43cllMakdQNFAyWDV3ZFQ5dnlSX0VCVDNpcmgtYjhiMk9ZM1dsMFdpM3lDRk5GVdIB0AFBVV95cUxONVJhTTNVeXFveVN6ZUM2dUZBeEE4VTRjcmFKZlh2TXgzMXlZaWVKUUU1SEI0Ty1JR09TOWFQUnpYYlBVQThZVHl5bEZzYVprdEhPTTBSX0w2b194UC1RNHMzc1ZqVnlSekM4RUxOSjFuMW1CTEdMYWZSb01XX2hPekhKYWdhblFvSzlGeUwwM1F2Y21TWlVDVzh0S1hRNGd4Yy1yZll5TGtNQmRlODNmYl9fdHVJWVBiczFUOW4tRmRjRW5WZ1I4Wko3ejZOM0dp?oc=5",
+      "data": "08/12 21:20"
     }
   ],
   "avisos": [
