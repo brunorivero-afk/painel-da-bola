@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "08/12/2026 19:59",
+  "atualizado_em": "09/12/2026 04:34",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,17 +1130,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-08",
-      "time": "20:10",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Osasco x Club Alianza Lima",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "time": "09:50",
       "competition": "Vôlei (SporTV2)",
       "match": "Vakifbank Sk x Al Ahly",
@@ -1150,7 +1140,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "time": "13:20",
       "competition": "Vôlei (SporTV2)",
       "match": "NEC Red Rockets Kawasaki x Club Alianza Lima",
@@ -1160,7 +1150,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Brasília x Londrina",
@@ -1170,7 +1160,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Paulistano Barueri x Fluminense",
@@ -1180,7 +1170,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "time": "09:50",
       "competition": "Vôlei (SporTV2)",
       "match": "Al Ahly x Zhetysu VC",
@@ -1190,7 +1180,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "time": "13:20",
       "competition": "Vôlei (SporTV2)",
       "match": "Eczacibasi Peron Istanbul x Club Alianza Lima",
@@ -1200,7 +1190,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "time": "16:40",
       "competition": "Vôlei (SporTV2)",
       "match": "Vakifbank Sk x SESI-Bauru",
@@ -1210,7 +1200,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "time": "19:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Cruzeiro x Goiás",
@@ -1222,38 +1212,43 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 28.5,
-      "temp_min": 22.3,
-      "chance_chuva": 57,
+      "temp_max": 26.3,
+      "temp_min": 21.5,
+      "chance_chuva": 14,
       "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 28.0,
-      "temp_min": 21.9,
-      "chance_chuva": 47,
-      "condicao": "Poucas nuvens"
+      "temp_max": 27.0,
+      "temp_min": 22.0,
+      "chance_chuva": 8,
+      "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 28.4,
-      "temp_min": 17.3,
+      "temp_max": 25.8,
+      "temp_min": 18.0,
       "chance_chuva": 100,
-      "condicao": "Trovoada"
+      "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 25.1,
-      "temp_min": 17.6,
+      "temp_max": 25.5,
+      "temp_min": 16.3,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Fluminense estende empréstimo de Santi Moreno ao Dallas FC até o fim de 2027 - ge",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaDFJOXJwS3gxSzdKVkE3dmUxU3lfeFBrNUI3MHhVZnhlVWwwNmVwNEIySDVoNmpvaTVKYmc4NE1IMTlsdFZwM2JkQl9CeWl0WlhxREw4cWFlNlZsVmwyamVibUxaLU5ZV3VsLVY0M0ZqNUJtZzZJZVV0aVNKazc0ZDlkTDJpaUw1MEItWFF1enpvdmxPajk1Z0hRMW45X0lBaFNLbV81RGFhcHQyZzhlSkVZUEltRlNDamJXLVRSbHVZQnVyd3JLLXNtS0NQcmtOZVVNNk13M2NGNk83UzBES9IB7wFBVV95cUxNeUZVYkVuemxmXzZLTXZBZjhmNVFJbHpucGdvOXNBT3MtaUNIRjhHZlZoM25GdzZPbkNkX0pFUHhhNXQwMXdFY1JpZG81U1VFVDduV0k2cWNOYUcxMFFVSW1iZ1FKZjBmMzc4SjFDYUNOMVhKR2JDdEZsV1pOc3B4OEx4THpNLW45dmVXLUtlWFROblQzVmFIczdKMXN0RnVNMkZ6MVVCTXg5VE1qMGpILUF6Z1hEQVIxZzZkSU5laEc3Tkdreko1Z2xWOFJRc2dQUmpNbHc3RnROYzRxUDF4RFc3OWtnN0J6cUJjRWZFaw?oc=5",
-      "data": "08/12 20:13"
+      "titulo": "Santos não exerce opção de compra, e Lima deve se reapresentar ao Fluminense - ge",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNG1KU2RoNVhvc1lod3RjMUQ0akxVeFA5RE00UXh1aGJFcTNOVkVDRWNadjN4RnZVN2dwNk5WR3lzWnM2VkRDU3RiSzBjS1lnZHNDeTU0UW5rWDFlTUdBbk05QW5vSk9jbHdDX0h2MzZLZ3l0bDRtdU4tYS1JNDdqNHI2aFBUSndyZjZpaC1mOTduN0JkUmZHd2NCekt1bDl5WEhZaGZQOExpS3dWWHlDQ0pYYkpVMnRMbVQtSE8ycmFpNThIR2x2WEFNX2hRWGFOVEJMcjBocmNhS1dUM2Y00gHuAUFVX3lxTE9ucU5PVkt5UkNrWnhzWTFQYmJzNHhPXzJvMDQzN0J1N1pJWVh3d0xzMU96RWhuY3AzMUJubGRnWS1RQ3NXZUViRGtETTNCSEI3Z2NMVG1UMTNsWHcyYXRNWFd4ZGp0Y0owVXB4NzAtTkNELUpqQk9QVlJWNjJlbjE3ekoxcURtSUVwQ0lCOVBsTTdYUDBEVnpDNFhTRWk4MFhvS25qT29RdlBXR1VHM284MnZFVVRUM21qbWN2WDFPXzQyZDlXb2RaVkw4N2VqeEN3RTFDOHIxREdwMkxrZDE2cV9EMDFjQTczamVMMFE?oc=5",
+      "data": "08/12 20:31"
+    },
+    {
+      "titulo": "Martinelli comenta possível saída do Fluminense: \"Não tem negociação\" - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeVgtWEQ1cXJQRkM2Qlkzb3IyUzJtWUozZWozVXh4RFJkYTVscllPcHZPaDB4cHVXMHd6RkoxY0JCNUtxZTA5ODZSM0NtRzcybkNYQlFjTUNPRjVHVGUybkVTR2I5RUs5dFVZWTdWbHV1TDVubmlxR0FrblhLWklEX0NQQ0loMHlBb3NWQWZVWERKb0RkWENRYnBtRDBQVVFZbDlPY1pHQW4zOUVFOG1nNEpONUZnR3Y0Rl9XWU90R3pYaXV4d3pqbk9RR3JGWTRGTUNIdUdyd0M2OEExVUJrVWtaN25qc2hYNWZua0pR?oc=5",
+      "data": "08/12 18:09"
     },
     {
       "titulo": "Martinelli, do Fluminense, entra na mira de cinco clubes europeus - LANCE!",
@@ -1266,14 +1261,9 @@ window.PAINEL_DATA = {
       "data": "08/12 17:21"
     },
     {
-      "titulo": "Clube da Inglaterra tem interesse na contratação de Martinelli - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZVRPaHdaVlhvVUl3a09Ga1JzQWtJRlpVTUY5aHJlS0FRcjVqenRMSjlqeXZNV3RpRW9rWnZwZFBWLS1BczYtWmFhU0tMb1BRNzZhaVVudWRaeU92anBiQ1pWWnVNSEEzY083cEdWV2JSS2lSczBpNHdNbVJvSWdYWjFZeGNZZWNsVkw1UWFiVTRVekVmanlINzl5dWRMczI0NXIyaVhRQTR0cDRSb2w2SHl6NExEVEVyMTJ5VGZpX0F6SWPSAcgBQVVfeXFMTWVQbFAxYVFKQmF6SVIxRzhGRnRTWldCcGRHVmdrTFBMSW5sbGRsbWlwMUhsbl9RSmtmR3ZnenZrdWZFa1VsY24xNnhoeGQyOWpnb0ZvMFpyWmhZZGk0bWk4cVhHZHlFclFPTVBYaFZ6QlAtWTlaVnVZOEt3dFNHZWRJZVM3ZWpsTUQ1bjJLQlR6TGhIVVBpeHJZRnpuZkZfUTB5VHZYV3BhV3NDOVlRVWpsMWRZQlZxVkFJbldYQTRmd1JMX0lfY0E?oc=5",
-      "data": "08/12 17:18"
-    },
-    {
-      "titulo": "Clube da Série A tem dificuldades, e Lavega pode voltar ao Fluminense - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0oxaFJaeGF6T2xhbXdPNzc0U29hVC1vbjV2bk1RcWtEd0FkbVNveDJBdlRzcXpjdGUySlRWQ244R0EyakF3WGRuNXREdlhYSEh4b1J1dnR3ekI3OEJaeThaZzlzR1hBZnp4UHNWMXpua2x4VXI0M3dJUHRkbGVSUkZBSURUUEpDT3NibV9FeTc1dFFabjA0WWdjbk43cllMakdQNFAyWDV3ZFQ5dnlSX0VCVDNpcmgtYjhiMk9ZM1dsMFdpM3lDRk5GVdIB0AFBVV95cUxONVJhTTNVeXFveVN6ZUM2dUZBeEE4VTRjcmFKZlh2TXgzMXlZaWVKUUU1SEI0Ty1JR09TOWFQUnpYYlBVQThZVHl5bEZzYVprdEhPTTBSX0w2b194UC1RNHMzc1ZqVnlSekM4RUxOSjFuMW1CTEdMYWZSb01XX2hPekhKYWdhblFvSzlGeUwwM1F2Y21TWlVDVzh0S1hRNGd4Yy1yZll5TGtNQmRlODNmYl9fdHVJWVBiczFUOW4tRmRjRW5WZ1I4Wko3ejZOM0dp?oc=5",
-      "data": "08/12 21:20"
+      "titulo": "Copa Flu 2026 reúne cerca de 700 alunos das Escolas Oficiais de Futebol - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFlTVVJpZ1E2OTNQZWsxM1ZxWFpnX3RJSUdVMXBlakc1WFRuRDFGTlpabTZWQWZRMkkwUU42T2NqcGs2QmZKNmozaHBBZXZDZVhMNzA4Tm5veVdURndPQXNGQVBpY3Y2cm9zdG8ybHBRb0RXZUpsaHlOSEVFRGctdjY2cW5pbnRldmRsRFBVRThacjFuRm1nS1VWX0loR0lWcUt5Yi1aU2FVcHo3c0E?oc=5",
+      "data": "08/12 18:05"
     }
   ],
   "avisos": [
