@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "09/12/2026 04:34",
+  "atualizado_em": "09/12/2026 20:00",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,26 +1131,6 @@ window.PAINEL_DATA = {
     {
       "sport": "volei",
       "date": "2026-12-09",
-      "time": "09:50",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Vakifbank Sk x Al Ahly",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-09",
-      "time": "13:20",
-      "competition": "Vôlei (SporTV2)",
-      "match": "NEC Red Rockets Kawasaki x Club Alianza Lima",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-09",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Brasília x Londrina",
@@ -1212,48 +1192,43 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 26.3,
-      "temp_min": 21.5,
-      "chance_chuva": 14,
-      "condicao": "Nublado"
+      "temp_max": 27.0,
+      "temp_min": 21.7,
+      "chance_chuva": 8,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 27.0,
-      "temp_min": 22.0,
-      "chance_chuva": 8,
+      "temp_max": 27.6,
+      "temp_min": 22.1,
+      "chance_chuva": 2,
       "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 25.8,
-      "temp_min": 18.0,
+      "temp_max": 25.3,
+      "temp_min": 18.4,
       "chance_chuva": 100,
-      "condicao": "Pancadas de chuva"
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 25.5,
-      "temp_min": 16.3,
+      "temp_max": 25.9,
+      "temp_min": 16.8,
       "chance_chuva": 100,
-      "condicao": "Trovoada"
+      "condicao": "Garoa fraca"
     }
   ],
   "noticias": [
     {
-      "titulo": "Santos não exerce opção de compra, e Lima deve se reapresentar ao Fluminense - ge",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNG1KU2RoNVhvc1lod3RjMUQ0akxVeFA5RE00UXh1aGJFcTNOVkVDRWNadjN4RnZVN2dwNk5WR3lzWnM2VkRDU3RiSzBjS1lnZHNDeTU0UW5rWDFlTUdBbk05QW5vSk9jbHdDX0h2MzZLZ3l0bDRtdU4tYS1JNDdqNHI2aFBUSndyZjZpaC1mOTduN0JkUmZHd2NCekt1bDl5WEhZaGZQOExpS3dWWHlDQ0pYYkpVMnRMbVQtSE8ycmFpNThIR2x2WEFNX2hRWGFOVEJMcjBocmNhS1dUM2Y00gHuAUFVX3lxTE9ucU5PVkt5UkNrWnhzWTFQYmJzNHhPXzJvMDQzN0J1N1pJWVh3d0xzMU96RWhuY3AzMUJubGRnWS1RQ3NXZUViRGtETTNCSEI3Z2NMVG1UMTNsWHcyYXRNWFd4ZGp0Y0owVXB4NzAtTkNELUpqQk9QVlJWNjJlbjE3ekoxcURtSUVwQ0lCOVBsTTdYUDBEVnpDNFhTRWk4MFhvS25qT29RdlBXR1VHM284MnZFVVRUM21qbWN2WDFPXzQyZDlXb2RaVkw4N2VqeEN3RTFDOHIxREdwMkxrZDE2cV9EMDFjQTczamVMMFE?oc=5",
-      "data": "08/12 20:31"
+      "titulo": "Fluminense não planeja aumentar oferta para Ganso, que negocia volta ao Santos - ge",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa1F4ajZDQnZhSU1ZYUEzUE9fYnZTdW1WT2NVS0VWUVNuUmtiaGxQSlNrdkFxd1c0ZTU2VVg2dzQtVFhFd1JUNXBPeVJvc0RLSU1iakpBRXMzMUtlekUwNG9rU00yckNEWl9KQmFQNmtPV3pRNlpFd3M0TmNvVEt1M2p5ZUpSUG5GQ0lhTDJhQU5vMDlnN1A4U3dqenlxdVJZeWtXNGpwSERWTGQxS1pac1Z3emVCWXdiVTNVV3plOGpiY3BxaWtMYjBhNmRDaEpmY2RFU1loQzI4V01fdjF5SnJ30gHwAUFVX3lxTFBMUWxyd0Iwd0RUY1F6dTRvTHpLeTQxNFV2NTBhbm1SNm52MlZYSm43c3RFWXhNTlJPM2xUd1BDMHB2MTQ3Sk9mUjh1aHJhbWIzcjBPWklpQUJ5dFJBajh1NkJPbG5RRFgtYjNyTE1zYTlLdlI3TEhJZWZ1Uy1MLUVGV3BFZmRkSWg3MzZnZ29oeDNXNXJIRFIyNHVkZVB0RV9MM0lSOTdRLV9VOFZnS3NrYVJydzloSnBXZllCYVR0Vm9lNWZ0bE5ianRoTzRGcXVKbzZxblhhMHhGS1N0VWdGYUN3VElrRHcyTHE0TmdRUA?oc=5",
+      "data": "09/12 21:10"
     },
     {
-      "titulo": "Martinelli comenta possível saída do Fluminense: \"Não tem negociação\" - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeVgtWEQ1cXJQRkM2Qlkzb3IyUzJtWUozZWozVXh4RFJkYTVscllPcHZPaDB4cHVXMHd6RkoxY0JCNUtxZTA5ODZSM0NtRzcybkNYQlFjTUNPRjVHVGUybkVTR2I5RUs5dFVZWTdWbHV1TDVubmlxR0FrblhLWklEX0NQQ0loMHlBb3NWQWZVWERKb0RkWENRYnBtRDBQVVFZbDlPY1pHQW4zOUVFOG1nNEpONUZnR3Y0Rl9XWU90R3pYaXV4d3pqbk9RR3JGWTRGTUNIdUdyd0M2OEExVUJrVWtaN25qc2hYNWZua0pR?oc=5",
-      "data": "08/12 18:09"
-    },
-    {
-      "titulo": "Martinelli, do Fluminense, entra na mira de cinco clubes europeus - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3A2NGpnd1NhakxUQjEwTW1TenhjS0FaVjJCMUk4TDdrSkdUemlMakpDWlFVR2U0LTUtZjR2aDlXU25zLVhKUUI4ZnQxb0VpYXA0VS1hQkFTd1UtNDJXb1Qya3Vubk1PbjBoSjUwS1BiRmJxeFQ5NHZxa04tbFFUYmppUU9WaVdXZS1FcnR2LXZtQXI3NGhFX3NacVVsY0k0dktiQTcyVQ?oc=5",
-      "data": "08/12 22:38"
+      "titulo": "Ganso tem futuro indefinido no Fluminense e recebe contato do Santos - UOL",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNFlsUThWYmtpUk5CM2s4LTgxSVJYTFNURVRReDc0RnU4T2V5azgtU1hGSExMTDEwdm1zaEJfM1VuU2NzZ1cyWmdwSldJa3plY3RYem1neXRWU0ZQTXNLdnVqRFQtTXNHVnN3NmRmWnlQUmlCRDkxUnljSUxCMWwzV1N2V0lUNEV2bmI0M0VfUzQzczJmd0xudmMySkhSOTVYNnlMMmNFdF9Tbkg2R18zcTV3bGw3R1JKcjZ3eU0xVVkya2dmQ3o0NmNMSVNnTmRMSTJpU2lPd0o?oc=5",
+      "data": "09/12 19:01"
     },
     {
       "titulo": "Martinelli tranquiliza torcida do Fluminense sobre chance de saída: \"Não tem nada\" - ge",
@@ -1261,9 +1236,14 @@ window.PAINEL_DATA = {
       "data": "08/12 17:21"
     },
     {
-      "titulo": "Copa Flu 2026 reúne cerca de 700 alunos das Escolas Oficiais de Futebol - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFlTVVJpZ1E2OTNQZWsxM1ZxWFpnX3RJSUdVMXBlakc1WFRuRDFGTlpabTZWQWZRMkkwUU42T2NqcGs2QmZKNmozaHBBZXZDZVhMNzA4Tm5veVdURndPQXNGQVBpY3Y2cm9zdG8ybHBRb0RXZUpsaHlOSEVFRGctdjY2cW5pbnRldmRsRFBVRThacjFuRm1nS1VWX0loR0lWcUt5Yi1aU2FVcHo3c0E?oc=5",
-      "data": "08/12 18:05"
+      "titulo": "Com participantes inéditos, quinta edição da Copa Xerém Sub-20 começa no domingo - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFB3WFl5UzBTMl9fbXpUcjlGSUlFUjNXcnpGT2puazVUX0g0dWQwSERkWnlyeGtweWJSQnBRdXpKU05oWDBoTzNZUllaVjlSQmV5UFV2TzFaRTNjaDVTNGtQb2tIODRrSTNvOFJ0X3hFMzRUVWtSQm12X3JDMXhybWxkcnZQc2ZJUjVpV3U5ZGEtTjlDdkFfT3RqZDFWNlBTTGtyR1djNDBpOEVTVnZTLVNhbmkxNUU2?oc=5",
+      "data": "09/12 00:55"
+    },
+    {
+      "titulo": "Goleira Thainá brilha nos pênaltis e põe Fluminense na semifinal - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSndHU0dJT3ZiY25XR1hKWVlqMkpDY2dqVXM1Z3F2Nmp4QkQyYzRxQnR5YVlmVjBZRmM2ZllyNTNsZE53OEdVU2pueUdJejBGcTMzeFF6MzJMWnM0cWN5VFIyTlU0Ukx2cERRb25CWkl1aUU0WkNjNElKNkpudm9EXzRMd1IybW1NbFNuX1hBbERGYUZQaE95YTdmZmlleUFQcVVmUl9nN2VEX1FuQVpOZmw5SXZTeS1tWkJ4bGh3Y1JhUQ?oc=5",
+      "data": "08/12 18:45"
     }
   ],
   "avisos": [
