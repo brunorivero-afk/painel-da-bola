@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "09/12/2026 20:00",
+  "atualizado_em": "10/12/2026 09:43",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,27 +1130,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-09",
-      "time": "18:10",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Brasília x Londrina",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-09",
-      "time": "20:30",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Paulistano Barueri x Fluminense",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "time": "09:50",
       "competition": "Vôlei (SporTV2)",
       "match": "Al Ahly x Zhetysu VC",
@@ -1160,7 +1140,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "time": "13:20",
       "competition": "Vôlei (SporTV2)",
       "match": "Eczacibasi Peron Istanbul x Club Alianza Lima",
@@ -1170,7 +1150,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "time": "16:40",
       "competition": "Vôlei (SporTV2)",
       "match": "Vakifbank Sk x SESI-Bauru",
@@ -1180,7 +1160,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "time": "19:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Cruzeiro x Goiás",
@@ -1192,31 +1172,31 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 27.0,
-      "temp_min": 21.7,
-      "chance_chuva": 8,
-      "condicao": "Garoa fraca"
+      "temp_max": 30.1,
+      "temp_min": 22.5,
+      "chance_chuva": 55,
+      "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 27.6,
-      "temp_min": 22.1,
-      "chance_chuva": 2,
-      "condicao": "Nublado"
+      "temp_max": 30.7,
+      "temp_min": 24.0,
+      "chance_chuva": 48,
+      "condicao": "Garoa"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 25.3,
-      "temp_min": 18.4,
-      "chance_chuva": 100,
-      "condicao": "Garoa fraca"
+      "temp_max": 25.9,
+      "temp_min": 19.5,
+      "chance_chuva": 67,
+      "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 25.9,
-      "temp_min": 16.8,
-      "chance_chuva": 100,
-      "condicao": "Garoa fraca"
+      "temp_max": 27.0,
+      "temp_min": 19.4,
+      "chance_chuva": 71,
+      "condicao": "Chuva fraca"
     }
   ],
   "noticias": [
@@ -1226,24 +1206,24 @@
       "data": "09/12 21:10"
     },
     {
-      "titulo": "Ganso tem futuro indefinido no Fluminense e recebe contato do Santos - UOL",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNFlsUThWYmtpUk5CM2s4LTgxSVJYTFNURVRReDc0RnU4T2V5azgtU1hGSExMTDEwdm1zaEJfM1VuU2NzZ1cyWmdwSldJa3plY3RYem1neXRWU0ZQTXNLdnVqRFQtTXNHVnN3NmRmWnlQUmlCRDkxUnljSUxCMWwzV1N2V0lUNEV2bmI0M0VfUzQzczJmd0xudmMySkhSOTVYNnlMMmNFdF9Tbkg2R18zcTV3bGw3R1JKcjZ3eU0xVVkya2dmQ3o0NmNMSVNnTmRMSTJpU2lPd0o?oc=5",
-      "data": "09/12 19:01"
+      "titulo": "Fluminense não aumentará proposta por Ganso, na mira do Santos - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeUJCSng0eWlrTEhSYVpBbUhvakF5bllQaGd1UENCQUVkSkpnYlR0S2Y4M0NvempyNzJSb2FxdFZNNFBkS1dkOGppaVhMb09aYm1wOUREYXNfT3pzdWVWMDJCa0ZDWVo0TVVrNlRMZ3VjMG1qcHJmdmhGVEFUZ19rNFI3SWVmVEU0SFlOMGdhLWlxcGxWTUNsdjkwLXByZmdIOFBZUHladER1dzd2cl9VYm5tUU1OY1VrY1hqWEZHTlNoRHVudnVKenNtTjNPSVFFdjFuTlFZYXVyNFBsbEZvcmhJNlVUaFVQbkJMWnJIOGF1SnBfbjlyRw?oc=5",
+      "data": "09/12 22:16"
     },
     {
-      "titulo": "Martinelli tranquiliza torcida do Fluminense sobre chance de saída: \"Não tem nada\" - ge",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWlZicUlvazBtdEE4bTNmVTlUak4yU254YXgxcEpUUVRwUEd5ZDl2d2JKUmU5MnhoVG1jTmZCbWNER0VlczBMREthNGlvZG5LeE1vaWhhdFFTX3NpbGE2bGZ5dnFLd0U4LTFNeVhyVUkzcW1pUTdyM1E4ZG5tMUtSUlhxWE50Tkoxc2NORmJSVXRoZlVZR29jVlFWbzNNM0JnWmlQSnRobnkzdjFVSnlLbTFJdnlYMnlDTE41MDMxR0lSc0FLNXZaeXUxMjdGSFZZRmZUdUtYNl8tbnpYUmNxZnM2RGrSAfMBQVVfeXFMUDVQTVRleGlEOEV6ZUdLLXlvcXI3cWsxWk5UazZQTkxxdWNRVy1fQV80VWdQdndNYXY4ZGdhcVE1b0R0eklvWC1oNlZHRnBHUi1qZ3dSQk5lTnk2Ums5MEZtWEJ6MklfaVZWRm1jazhRVnFaX1Fwc1Myc25ON1V1Q3dvZXhyVHpIeU9BOTZfWkRpRGFyaGQ4dG9hMXhkMl9hMk9OM0JvdDF1ZHd4c0VJZm9RVm9ZT19HbE4wcVl3RWI0SlA3SGdWY2xoMldETi1ZbFVHNEZqbzVsVnhXWnpZQVU3bmExQVRxcE1mWExrUzdFV2E4?oc=5",
-      "data": "08/12 17:21"
+      "titulo": "Fluminense não aumentará oferta e fica distante de renovação com Ganso - O Dia",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdy1xVVcycDZZNjlIeWNDUnVaSWJjSW9BbVdxd1JrR2IzTGNNd01MbnhSY2ZrZ3MtaHpQMWRib1VUNS1zQl93RjdudHFEMUpIUk0wUkZvdzN2SkM3LTIzcHAxdV80S0lHX1NaV1doN1ZmLXF0dGVNQUJhUEYtdXJZOXBYeWh6RkRfVzBremNZcUdqdU5UcmFhMmRBM1ltdGswUnFET2lPWmd5R2k0T2ktTDg4ZDR2YXlsRFBNbW42MWpqU0hQalMtYWxJRG04UdIB0wFBVV95cUxNbzJ6LWRFOXRZN1JzaTNZd0JzWEFjUmFaRTk4RVVGOTBhZzFOMnRhbVI4cTFoNW1fbXE2b1BsZVpYZzN5VmFIWlZaYWVZMlpfeGstMV9TcTh3TWpIaWhpMEVfZ1NacEFlVWZCSEtickhLbTBVNk1ILWV1bVZvUzdHYmxLemI4Nm1QdUVVVzl6Sk4yb3VxOXVQTG03dzB0Z2QwNzRTTEF0Tl9WcW84UlQ0dDhscUktUlJOQ1FkaGhOTVQ3Nk9YeUhJMzRDS1RjUUdXWWt3?oc=5",
+      "data": "09/12 23:30"
     },
     {
-      "titulo": "Com participantes inéditos, quinta edição da Copa Xerém Sub-20 começa no domingo - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFB3WFl5UzBTMl9fbXpUcjlGSUlFUjNXcnpGT2puazVUX0g0dWQwSERkWnlyeGtweWJSQnBRdXpKU05oWDBoTzNZUllaVjlSQmV5UFV2TzFaRTNjaDVTNGtQb2tIODRrSTNvOFJ0X3hFMzRUVWtSQm12X3JDMXhybWxkcnZQc2ZJUjVpV3U5ZGEtTjlDdkFfT3RqZDFWNlBTTGtyR1djNDBpOEVTVnZTLVNhbmkxNUU2?oc=5",
-      "data": "09/12 00:55"
+      "titulo": "Mauro Cezar Pereira: Áudio de Thiago Silva expõe um desafio maior do Fluminense - UOL",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNalByYlR0LUZVNW5tWXgyNnBGZnJkYklKZV9zN2k3YUFuZktkUm80TXRZbWZBT1RUYTBmUENsUkJ5SHlTX0RTTk1HbmFEa2NscHFLYlRpR1p5dXhwbHJaYUlLRUFDODdNcWh4a3k3QmJUMkNnMVhZOF9LVVhycTJuLVZQTlBvcEx2Tk1lZFZsU1JwYy02WHJ0OGRWejZmTDRvajNOd2pNZm8tekhPX2luNGswRmh1YTk1TVZxQXNSLUFxNG9OSnY5ZE1xZDNxeUU5cTVjelJfaw?oc=5",
+      "data": "09/12 08:30"
     },
     {
-      "titulo": "Goleira Thainá brilha nos pênaltis e põe Fluminense na semifinal - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSndHU0dJT3ZiY25XR1hKWVlqMkpDY2dqVXM1Z3F2Nmp4QkQyYzRxQnR5YVlmVjBZRmM2ZllyNTNsZE53OEdVU2pueUdJejBGcTMzeFF6MzJMWnM0cWN5VFIyTlU0Ukx2cERRb25CWkl1aUU0WkNjNElKNkpudm9EXzRMd1IybW1NbFNuX1hBbERGYUZQaE95YTdmZmlleUFQcVVmUl9nN2VEX1FuQVpOZmw5SXZTeS1tWkJ4bGh3Y1JhUQ?oc=5",
-      "data": "08/12 18:45"
+      "titulo": "Fluminense vence o Internacional e está na grande final da Copinha Feminina - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQekRTUHJHSE9pTDZMUFdNd2xHQVVTckxSMENyUENJbzZqR0htZWZnb1hUZllwX1JLYTFNdk9lQTgySGRBODN5T2ZsYXdmdGRwc3pzcVAyaDZIOEZTZDJ3ZFFwT3kyODdLWno5eE0wd294T2F0ZW1YRVAyTzRmTlZNNnBBVkc3a3U0SHFYeEJ6SEYyUldoanJWQTZGNTB1bGFHQ19yZjBxZ1FCdXpCaXZhaEd5dw?oc=5",
+      "data": "10/12 00:16"
     }
   ],
   "avisos": [
