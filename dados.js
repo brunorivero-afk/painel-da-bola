@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "10/12/2026 09:43",
+  "atualizado_em": "11/12/2026 03:21",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,40 +1130,170 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
+      "time": "16:00",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Futevôlei",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-11",
+      "time": "17:00",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Futevôlei",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-11",
+      "time": "18:10",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Montes Claros x Minas",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-11",
+      "time": "20:30",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Suzano x Norde Vôlei",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-11",
+      "time": "09:00",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Vôlei de Praia - Semifinal Feminina - Itapema",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-11",
+      "time": "10:00",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Vôlei de Praia - Semifinal Feminina - Itapema",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-11",
+      "time": "11:00",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Vôlei de Praia - Semifinal Masculina - Itapema",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-11",
+      "time": "12:00",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Vôlei de Praia - Semifinal Masculina - Itapema",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-11",
+      "time": "15:00",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Vôlei de Praia - Disputa de 3º Lugar - Itapema",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-11",
+      "time": "16:00",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Vôlei de Praia - Disputa de 3º Lugar - Itapema",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-11",
+      "time": "17:00",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Vôlei de Praia - Final Masculina - Itapema",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-11",
+      "time": "18:00",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Vôlei de Praia - Final Feminina - Itapema",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-11",
+      "time": "20:40",
+      "competition": "Vôlei (SporTV2)",
+      "match": "SESC-RJ Flamengo x Praia Clube",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-11",
       "time": "09:50",
       "competition": "Vôlei (SporTV2)",
-      "match": "Al Ahly x Zhetysu VC",
+      "match": "Vakifbank Sk x Al Ahly",
       "channels": [
         "SporTV2"
       ]
     },
     {
       "sport": "volei",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "time": "13:20",
       "competition": "Vôlei (SporTV2)",
-      "match": "Eczacibasi Peron Istanbul x Club Alianza Lima",
+      "match": "NEC Red Rockets Kawasaki x Club Alianza Lima",
       "channels": [
         "SporTV2"
       ]
     },
     {
       "sport": "volei",
-      "date": "2026-12-10",
-      "time": "16:40",
+      "date": "2026-12-11",
+      "time": "18:10",
       "competition": "Vôlei (SporTV2)",
-      "match": "Vakifbank Sk x SESI-Bauru",
+      "match": "Brasília x Londrina",
       "channels": [
         "SporTV2"
       ]
     },
     {
       "sport": "volei",
-      "date": "2026-12-10",
-      "time": "19:00",
+      "date": "2026-12-11",
+      "time": "20:30",
       "competition": "Vôlei (SporTV2)",
-      "match": "Cruzeiro x Goiás",
+      "match": "Paulistano Barueri x Fluminense",
       "channels": [
         "SporTV2"
       ]
@@ -1172,31 +1302,31 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 30.1,
-      "temp_min": 22.5,
-      "chance_chuva": 55,
-      "condicao": "Pancadas de chuva"
+      "temp_max": 31.8,
+      "temp_min": 24.9,
+      "chance_chuva": 76,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 30.7,
+      "temp_max": 30.1,
       "temp_min": 24.0,
-      "chance_chuva": 48,
-      "condicao": "Garoa"
+      "chance_chuva": 94,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 25.9,
-      "temp_min": 19.5,
-      "chance_chuva": 67,
+      "temp_max": 26.7,
+      "temp_min": 18.8,
+      "chance_chuva": 100,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 27.0,
-      "temp_min": 19.4,
-      "chance_chuva": 71,
-      "condicao": "Chuva fraca"
+      "temp_max": 26.9,
+      "temp_min": 19.0,
+      "chance_chuva": 100,
+      "condicao": "Trovoada"
     }
   ],
   "noticias": [
@@ -1228,6 +1358,7 @@ window.PAINEL_DATA = {
   ],
   "avisos": [
     "Falha ao buscar futebol na TV: Nenhum jogo de futebol encontrado no HTML (o site pode ter mudado de layout).",
-    "Futebol: mantendo dados do último sucesso."
+    "Futebol: mantendo dados do último sucesso.",
+    "Falha ao buscar notícias do Fluminense: Response status code does not indicate success: 429 (Too Many Requests)."
   ]
 };
