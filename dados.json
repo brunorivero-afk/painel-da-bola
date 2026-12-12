@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 21:06",
+  "atualizado_em": "12/12/2026 12:17",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,17 +1130,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-11",
-      "time": "20:30",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Suzano x Norde Vôlei",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "time": "09:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Semifinal Feminina - Itapema",
@@ -1150,7 +1140,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "time": "10:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Semifinal Feminina - Itapema",
@@ -1160,7 +1150,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "time": "11:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Semifinal Masculina - Itapema",
@@ -1170,7 +1160,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "time": "12:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Semifinal Masculina - Itapema",
@@ -1180,7 +1170,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "time": "15:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Disputa de 3º Lugar - Itapema",
@@ -1190,7 +1180,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "time": "16:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Disputa de 3º Lugar - Itapema",
@@ -1200,7 +1190,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "time": "17:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Final Masculina - Itapema",
@@ -1210,7 +1200,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "time": "18:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Final Feminina - Itapema",
@@ -1220,7 +1210,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "time": "20:40",
       "competition": "Vôlei (SporTV2)",
       "match": "SESC-RJ Flamengo x Praia Clube",
@@ -1230,7 +1220,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "time": "09:50",
       "competition": "Vôlei (SporTV2)",
       "match": "Vakifbank Sk x Al Ahly",
@@ -1240,7 +1230,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "time": "13:20",
       "competition": "Vôlei (SporTV2)",
       "match": "NEC Red Rockets Kawasaki x Club Alianza Lima",
@@ -1250,7 +1240,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Brasília x Londrina",
@@ -1260,7 +1250,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Paulistano Barueri x Fluminense",
@@ -1272,38 +1262,43 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 33.6,
-      "temp_min": 24.4,
-      "chance_chuva": 82,
-      "condicao": "Garoa forte"
+      "temp_max": 28.5,
+      "temp_min": 23.8,
+      "chance_chuva": 80,
+      "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 31.1,
-      "temp_min": 24.6,
-      "chance_chuva": 82,
+      "temp_max": 28.0,
+      "temp_min": 23.6,
+      "chance_chuva": 90,
       "condicao": "Garoa"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 28.7,
-      "temp_min": 19.4,
+      "temp_max": 29.2,
+      "temp_min": 19.9,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 29.4,
-      "temp_min": 19.0,
+      "temp_max": 27.6,
+      "temp_min": 19.3,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Fluminense anuncia saída do meia Ganso, que fica livre no mercado - UOL",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUFZpZ2Z4SU5sMXp0SEFCdzlWV3c0SERjZ3h2NzJSZnA1NlBqVVpzNmRVb21NVlpRQUxIZlE5NHUwMUUyMlVzY2ZDNjZFS3cwNTY3S1V4RnR0QVRaaXlpcUVhR21QQWFtcUFQVWNqNXdJa241eVlqMlMtMHVDZVlYRF9pa1NvOVNRWld1M0VVcmJvR3hoMmhiT2RkNllsY2ZmM2s2MzVJTEVNMkZHWHhUNWc2dC1xZ1M2NXhIWUFSclhfdndK?oc=5",
-      "data": "11/12 19:51"
+      "titulo": "Fluminense anuncia saída de Ganso - ge",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPXzBFLWlGNnhRbnZ6eGE3bzM2X2lUUmotY1FtZGgtUmFUa1UxZWtVRXBabFNqWm4wejVqTlFIaWZUT2JuVDRON09MQi1hUFc4VUpObTMzQXRIZ2hCY2pydWp4ZmppQUZkVDVsNVA1SENuSDF5Sjh0WERyaUpSdDJja2ExdWg3MEU2S3l5ZGhlQkpSdG9NelloOUdyNFU2Tjk0VlpqcmlVbUFDRFXSAboBQVVfeXFMUFdlWmNCd3RJTElYaEsyR2tSbndaajJwNXhNdkROdzIxX3hIcEVVTGVtTWVlcHN2blRPRUxkOTZTVC1HYlgxM2o0RU9KM1p6ZUNzcjJaOFkyaGZ3cEt5Y253TmRPOFJzSG1xN3FoRUt5cHhrd3RWUlJMT09OcE9adER0YU9yalFmR19NQ1ZELXRpVDV5M0d1Rzk0UndHTHFlNzU3QlBZcEdVeEY2Z29tT042Sld4UmJlTnNB?oc=5",
+      "data": "11/12 19:42"
+    },
+    {
+      "titulo": "Fluminense pode perder jogadores por atraso de salários? Especialista explica - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaXBHSlRvNm5UU3RhS01RNzA5QlpWSldrdW5QYk51WGtuc09SNzRuOTQ0dXV2dmVEOTd1ZTJuQ3h0bk04aVc5S3FKMTI4WklxV19RYUlBc3lha3Y0RzJQSnEyQi1YV1VqQ1d0TUhNZFV0SmFmYkVOMVVXdnFqa2xHNmxnc1RoUkRDZE1aaFZIeXdHNjAzUUpibzVsdEhOTHQ2eUc5T19xSUpGdWVoZGI2OXp2UXhiVG5X?oc=5",
+      "data": "11/12 18:40"
     },
     {
       "titulo": "Fluminense atrasa salários de novembro, férias e 13º terceiro de funcionários e jogadores - ge",
@@ -1311,19 +1306,14 @@
       "data": "11/12 14:53"
     },
     {
-      "titulo": "Palmeiras intensifica conversas por Martinelli, do Fluminense - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaTRoN01sc01EalBQVlhOR2FyaVh1WXdJaktKYVI5bkhWaExLamdjXy1YdzVOXzQ4OTBjSDhEM1lZUlEtTFNJei1LblNIRXlLbks0Z09JVzZPeGtBSUwzeUtNZzB1LW1VUFF3WE16MGdZckt1REF5WFVRejMyLWpPVXpMcEltaW13bzQtNzhzbkRjUXl0LUhrOXBEVTZFSmpDS3BZbDByWk11dDFvMF80RUpzaFdIVTVPNmVxbWQ3dS01TEcya085ckMxcG9NQkh6S3RKTnBfZjhUYmlJSk1hanFPdlV6eUhkYnlMTHBEV0ptQzhWV3pJ?oc=5",
-      "data": "11/12 21:18"
+      "titulo": "Fluminense paga salário atrasado de novembro - iG Esportes",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORTlRT19OQ3hUM1NxbFh4NUxDSTlqV1RHb3I0Qk5vV1c3bXdNWllydGJPZnhFYXBFZVFmcUpSRVd3OTJXSTFnUHp0Tk5qWWxsWXdGLUs0Y0Y3ZzlIY3ZVWWZrWU9vbGJ6TmRRNHJ4SGoxSVB1aGxReFFyRWdJN2gweFRVeDJKX00tWWRRYW9ZenNPRkdCbFFvVUhyTmFWcHpkRWdpc2Nn0gGrAUFVX3lxTE9HVXdXNW9SdFlrUTJqdG80MmpvUFVUWnp2YXJYNDJDN204eklROXVKcHNjaHlCeFlrTGVjSEktOVYxTXNCRDFnMDJoa1NqYlc2bFRHZ0RpdXhDdndpQVhMRWtiS3NHTDZQUzFFZFBzWUhhbVBfb1ByeHpYWkVJbE9ob2VnNVJUZGVYVUZpU283NGxTYVB2MGxtU0t5TURESjZZbnpxcmdvZ2M0Yw?oc=5",
+      "data": "11/12 19:20"
     },
     {
-      "titulo": "Vasco, Fluminense, Internacional, Atlético-MG e Guarani: veja clubes que novo gestor do estádio Palmeiras já passou - NSC Total",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaVhhdlBTS3FDQUlZa3ZVeWFpY3JPNzRnYXZWQ0JTU1Q3djE3TTYxUzRBTkV5ZU1rejlNekowRXRGRHhjTkpRYmpXVFBxQThQdVVlX0Z4b3EyVjBIaHQwMUR5WHlORDhSd3EydW8yR0llMTVaX2RxRUdCeXpjN2NsYmZQYkpUOFZVX24ycmE3SV9uMjhFeVR6U2NUamtjREgtQ3BaNXFvaDc4Wnk5OWJQQ2FkR0ZDU1VEa0tFZm9hcVlydFowbWRhRTA5bTFyYVdqU054cFl3dzZxcWZDekF6MQ?oc=5",
-      "data": "11/12 21:06"
-    },
-    {
-      "titulo": "Destaque na Copinha Feminina, Thainá renova com o Fluminense - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbWVrLWU2YURvYUlIZ3RXYldLellWQTRuakstd2VFSVM1SGtQdGZlY1FNRTdFQlRtT2lSUXJ0TW9CZ3VETkpWU2dLeU5zQUdSMktwb0M3RHM0QU1NSkhTeUxwSzY2VmlmOXp5WjFKQ1pDTW5VVkprUEZKbldKaS0xOWJHemFybFd3d3FWX0lTUWtjc1lMSFFfT3ZsdU5hUQ?oc=5",
-      "data": "11/12 13:48"
+      "titulo": "Fluminense liga alerta com finanças após atraso com elenco e funcionários - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN0pES19sa2ZVd0M0S0hodlZsRnZZbWxBaVRWNWFobFZha2ZsdnlTQnJFNUc0VTJmTm5nYzM0aHBVRkpMNHZ6Z1pZdWlvTXV2RllrVU15dzJiZmNkUDJGRlVhVzA3c0xfNElPYUlRU0dCaTZrdnB1TU1KNUFtZkw5d3FacklsNDl4Tk1lNEFyYnVyM244ZW1xdnI0SDdxbmN3amtWaW0zOWk2UFRSREY5YzJ6cFY?oc=5",
+      "data": "12/12 12:32"
     }
   ],
   "avisos": [
