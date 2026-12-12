@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 03:21",
+  "atualizado_em": "11/12/2026 21:06",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,36 +1131,6 @@
     {
       "sport": "volei",
       "date": "2026-12-11",
-      "time": "16:00",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Futevôlei",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-11",
-      "time": "17:00",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Futevôlei",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-11",
-      "time": "18:10",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Montes Claros x Minas",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-11",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Suzano x Norde Vôlei",
@@ -1302,28 +1272,28 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 31.8,
-      "temp_min": 24.9,
-      "chance_chuva": 76,
-      "condicao": "Garoa fraca"
+      "temp_max": 33.6,
+      "temp_min": 24.4,
+      "chance_chuva": 82,
+      "condicao": "Garoa forte"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 30.1,
-      "temp_min": 24.0,
-      "chance_chuva": 94,
-      "condicao": "Garoa fraca"
+      "temp_max": 31.1,
+      "temp_min": 24.6,
+      "chance_chuva": 82,
+      "condicao": "Garoa"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 26.7,
-      "temp_min": 18.8,
+      "temp_max": 28.7,
+      "temp_min": 19.4,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 26.9,
+      "temp_max": 29.4,
       "temp_min": 19.0,
       "chance_chuva": 100,
       "condicao": "Trovoada"
@@ -1331,34 +1301,33 @@
   ],
   "noticias": [
     {
-      "titulo": "Fluminense não planeja aumentar oferta para Ganso, que negocia volta ao Santos - ge",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa1F4ajZDQnZhSU1ZYUEzUE9fYnZTdW1WT2NVS0VWUVNuUmtiaGxQSlNrdkFxd1c0ZTU2VVg2dzQtVFhFd1JUNXBPeVJvc0RLSU1iakpBRXMzMUtlekUwNG9rU00yckNEWl9KQmFQNmtPV3pRNlpFd3M0TmNvVEt1M2p5ZUpSUG5GQ0lhTDJhQU5vMDlnN1A4U3dqenlxdVJZeWtXNGpwSERWTGQxS1pac1Z3emVCWXdiVTNVV3plOGpiY3BxaWtMYjBhNmRDaEpmY2RFU1loQzI4V01fdjF5SnJ30gHwAUFVX3lxTFBMUWxyd0Iwd0RUY1F6dTRvTHpLeTQxNFV2NTBhbm1SNm52MlZYSm43c3RFWXhNTlJPM2xUd1BDMHB2MTQ3Sk9mUjh1aHJhbWIzcjBPWklpQUJ5dFJBajh1NkJPbG5RRFgtYjNyTE1zYTlLdlI3TEhJZWZ1Uy1MLUVGV3BFZmRkSWg3MzZnZ29oeDNXNXJIRFIyNHVkZVB0RV9MM0lSOTdRLV9VOFZnS3NrYVJydzloSnBXZllCYVR0Vm9lNWZ0bE5ianRoTzRGcXVKbzZxblhhMHhGS1N0VWdGYUN3VElrRHcyTHE0TmdRUA?oc=5",
-      "data": "09/12 21:10"
+      "titulo": "Fluminense anuncia saída do meia Ganso, que fica livre no mercado - UOL",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUFZpZ2Z4SU5sMXp0SEFCdzlWV3c0SERjZ3h2NzJSZnA1NlBqVVpzNmRVb21NVlpRQUxIZlE5NHUwMUUyMlVzY2ZDNjZFS3cwNTY3S1V4RnR0QVRaaXlpcUVhR21QQWFtcUFQVWNqNXdJa241eVlqMlMtMHVDZVlYRF9pa1NvOVNRWld1M0VVcmJvR3hoMmhiT2RkNllsY2ZmM2s2MzVJTEVNMkZHWHhUNWc2dC1xZ1M2NXhIWUFSclhfdndK?oc=5",
+      "data": "11/12 19:51"
     },
     {
-      "titulo": "Fluminense não aumentará proposta por Ganso, na mira do Santos - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeUJCSng0eWlrTEhSYVpBbUhvakF5bllQaGd1UENCQUVkSkpnYlR0S2Y4M0NvempyNzJSb2FxdFZNNFBkS1dkOGppaVhMb09aYm1wOUREYXNfT3pzdWVWMDJCa0ZDWVo0TVVrNlRMZ3VjMG1qcHJmdmhGVEFUZ19rNFI3SWVmVEU0SFlOMGdhLWlxcGxWTUNsdjkwLXByZmdIOFBZUHladER1dzd2cl9VYm5tUU1OY1VrY1hqWEZHTlNoRHVudnVKenNtTjNPSVFFdjFuTlFZYXVyNFBsbEZvcmhJNlVUaFVQbkJMWnJIOGF1SnBfbjlyRw?oc=5",
-      "data": "09/12 22:16"
+      "titulo": "Fluminense atrasa salários de novembro, férias e 13º terceiro de funcionários e jogadores - ge",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQX0VSMVdTTTlYeElRYS1oN1dZM1RQbnFOM0VwVUNydm5NNTZCR0cwQWFZTy1DcnNPMWtBQzdlZkxsQnVKSlctbDNTdzlydnVldW1OZFBvUHBuWVFla1pkd0sxSlFhUkxFTWVaYjhmWUhoX0Z4M3QxN1dtUmRlV2F5dHRJVVR0YmZKZ0xic2ZoeHVpRU10ZHNmR29nbGp6UHVVZHEwbTZuWWc2UHdzU0NCVENxYU53clpMbG5ZWDJXUnN4dHlOeDIwMlVFUVlPazl1S0U5bENSOHZkWFpwZFNzVmZfRWRmcm5UcjhyQTFxT2nSAf8BQVVfeXFMTjNWQ2toODRyQkpKNW9vRHJkQnhVa1NPdWotRGgtd0RZLWlGb2lZamNSNERZZlplZktsQm5neWVZRlZqRndKNWsxNXJyOHJ5azVWbEdLU1hKTFViWkFRcS1KWjB2QmpUdjZDNllBb0oyUnZSTnRxLTNKQTJ3MVpWVGE4U3ZMWE1iMFRCMHBQZGZhY2lYTFdNczNvR3VkVS03UXh5Nmh0clVIZjFpUGhJRElKM1ZwdGF5MndVUWxSREpwUnV3QTFrSnRPZFZ1cGFEazJQQVZTUTVoWl9LZHJEcU9YaGVPOXVwWUlJNXdPVi15RUhVaXpRTU0zcDlBVk04?oc=5",
+      "data": "11/12 14:53"
     },
     {
-      "titulo": "Fluminense não aumentará oferta e fica distante de renovação com Ganso - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdy1xVVcycDZZNjlIeWNDUnVaSWJjSW9BbVdxd1JrR2IzTGNNd01MbnhSY2ZrZ3MtaHpQMWRib1VUNS1zQl93RjdudHFEMUpIUk0wUkZvdzN2SkM3LTIzcHAxdV80S0lHX1NaV1doN1ZmLXF0dGVNQUJhUEYtdXJZOXBYeWh6RkRfVzBremNZcUdqdU5UcmFhMmRBM1ltdGswUnFET2lPWmd5R2k0T2ktTDg4ZDR2YXlsRFBNbW42MWpqU0hQalMtYWxJRG04UdIB0wFBVV95cUxNbzJ6LWRFOXRZN1JzaTNZd0JzWEFjUmFaRTk4RVVGOTBhZzFOMnRhbVI4cTFoNW1fbXE2b1BsZVpYZzN5VmFIWlZaYWVZMlpfeGstMV9TcTh3TWpIaWhpMEVfZ1NacEFlVWZCSEtickhLbTBVNk1ILWV1bVZvUzdHYmxLemI4Nm1QdUVVVzl6Sk4yb3VxOXVQTG03dzB0Z2QwNzRTTEF0Tl9WcW84UlQ0dDhscUktUlJOQ1FkaGhOTVQ3Nk9YeUhJMzRDS1RjUUdXWWt3?oc=5",
-      "data": "09/12 23:30"
+      "titulo": "Palmeiras intensifica conversas por Martinelli, do Fluminense - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaTRoN01sc01EalBQVlhOR2FyaVh1WXdJaktKYVI5bkhWaExLamdjXy1YdzVOXzQ4OTBjSDhEM1lZUlEtTFNJei1LblNIRXlLbks0Z09JVzZPeGtBSUwzeUtNZzB1LW1VUFF3WE16MGdZckt1REF5WFVRejMyLWpPVXpMcEltaW13bzQtNzhzbkRjUXl0LUhrOXBEVTZFSmpDS3BZbDByWk11dDFvMF80RUpzaFdIVTVPNmVxbWQ3dS01TEcya085ckMxcG9NQkh6S3RKTnBfZjhUYmlJSk1hanFPdlV6eUhkYnlMTHBEV0ptQzhWV3pJ?oc=5",
+      "data": "11/12 21:18"
     },
     {
-      "titulo": "Mauro Cezar Pereira: Áudio de Thiago Silva expõe um desafio maior do Fluminense - UOL",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNalByYlR0LUZVNW5tWXgyNnBGZnJkYklKZV9zN2k3YUFuZktkUm80TXRZbWZBT1RUYTBmUENsUkJ5SHlTX0RTTk1HbmFEa2NscHFLYlRpR1p5dXhwbHJaYUlLRUFDODdNcWh4a3k3QmJUMkNnMVhZOF9LVVhycTJuLVZQTlBvcEx2Tk1lZFZsU1JwYy02WHJ0OGRWejZmTDRvajNOd2pNZm8tekhPX2luNGswRmh1YTk1TVZxQXNSLUFxNG9OSnY5ZE1xZDNxeUU5cTVjelJfaw?oc=5",
-      "data": "09/12 08:30"
+      "titulo": "Vasco, Fluminense, Internacional, Atlético-MG e Guarani: veja clubes que novo gestor do estádio Palmeiras já passou - NSC Total",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaVhhdlBTS3FDQUlZa3ZVeWFpY3JPNzRnYXZWQ0JTU1Q3djE3TTYxUzRBTkV5ZU1rejlNekowRXRGRHhjTkpRYmpXVFBxQThQdVVlX0Z4b3EyVjBIaHQwMUR5WHlORDhSd3EydW8yR0llMTVaX2RxRUdCeXpjN2NsYmZQYkpUOFZVX24ycmE3SV9uMjhFeVR6U2NUamtjREgtQ3BaNXFvaDc4Wnk5OWJQQ2FkR0ZDU1VEa0tFZm9hcVlydFowbWRhRTA5bTFyYVdqU054cFl3dzZxcWZDekF6MQ?oc=5",
+      "data": "11/12 21:06"
     },
     {
-      "titulo": "Fluminense vence o Internacional e está na grande final da Copinha Feminina - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQekRTUHJHSE9pTDZMUFdNd2xHQVVTckxSMENyUENJbzZqR0htZWZnb1hUZllwX1JLYTFNdk9lQTgySGRBODN5T2ZsYXdmdGRwc3pzcVAyaDZIOEZTZDJ3ZFFwT3kyODdLWno5eE0wd294T2F0ZW1YRVAyTzRmTlZNNnBBVkc3a3U0SHFYeEJ6SEYyUldoanJWQTZGNTB1bGFHQ19yZjBxZ1FCdXpCaXZhaEd5dw?oc=5",
-      "data": "10/12 00:16"
+      "titulo": "Destaque na Copinha Feminina, Thainá renova com o Fluminense - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbWVrLWU2YURvYUlIZ3RXYldLellWQTRuakstd2VFSVM1SGtQdGZlY1FNRTdFQlRtT2lSUXJ0TW9CZ3VETkpWU2dLeU5zQUdSMktwb0M3RHM0QU1NSkhTeUxwSzY2VmlmOXp5WjFKQ1pDTW5VVkprUEZKbldKaS0xOWJHemFybFd3d3FWX0lTUWtjc1lMSFFfT3ZsdU5hUQ?oc=5",
+      "data": "11/12 13:48"
     }
   ],
   "avisos": [
     "Falha ao buscar futebol na TV: Nenhum jogo de futebol encontrado no HTML (o site pode ter mudado de layout).",
-    "Futebol: mantendo dados do último sucesso.",
-    "Falha ao buscar notícias do Fluminense: Response status code does not indicate success: 429 (Too Many Requests)."
+    "Futebol: mantendo dados do último sucesso."
   ]
 }
