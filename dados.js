@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "13/12/2026 03:12",
+  "atualizado_em": "13/12/2026 19:30",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,86 +1131,6 @@ window.PAINEL_DATA = {
     {
       "sport": "volei",
       "date": "2026-12-13",
-      "time": "09:00",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Vôlei de Praia - Semifinal Feminina - Itapema",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-13",
-      "time": "10:00",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Vôlei de Praia - Semifinal Feminina - Itapema",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Vôlei de Praia - Semifinal Masculina - Itapema",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-13",
-      "time": "12:00",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Vôlei de Praia - Semifinal Masculina - Itapema",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-13",
-      "time": "15:00",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Vôlei de Praia - Disputa de 3º Lugar - Itapema",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-13",
-      "time": "16:00",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Vôlei de Praia - Disputa de 3º Lugar - Itapema",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-13",
-      "time": "17:00",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Vôlei de Praia - Final Masculina - Itapema",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-13",
-      "time": "18:00",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Vôlei de Praia - Final Feminina - Itapema",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-13",
       "time": "20:40",
       "competition": "Vôlei (SporTV2)",
       "match": "SESC-RJ Flamengo x Praia Clube",
@@ -1362,29 +1282,29 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 27.6,
-      "temp_min": 23.3,
-      "chance_chuva": 22,
+      "temp_max": 27.8,
+      "temp_min": 23.4,
+      "chance_chuva": 100,
       "condicao": "Garoa fraca"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 27.9,
-      "temp_min": 23.4,
-      "chance_chuva": 33,
-      "condicao": "Nublado"
+      "temp_max": 27.8,
+      "temp_min": 23.6,
+      "chance_chuva": 96,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 27.1,
-      "temp_min": 19.5,
-      "chance_chuva": 94,
-      "condicao": "Trovoada"
+      "temp_max": 27.9,
+      "temp_min": 19.2,
+      "chance_chuva": 96,
+      "condicao": "Trovoada com granizo"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 25.5,
-      "temp_min": 18.5,
+      "temp_max": 25.7,
+      "temp_min": 18.7,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     }
@@ -1396,24 +1316,24 @@ window.PAINEL_DATA = {
       "data": "13/12 05:00"
     },
     {
+      "titulo": "Herói de título do Atlético-MG fica livre no mercado após passagem apagada por time do Brasileirão - CartaCapital",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVkZxc0x2a2s0aFVVRFRoakY2RzFfLXVWaEx5VHJtY21QS2pVQm9pZmFLYU5zc05wNmNoMkl6aDZHRnI2Rkk1ejNRaERkdDdNZzhnT0dxOE9EMHVZUnpDZk1lS3U5UTBueklYOU1xSVJVcFlObWNqSEFlR1dmQkNSMWhPckxCSHQxVUkzeHN2R1RjdDJ0UGtqekRuNFo1MUJUeFh0NjFJZmJXVTB0V0E4RDB3RmtVT0ZKblpoeEdtY2s0Nkd0TTdZd1hMQWJIa0QzYUw4Mmd3?oc=5",
+      "data": "13/12 20:54"
+    },
+    {
       "titulo": "Dez vezes o 10: relembre momentos marcantes da passagem de Ganso pelo Fluminense - ge",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYWVpS2ZzLXlIeFVyOTNBazZnRHU4UFBKWG9Da1l5Vi1Mb2E0V18wQ1UwU3VzZHI5UmxUTmhMeF9ZY2FpWTBlQThKTnl1MTJ2WkhXOWxrMzZlSkxaTVFsREgyU0xGdDF5bTAtY25TaHRPdEMtMG9wVjlKNmJNX2tXZ0RtaWM2WjduRlhYYmx0Qk5KNHFvZkZ1TVBYMkpaTHZwWmtZb05wenU4R0VJc042OWJuUzZnd2tfMHdVZWVtU3B5YUJyRDNkRG5IeGNjLXl4NWZxbUhDX3d2UFRPRnhhSEVWYnPSAfMBQVVfeXFMUGZTcWxCUC1HZGFIRGUyZXpkZW94Q25xMFBKTHhTMm5UQVQxQ0g5Uk9lTjVqN082YWliM0tPOWxPbF9ZZkptMlN0ZHpQUkJmSkgyOTIzZ1VhWXhEZlJGZUZfUnlGbFg0ay1CaDlmQzBBanpRTTNGNDVpN0JaZy1WQWlMS2J0TG9WX0NNS0VGRWwtT010RUQ1cndsSF9GMmpvRHNUUzJiVFBraEZrZFR5bDBuWW5iSzVLdWlSczhvaHQ0dlYyNUVnZ21mTGpzeFVCTVM1Ri1HMS1rcG9CVkVSUzgwb3VENkdMR0haSjB4bjNnWjFn?oc=5",
       "data": "12/12 08:00"
     },
     {
-      "titulo": "Mercado da bola: saiba as principais movimentações deste sábado (12/12) - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmRMWVdtdXdENzdLS2hkaDloZ3h2LXVFMnRQeFlWelI5OGN2UDN3azRnWWRYeExpc3VkRUlDaVU5M3d0THNVNmU1eTZjZm5PeUlxdDFlQTQ5NjhETHgtamR3QVN4dkN4WmtkSktwTUxkbFpSUE02UzRzWnpHSl9UVlVMSEltV2lSSzYtb0JNZG56dTBHRDl2dEtMb202aGwwdkdhSlgyM0stbEZqWEtqay0yVnluZw?oc=5",
-      "data": "12/12 14:06"
+      "titulo": "Fluminense bate o Aprov Chapecó fora de casa e segue na liderança da Superliga B Masculina de Vôlei - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTngtWm5tdVVUMVZ1N2dVeHhKN2hJc2xKQ29hWVg0Z0xlUTFkdjVKXzRDT2dKRDQtcS0xdWRNcncxd0RDVzJaS2lobk91N25qdWFlempiUGpPSEwwVmFDZHBrbmwxUU9kc1NXQ0NEdDZ4N0dqZHVoZ3pFU1FMa0dVbEdwTk1uV3hLaXFPd0VEbUFQc25XblROdDg4bk1TS1I0LUZGQi02U1RJY3NRVGJOcGdRaHpuNnBEVWFMVnpJUTJfbUlVX0lCM29EXzItQW1ETzM0?oc=5",
+      "data": "13/12 00:30"
     },
     {
-      "titulo": "Fluminense fica com o vice-campeonato da Copinha Feminina - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWHVJbFhISW9zazJFUGRFdzM1NUMtNWt2SGV4YnNLcV9zUGRCYS1ESlBFOTA4SVI5d3lrbEtjajZJTUFzOUZVUFZkaDR4TWZaaXpoVHlCM3lueGU4ZXZjSndyOVVDeGE5NUQwVHdJV2F2UFdTMUtmaFp3cFlUbElxOUVJWEk5Q19vSndsS1ZUX3M0OVo2b0lVbFhGTQ?oc=5",
-      "data": "12/12 22:50"
-    },
-    {
-      "titulo": "Soteldo, Arana, Ignácio, Savarino, Igor Rabello, Lucho Acosta, Otávio, Alisson, Renê, Samuel Xavier, Ganso, Cano, Hulk, Thiago Silva e Fábio: os jogadores do Fluminense que terão 30 anos ou mais em 2027 - Terra",
-      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxQZHFTT1otaGlFNzJOTTRKcE01TlRZVlRUc1JOTHVhaU1CTDFMR3NQWWxnU192WnhrUGhMZHZTeUhGQ283QkdFZVh6cjJlS2MzMmFOV2VkUmVkdTFHTE1oUHFJYWQ5eDZyM1FXQ3NpS3FQNGxNN1RYVVJuR3JVV2FwM3JzYmg2OTAzQlVYbHd3T0wxbEtaMjg4Q2lkblNYWHJ2WmhuNkR4dGpaMUJySFlyMjRnSWRNTUFSVUEyWnhiTDN5cmhLZ1FROC1ael9KbVVPcFRlaUpHdXQwQW1wcThOZUttbUFCRC1YU0pTc2JfaXpBZkJFcFVBdDBHZFZCMmQxY0NfU1ZodGtVdnlROUxmcjRZaHFWdExVdF9wcGVMR1BaU2pYX3VHbkNOWnc3OEZGdV8xOTBQaVpuVDlJUG5TRWE2S2E0TU9zVVdWTVB3RnZwN1dTYVdEbktsa1ItekJyS2dPaG80bTUydDEtVm5jWDZ1b0M3M182ckN0Tk4xYVF0aEx0OGdFLWdmZ1FwVlRz?oc=5",
-      "data": "11/12 01:41"
+      "titulo": "No Fluminense, Savarino se sente em casa e sonha com a Libertadores - O Dia",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWno0WkRYUlpfTkpDOFFsV3dqRzkwc0l0NGY0dFozUHhvUmRYeW5YNnVLSTdYNFk4MUt3V2Z5U3FkaUlUQ2NiVjM3MGNwVmU1c0ZzcEdnd1BmQk41ZkVBbjRiUUZmYTlndFNEcXJyVTRvWHhSOGw3TnJBYTVoa2plYzFPa3B1UTlNYUx3bDNHUWNkalJnT1ZmclBfb0RQQy0yaVpqd3VWWVoyWmM3S3o4bEQ0NGtRaU11NURRZFJmQWI5UHQzU1hiTNIBzgFBVV95cUxNMEo3ZXlwSGhCVnZfSkZhRVpDMXhPUWotcERjM0staWlld2pqdG9HRGx0MDhKR1JqaEt4RnpYc3I2dEpfWXV6cW9JLXJPVHlmdDA5bHdlTGZGOGJJcVpoQTFBVWlaYUxwZzJ4bHI1b2s3d0lKUW9LQzJOWUNTQ1VyUl9fTkI0SWV6WXkxTzdRZThQbmt6Wk9mR0dKdTBYeHhXbW41UmsxUTFfOGRaM1VOSk5RRENxQk44Rkpadm51Wm1wdS00TGFDQVhsemNXdw?oc=5",
+      "data": "13/12 11:30"
     }
   ],
   "avisos": [
