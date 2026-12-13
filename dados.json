@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 12:17",
+  "atualizado_em": "13/12/2026 03:12",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,7 +1130,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "time": "09:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Semifinal Feminina - Itapema",
@@ -1140,7 +1140,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "time": "10:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Semifinal Feminina - Itapema",
@@ -1150,7 +1150,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "time": "11:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Semifinal Masculina - Itapema",
@@ -1160,7 +1160,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "time": "12:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Semifinal Masculina - Itapema",
@@ -1170,7 +1170,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "time": "15:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Disputa de 3º Lugar - Itapema",
@@ -1180,7 +1180,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "time": "16:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Disputa de 3º Lugar - Itapema",
@@ -1190,7 +1190,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "time": "17:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Final Masculina - Itapema",
@@ -1200,7 +1200,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "time": "18:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Vôlei de Praia - Final Feminina - Itapema",
@@ -1210,7 +1210,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "time": "20:40",
       "competition": "Vôlei (SporTV2)",
       "match": "SESC-RJ Flamengo x Praia Clube",
@@ -1220,40 +1220,140 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-12",
-      "time": "09:50",
+      "date": "2026-12-13",
+      "time": "11:45",
       "competition": "Vôlei (SporTV2)",
-      "match": "Vakifbank Sk x Al Ahly",
+      "match": "Campinas x Ziraat Bankart",
       "channels": [
         "SporTV2"
       ]
     },
     {
       "sport": "volei",
-      "date": "2026-12-12",
-      "time": "13:20",
+      "date": "2026-12-13",
+      "time": "16:15",
       "competition": "Vôlei (SporTV2)",
-      "match": "NEC Red Rockets Kawasaki x Club Alianza Lima",
+      "match": "Sir Sicoma Monini Perugia x Cruzeiro",
       "channels": [
         "SporTV2"
       ]
     },
     {
       "sport": "volei",
-      "date": "2026-12-12",
-      "time": "18:10",
+      "date": "2026-12-13",
+      "time": "18:30",
       "competition": "Vôlei (SporTV2)",
-      "match": "Brasília x Londrina",
+      "match": "Londrina x Mackenzie",
       "channels": [
         "SporTV2"
       ]
     },
     {
       "sport": "volei",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
+      "time": "11:45",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Campinas x Foolad Sirjan Iranian",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-13",
+      "time": "18:00",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Minas x São José",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-13",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
-      "match": "Paulistano Barueri x Fluminense",
+      "match": "Osasco x Brusque",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-13",
+      "time": "12:45",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Al Ahly Sc x Cruzeiro",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-13",
+      "time": "15:15",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Aluron CMC Warta Zawiercie x Campinas",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-13",
+      "time": "18:10",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Norde Vôlei x Praia Clube",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-13",
+      "time": "20:30",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Goiás x Guarulhos",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-13",
+      "time": "01:30",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Vakifbank Sk x SESI-Bauru",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-13",
+      "time": "07:25",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Vakifbank Sk x SESI-Bauru",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-13",
+      "time": "18:10",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Montes Claros x Minas",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-13",
+      "time": "20:30",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Suzano x Norde Vôlei",
       "channels": [
         "SporTV2"
       ]
@@ -1262,58 +1362,58 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 28.5,
-      "temp_min": 23.8,
-      "chance_chuva": 80,
-      "condicao": "Nublado"
+      "temp_max": 27.6,
+      "temp_min": 23.3,
+      "chance_chuva": 22,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 28.0,
-      "temp_min": 23.6,
-      "chance_chuva": 90,
-      "condicao": "Garoa"
+      "temp_max": 27.9,
+      "temp_min": 23.4,
+      "chance_chuva": 33,
+      "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 29.2,
-      "temp_min": 19.9,
-      "chance_chuva": 100,
+      "temp_max": 27.1,
+      "temp_min": 19.5,
+      "chance_chuva": 94,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 27.6,
-      "temp_min": 19.3,
+      "temp_max": 25.5,
+      "temp_min": 18.5,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Fluminense anuncia saída de Ganso - ge",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPXzBFLWlGNnhRbnZ6eGE3bzM2X2lUUmotY1FtZGgtUmFUa1UxZWtVRXBabFNqWm4wejVqTlFIaWZUT2JuVDRON09MQi1hUFc4VUpObTMzQXRIZ2hCY2pydWp4ZmppQUZkVDVsNVA1SENuSDF5Sjh0WERyaUpSdDJja2ExdWg3MEU2S3l5ZGhlQkpSdG9NelloOUdyNFU2Tjk0VlpqcmlVbUFDRFXSAboBQVVfeXFMUFdlWmNCd3RJTElYaEsyR2tSbndaajJwNXhNdkROdzIxX3hIcEVVTGVtTWVlcHN2blRPRUxkOTZTVC1HYlgxM2o0RU9KM1p6ZUNzcjJaOFkyaGZ3cEt5Y253TmRPOFJzSG1xN3FoRUt5cHhrd3RWUlJMT09OcE9adER0YU9yalFmR19NQ1ZELXRpVDV5M0d1Rzk0UndHTHFlNzU3QlBZcEdVeEY2Z29tT042Sld4UmJlTnNB?oc=5",
-      "data": "11/12 19:42"
+      "titulo": "Na Turquia, Marcos Felipe exalta Ceni e abre o jogo sobre disputa com Fábio e saída do Fluminense - ge",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOM1JUQWE4dlJyZzZnSDZibEVXUU5MTm1BbEx6VlpWb2VqWG5wVUVMdFJnb3c0STRRTjdRUkhOemUtVVg5bFNUb29Oc1dGSGxVaHZUOXROU1hfaVVmdVV2MHJoaHJ5WkdLMzJ1eVRDTUVqQlUyS1N4bjA0NHFLd1VnMGxzelpPQkZFaS1WbXhqdWhiSklBLVhYeTRwaEJhZGNhR1liYk8zd014bWxtcFJqeE5ZWTF3bmRMVENpQkk0SVV6Y3dzY2dPMVQzYTFqWUpudk12ZmZEbU5GdzdfYTNiZlJ3cTBkM0xkQVlqQnFYNEF3RjBQd213aDdyenFlNWRfc3fSAZACQVVfeXFMTWt1bmQxaFRKdU1pbTE1N2tTS2J0eE5JOXoyTVlUNmlEdEN2SkZpRXhxMEtRaE1JaGNtaV9zWk9HRmNPWXQtdTZxV2RfaV9NSHU4alNRNzh5cXB3YjdQZ0VzWUM0Ujk1YThacnc4bkhGWHNVbGNKM2N2YW1ONy1KbllFUkJNVU8yc1lVajdSLWhZYnlGLThrNGZuUDNQbUhCMENPNnZ0ZUZCOGtCLXRQX2hYc2Q3LVJ3TkVOYTdaN3BEMENDdHp0MGoyM1BmcE5uc3o0ME9VMFR5aU5hYUZjM2ttQWxZb09DZGpkNmpWM1dPYkhHNHFIMkE4eFhiUmprbDdPRTZHOGNmcTM4dEhlWDY?oc=5",
+      "data": "13/12 05:00"
     },
     {
-      "titulo": "Fluminense pode perder jogadores por atraso de salários? Especialista explica - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaXBHSlRvNm5UU3RhS01RNzA5QlpWSldrdW5QYk51WGtuc09SNzRuOTQ0dXV2dmVEOTd1ZTJuQ3h0bk04aVc5S3FKMTI4WklxV19RYUlBc3lha3Y0RzJQSnEyQi1YV1VqQ1d0TUhNZFV0SmFmYkVOMVVXdnFqa2xHNmxnc1RoUkRDZE1aaFZIeXdHNjAzUUpibzVsdEhOTHQ2eUc5T19xSUpGdWVoZGI2OXp2UXhiVG5X?oc=5",
-      "data": "11/12 18:40"
+      "titulo": "Dez vezes o 10: relembre momentos marcantes da passagem de Ganso pelo Fluminense - ge",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYWVpS2ZzLXlIeFVyOTNBazZnRHU4UFBKWG9Da1l5Vi1Mb2E0V18wQ1UwU3VzZHI5UmxUTmhMeF9ZY2FpWTBlQThKTnl1MTJ2WkhXOWxrMzZlSkxaTVFsREgyU0xGdDF5bTAtY25TaHRPdEMtMG9wVjlKNmJNX2tXZ0RtaWM2WjduRlhYYmx0Qk5KNHFvZkZ1TVBYMkpaTHZwWmtZb05wenU4R0VJc042OWJuUzZnd2tfMHdVZWVtU3B5YUJyRDNkRG5IeGNjLXl4NWZxbUhDX3d2UFRPRnhhSEVWYnPSAfMBQVVfeXFMUGZTcWxCUC1HZGFIRGUyZXpkZW94Q25xMFBKTHhTMm5UQVQxQ0g5Uk9lTjVqN082YWliM0tPOWxPbF9ZZkptMlN0ZHpQUkJmSkgyOTIzZ1VhWXhEZlJGZUZfUnlGbFg0ay1CaDlmQzBBanpRTTNGNDVpN0JaZy1WQWlMS2J0TG9WX0NNS0VGRWwtT010RUQ1cndsSF9GMmpvRHNUUzJiVFBraEZrZFR5bDBuWW5iSzVLdWlSczhvaHQ0dlYyNUVnZ21mTGpzeFVCTVM1Ri1HMS1rcG9CVkVSUzgwb3VENkdMR0haSjB4bjNnWjFn?oc=5",
+      "data": "12/12 08:00"
     },
     {
-      "titulo": "Fluminense atrasa salários de novembro, férias e 13º terceiro de funcionários e jogadores - ge",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQX0VSMVdTTTlYeElRYS1oN1dZM1RQbnFOM0VwVUNydm5NNTZCR0cwQWFZTy1DcnNPMWtBQzdlZkxsQnVKSlctbDNTdzlydnVldW1OZFBvUHBuWVFla1pkd0sxSlFhUkxFTWVaYjhmWUhoX0Z4M3QxN1dtUmRlV2F5dHRJVVR0YmZKZ0xic2ZoeHVpRU10ZHNmR29nbGp6UHVVZHEwbTZuWWc2UHdzU0NCVENxYU53clpMbG5ZWDJXUnN4dHlOeDIwMlVFUVlPazl1S0U5bENSOHZkWFpwZFNzVmZfRWRmcm5UcjhyQTFxT2nSAf8BQVVfeXFMTjNWQ2toODRyQkpKNW9vRHJkQnhVa1NPdWotRGgtd0RZLWlGb2lZamNSNERZZlplZktsQm5neWVZRlZqRndKNWsxNXJyOHJ5azVWbEdLU1hKTFViWkFRcS1KWjB2QmpUdjZDNllBb0oyUnZSTnRxLTNKQTJ3MVpWVGE4U3ZMWE1iMFRCMHBQZGZhY2lYTFdNczNvR3VkVS03UXh5Nmh0clVIZjFpUGhJRElKM1ZwdGF5MndVUWxSREpwUnV3QTFrSnRPZFZ1cGFEazJQQVZTUTVoWl9LZHJEcU9YaGVPOXVwWUlJNXdPVi15RUhVaXpRTU0zcDlBVk04?oc=5",
-      "data": "11/12 14:53"
+      "titulo": "Mercado da bola: saiba as principais movimentações deste sábado (12/12) - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmRMWVdtdXdENzdLS2hkaDloZ3h2LXVFMnRQeFlWelI5OGN2UDN3azRnWWRYeExpc3VkRUlDaVU5M3d0THNVNmU1eTZjZm5PeUlxdDFlQTQ5NjhETHgtamR3QVN4dkN4WmtkSktwTUxkbFpSUE02UzRzWnpHSl9UVlVMSEltV2lSSzYtb0JNZG56dTBHRDl2dEtMb202aGwwdkdhSlgyM0stbEZqWEtqay0yVnluZw?oc=5",
+      "data": "12/12 14:06"
     },
     {
-      "titulo": "Fluminense paga salário atrasado de novembro - iG Esportes",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORTlRT19OQ3hUM1NxbFh4NUxDSTlqV1RHb3I0Qk5vV1c3bXdNWllydGJPZnhFYXBFZVFmcUpSRVd3OTJXSTFnUHp0Tk5qWWxsWXdGLUs0Y0Y3ZzlIY3ZVWWZrWU9vbGJ6TmRRNHJ4SGoxSVB1aGxReFFyRWdJN2gweFRVeDJKX00tWWRRYW9ZenNPRkdCbFFvVUhyTmFWcHpkRWdpc2Nn0gGrAUFVX3lxTE9HVXdXNW9SdFlrUTJqdG80MmpvUFVUWnp2YXJYNDJDN204eklROXVKcHNjaHlCeFlrTGVjSEktOVYxTXNCRDFnMDJoa1NqYlc2bFRHZ0RpdXhDdndpQVhMRWtiS3NHTDZQUzFFZFBzWUhhbVBfb1ByeHpYWkVJbE9ob2VnNVJUZGVYVUZpU283NGxTYVB2MGxtU0t5TURESjZZbnpxcmdvZ2M0Yw?oc=5",
-      "data": "11/12 19:20"
+      "titulo": "Fluminense fica com o vice-campeonato da Copinha Feminina - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWHVJbFhISW9zazJFUGRFdzM1NUMtNWt2SGV4YnNLcV9zUGRCYS1ESlBFOTA4SVI5d3lrbEtjajZJTUFzOUZVUFZkaDR4TWZaaXpoVHlCM3lueGU4ZXZjSndyOVVDeGE5NUQwVHdJV2F2UFdTMUtmaFp3cFlUbElxOUVJWEk5Q19vSndsS1ZUX3M0OVo2b0lVbFhGTQ?oc=5",
+      "data": "12/12 22:50"
     },
     {
-      "titulo": "Fluminense liga alerta com finanças após atraso com elenco e funcionários - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN0pES19sa2ZVd0M0S0hodlZsRnZZbWxBaVRWNWFobFZha2ZsdnlTQnJFNUc0VTJmTm5nYzM0aHBVRkpMNHZ6Z1pZdWlvTXV2RllrVU15dzJiZmNkUDJGRlVhVzA3c0xfNElPYUlRU0dCaTZrdnB1TU1KNUFtZkw5d3FacklsNDl4Tk1lNEFyYnVyM244ZW1xdnI0SDdxbmN3amtWaW0zOWk2UFRSREY5YzJ6cFY?oc=5",
-      "data": "12/12 12:32"
+      "titulo": "Soteldo, Arana, Ignácio, Savarino, Igor Rabello, Lucho Acosta, Otávio, Alisson, Renê, Samuel Xavier, Ganso, Cano, Hulk, Thiago Silva e Fábio: os jogadores do Fluminense que terão 30 anos ou mais em 2027 - Terra",
+      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxQZHFTT1otaGlFNzJOTTRKcE01TlRZVlRUc1JOTHVhaU1CTDFMR3NQWWxnU192WnhrUGhMZHZTeUhGQ283QkdFZVh6cjJlS2MzMmFOV2VkUmVkdTFHTE1oUHFJYWQ5eDZyM1FXQ3NpS3FQNGxNN1RYVVJuR3JVV2FwM3JzYmg2OTAzQlVYbHd3T0wxbEtaMjg4Q2lkblNYWHJ2WmhuNkR4dGpaMUJySFlyMjRnSWRNTUFSVUEyWnhiTDN5cmhLZ1FROC1ael9KbVVPcFRlaUpHdXQwQW1wcThOZUttbUFCRC1YU0pTc2JfaXpBZkJFcFVBdDBHZFZCMmQxY0NfU1ZodGtVdnlROUxmcjRZaHFWdExVdF9wcGVMR1BaU2pYX3VHbkNOWnc3OEZGdV8xOTBQaVpuVDlJUG5TRWE2S2E0TU9zVVdWTVB3RnZwN1dTYVdEbktsa1ItekJyS2dPaG80bTUydDEtVm5jWDZ1b0M3M182ckN0Tk4xYVF0aEx0OGdFLWdmZ1FwVlRz?oc=5",
+      "data": "11/12 01:41"
     }
   ],
   "avisos": [
