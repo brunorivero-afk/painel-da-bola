@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 19:30",
+  "atualizado_em": "14/12/2026 07:24",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,7 +1130,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "20:40",
       "competition": "Vôlei (SporTV2)",
       "match": "SESC-RJ Flamengo x Praia Clube",
@@ -1140,7 +1140,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "11:45",
       "competition": "Vôlei (SporTV2)",
       "match": "Campinas x Ziraat Bankart",
@@ -1150,7 +1150,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "16:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Sir Sicoma Monini Perugia x Cruzeiro",
@@ -1160,7 +1160,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "18:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Londrina x Mackenzie",
@@ -1170,7 +1170,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "11:45",
       "competition": "Vôlei (SporTV2)",
       "match": "Campinas x Foolad Sirjan Iranian",
@@ -1180,7 +1180,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "18:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Minas x São José",
@@ -1190,7 +1190,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Osasco x Brusque",
@@ -1200,7 +1200,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "12:45",
       "competition": "Vôlei (SporTV2)",
       "match": "Al Ahly Sc x Cruzeiro",
@@ -1210,7 +1210,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "15:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Aluron CMC Warta Zawiercie x Campinas",
@@ -1220,7 +1220,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Norde Vôlei x Praia Clube",
@@ -1230,7 +1230,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Goiás x Guarulhos",
@@ -1240,7 +1240,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "01:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Vakifbank Sk x SESI-Bauru",
@@ -1250,7 +1250,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "07:25",
       "competition": "Vôlei (SporTV2)",
       "match": "Vakifbank Sk x SESI-Bauru",
@@ -1260,7 +1260,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Montes Claros x Minas",
@@ -1270,7 +1270,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Suzano x Norde Vôlei",
@@ -1282,58 +1282,58 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 27.8,
+      "temp_max": 29.3,
       "temp_min": 23.4,
-      "chance_chuva": 100,
-      "condicao": "Garoa fraca"
+      "chance_chuva": 2,
+      "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 27.8,
-      "temp_min": 23.6,
-      "chance_chuva": 96,
-      "condicao": "Garoa fraca"
+      "temp_max": 30.3,
+      "temp_min": 23.5,
+      "chance_chuva": 22,
+      "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 27.9,
-      "temp_min": 19.2,
-      "chance_chuva": 96,
-      "condicao": "Trovoada com granizo"
+      "temp_max": 29.3,
+      "temp_min": 20.0,
+      "chance_chuva": 47,
+      "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 25.7,
-      "temp_min": 18.7,
-      "chance_chuva": 100,
+      "temp_max": 29.3,
+      "temp_min": 19.7,
+      "chance_chuva": 90,
       "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Na Turquia, Marcos Felipe exalta Ceni e abre o jogo sobre disputa com Fábio e saída do Fluminense - ge",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOM1JUQWE4dlJyZzZnSDZibEVXUU5MTm1BbEx6VlpWb2VqWG5wVUVMdFJnb3c0STRRTjdRUkhOemUtVVg5bFNUb29Oc1dGSGxVaHZUOXROU1hfaVVmdVV2MHJoaHJ5WkdLMzJ1eVRDTUVqQlUyS1N4bjA0NHFLd1VnMGxzelpPQkZFaS1WbXhqdWhiSklBLVhYeTRwaEJhZGNhR1liYk8zd014bWxtcFJqeE5ZWTF3bmRMVENpQkk0SVV6Y3dzY2dPMVQzYTFqWUpudk12ZmZEbU5GdzdfYTNiZlJ3cTBkM0xkQVlqQnFYNEF3RjBQd213aDdyenFlNWRfc3fSAZACQVVfeXFMTWt1bmQxaFRKdU1pbTE1N2tTS2J0eE5JOXoyTVlUNmlEdEN2SkZpRXhxMEtRaE1JaGNtaV9zWk9HRmNPWXQtdTZxV2RfaV9NSHU4alNRNzh5cXB3YjdQZ0VzWUM0Ujk1YThacnc4bkhGWHNVbGNKM2N2YW1ONy1KbllFUkJNVU8yc1lVajdSLWhZYnlGLThrNGZuUDNQbUhCMENPNnZ0ZUZCOGtCLXRQX2hYc2Q3LVJ3TkVOYTdaN3BEMENDdHp0MGoyM1BmcE5uc3o0ME9VMFR5aU5hYUZjM2ttQWxZb09DZGpkNmpWM1dPYkhHNHFIMkE4eFhiUmprbDdPRTZHOGNmcTM4dEhlWDY?oc=5",
-      "data": "13/12 05:00"
+      "titulo": "Fluminense está interessado em Jair, que não renovará contrato com o Vasco - NETVASCO",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVVZNZXRvYUhNcTZlbTZZbEdNUHVwMUk2LUtQZkcwa1hBWGhUSXVuYTFyRnlsdEJrWHdVeWY1X0F5aVYwOEw0ckw4ZnJHMFhHLWtTLS1Cd1FwX1gxNVRxWDFQVnd2c1ViWFh4dFYzNVNpTjIwdTR2M2NacmFBNGtsTC1BSjlueWJRSmVOdTRhSW44SDZIZFdMbmRHaEhMcUdmbDBUSVJHblhtdw?oc=5",
+      "data": "14/12 08:30"
     },
     {
-      "titulo": "Herói de título do Atlético-MG fica livre no mercado após passagem apagada por time do Brasileirão - CartaCapital",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVkZxc0x2a2s0aFVVRFRoakY2RzFfLXVWaEx5VHJtY21QS2pVQm9pZmFLYU5zc05wNmNoMkl6aDZHRnI2Rkk1ejNRaERkdDdNZzhnT0dxOE9EMHVZUnpDZk1lS3U5UTBueklYOU1xSVJVcFlObWNqSEFlR1dmQkNSMWhPckxCSHQxVUkzeHN2R1RjdDJ0UGtqekRuNFo1MUJUeFh0NjFJZmJXVTB0V0E4RDB3RmtVT0ZKblpoeEdtY2s0Nkd0TTdZd1hMQWJIa0QzYUw4Mmd3?oc=5",
-      "data": "13/12 20:54"
+      "titulo": "Riquelme mantém treinos nas férias e projeta virada de chave no Fluminense com mudança de postura - ge",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPS1p4Mm1RMEdaMlRGbzNFLVo1Nlk0S2R1MzZ0WElOWkpSb3VlQVFGLVRZdmRyMVFTT2pzSGRzbDAtUnFNUXpXc21RY2N4Si1oVzY2ZDA5Q3dJd0RCTWlYZ3p2bkQ1TVhsQXhaYUhLYlIzc3YzT2FULXdmcV9scWV0MTh0MFRhZ1VGYXJ0bFBfWUNLbEd3ZG05emtVeWdaWVc3U1hTWjVLemVzTENJRkJLS1Bqa09VcVpsd2JlWmd3dWp1SmtKRkZ3alRuRC1STTZJYmV3UkxQazgyYTVJaFB6dmZUMkNGb0VNM3VoS0FXdk9CLTJTZG9fTGVUTEHSAYsCQVVfeXFMTzdnQzliVlFldGNiZHJXZWtmT1VzZVBaS3lERUNHSmMybVpBSm5aRTMtcC1jamUzZjVGMVQzNWtuZ2FTdU1OX21hTmp2aE1WWG5hdWhTbDZqMEZxNF9Sby00SFE5dVFaYnVZcVl6Q3Q0OFlERVVHbHJUWTQwdVNqaExYc2VsNXRHX0ZScGowZVd2YnFqMHRYenNocU9NcmhBMjVCN1puQlpZRERvcTZGa0dJOGpHRGVDMUoycWlydzJiZHEzT21Yd0xMQjRwTXFYakxpMzU4eEwxZy16bmdVMkxyd3ZrcEk4ZDYyZGhUMlFNU08xVF9DNklkUmxmeEthejdvVU9YNUhmZzUw?oc=5",
+      "data": "14/12 07:00"
     },
     {
-      "titulo": "Dez vezes o 10: relembre momentos marcantes da passagem de Ganso pelo Fluminense - ge",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYWVpS2ZzLXlIeFVyOTNBazZnRHU4UFBKWG9Da1l5Vi1Mb2E0V18wQ1UwU3VzZHI5UmxUTmhMeF9ZY2FpWTBlQThKTnl1MTJ2WkhXOWxrMzZlSkxaTVFsREgyU0xGdDF5bTAtY25TaHRPdEMtMG9wVjlKNmJNX2tXZ0RtaWM2WjduRlhYYmx0Qk5KNHFvZkZ1TVBYMkpaTHZwWmtZb05wenU4R0VJc042OWJuUzZnd2tfMHdVZWVtU3B5YUJyRDNkRG5IeGNjLXl4NWZxbUhDX3d2UFRPRnhhSEVWYnPSAfMBQVVfeXFMUGZTcWxCUC1HZGFIRGUyZXpkZW94Q25xMFBKTHhTMm5UQVQxQ0g5Uk9lTjVqN082YWliM0tPOWxPbF9ZZkptMlN0ZHpQUkJmSkgyOTIzZ1VhWXhEZlJGZUZfUnlGbFg0ay1CaDlmQzBBanpRTTNGNDVpN0JaZy1WQWlMS2J0TG9WX0NNS0VGRWwtT010RUQ1cndsSF9GMmpvRHNUUzJiVFBraEZrZFR5bDBuWW5iSzVLdWlSczhvaHQ0dlYyNUVnZ21mTGpzeFVCTVM1Ri1HMS1rcG9CVkVSUzgwb3VENkdMR0haSjB4bjNnWjFn?oc=5",
-      "data": "12/12 08:00"
-    },
-    {
-      "titulo": "Fluminense bate o Aprov Chapecó fora de casa e segue na liderança da Superliga B Masculina de Vôlei - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTngtWm5tdVVUMVZ1N2dVeHhKN2hJc2xKQ29hWVg0Z0xlUTFkdjVKXzRDT2dKRDQtcS0xdWRNcncxd0RDVzJaS2lobk91N25qdWFlempiUGpPSEwwVmFDZHBrbmwxUU9kc1NXQ0NEdDZ4N0dqZHVoZ3pFU1FMa0dVbEdwTk1uV3hLaXFPd0VEbUFQc25XblROdDg4bk1TS1I0LUZGQi02U1RJY3NRVGJOcGdRaHpuNnBEVWFMVnpJUTJfbUlVX0lCM29EXzItQW1ETzM0?oc=5",
-      "data": "13/12 00:30"
+      "titulo": "Fluminense busca virada com um a menos e estreia com vitória na Copa Xerém Sub-20 - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTGdtVVYtNVBaOVFyclRWSDR6Y3NUZ1Z6ZmMxbXIyRXlrV21fX2RfSEZCblhleEJUcTlaQUpBeWEyVXZISXZkNk13ekVDb1F0ZVpUVzVNbkVxN1ZwaHFubTE4azRsakJPU1BDU1dGWHA3TkVzbnVSZDBBc0N2bl9OVXZxa3IyWmRwaDRES2ZiVzVuT2ljM0o5ajc4Z1lfUUdQSDhoS21fMWl2QXVwM1M0VThEMGZZaTJkOHJV?oc=5",
+      "data": "13/12 21:30"
     },
     {
       "titulo": "No Fluminense, Savarino se sente em casa e sonha com a Libertadores - O Dia",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWno0WkRYUlpfTkpDOFFsV3dqRzkwc0l0NGY0dFozUHhvUmRYeW5YNnVLSTdYNFk4MUt3V2Z5U3FkaUlUQ2NiVjM3MGNwVmU1c0ZzcEdnd1BmQk41ZkVBbjRiUUZmYTlndFNEcXJyVTRvWHhSOGw3TnJBYTVoa2plYzFPa3B1UTlNYUx3bDNHUWNkalJnT1ZmclBfb0RQQy0yaVpqd3VWWVoyWmM3S3o4bEQ0NGtRaU11NURRZFJmQWI5UHQzU1hiTNIBzgFBVV95cUxNMEo3ZXlwSGhCVnZfSkZhRVpDMXhPUWotcERjM0staWlld2pqdG9HRGx0MDhKR1JqaEt4RnpYc3I2dEpfWXV6cW9JLXJPVHlmdDA5bHdlTGZGOGJJcVpoQTFBVWlaYUxwZzJ4bHI1b2s3d0lKUW9LQzJOWUNTQ1VyUl9fTkI0SWV6WXkxTzdRZThQbmt6Wk9mR0dKdTBYeHhXbW41UmsxUTFfOGRaM1VOSk5RRENxQk44Rkpadm51Wm1wdS00TGFDQVhsemNXdw?oc=5",
       "data": "13/12 11:30"
+    },
+    {
+      "titulo": "Com ex-jogadores de Flu e Timão, Coritiba anuncia lista de saídas - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTGZHYWxfbFZEU3JnMnpUZGtJODdISUJiNmhPWkwyMGVnNXVkRm9Xem92OVBDYTNhTVpRQ0RyYVEwYkZJRXBWeWJSbGI2VF9yS25qS1lzdFRDOUZBR0tocERxZUtZck5VLXRDVFZPUjQ5eUlyWkw5WEY2TzEwaEIwcnNZNG5ZZVZtOGpKajNCUlg0NDU4QTJaY3FCNjc0Z01mSXFWT2JYX1RJTWxSU1ZVVDd2b0xneWRTQVFKc1RCN1BBdw?oc=5",
+      "data": "12/12 22:14"
     }
   ],
   "avisos": [
