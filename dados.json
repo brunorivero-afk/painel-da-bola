@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 07:24",
+  "atualizado_em": "15/12/2026 05:12",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,17 +1130,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-14",
-      "time": "20:40",
-      "competition": "Vôlei (SporTV2)",
-      "match": "SESC-RJ Flamengo x Praia Clube",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "11:45",
       "competition": "Vôlei (SporTV2)",
       "match": "Campinas x Ziraat Bankart",
@@ -1150,7 +1140,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "16:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Sir Sicoma Monini Perugia x Cruzeiro",
@@ -1160,7 +1150,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "18:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Londrina x Mackenzie",
@@ -1170,7 +1160,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "11:45",
       "competition": "Vôlei (SporTV2)",
       "match": "Campinas x Foolad Sirjan Iranian",
@@ -1180,7 +1170,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "18:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Minas x São José",
@@ -1190,7 +1180,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Osasco x Brusque",
@@ -1200,7 +1190,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "12:45",
       "competition": "Vôlei (SporTV2)",
       "match": "Al Ahly Sc x Cruzeiro",
@@ -1210,7 +1200,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "15:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Aluron CMC Warta Zawiercie x Campinas",
@@ -1220,7 +1210,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Norde Vôlei x Praia Clube",
@@ -1230,7 +1220,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Goiás x Guarulhos",
@@ -1240,7 +1230,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "01:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Vakifbank Sk x SESI-Bauru",
@@ -1250,7 +1240,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "07:25",
       "competition": "Vôlei (SporTV2)",
       "match": "Vakifbank Sk x SESI-Bauru",
@@ -1260,7 +1250,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Montes Claros x Minas",
@@ -1270,7 +1260,7 @@
     },
     {
       "sport": "volei",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Suzano x Norde Vôlei",
@@ -1282,58 +1272,58 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 29.3,
-      "temp_min": 23.4,
-      "chance_chuva": 2,
-      "condicao": "Nublado"
+      "temp_max": 34.4,
+      "temp_min": 25.8,
+      "chance_chuva": 43,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 30.3,
-      "temp_min": 23.5,
-      "chance_chuva": 22,
-      "condicao": "Nublado"
+      "temp_max": 34.3,
+      "temp_min": 24.9,
+      "chance_chuva": 4,
+      "condicao": "Neblina"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 29.3,
-      "temp_min": 20.0,
-      "chance_chuva": 47,
+      "temp_max": 31.1,
+      "temp_min": 21.5,
+      "chance_chuva": 89,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 29.3,
-      "temp_min": 19.7,
-      "chance_chuva": 90,
+      "temp_max": 32.5,
+      "temp_min": 20.8,
+      "chance_chuva": 85,
       "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Fluminense está interessado em Jair, que não renovará contrato com o Vasco - NETVASCO",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVVZNZXRvYUhNcTZlbTZZbEdNUHVwMUk2LUtQZkcwa1hBWGhUSXVuYTFyRnlsdEJrWHdVeWY1X0F5aVYwOEw0ckw4ZnJHMFhHLWtTLS1Cd1FwX1gxNVRxWDFQVnd2c1ViWFh4dFYzNVNpTjIwdTR2M2NacmFBNGtsTC1BSjlueWJRSmVOdTRhSW44SDZIZFdMbmRHaEhMcUdmbDBUSVJHblhtdw?oc=5",
-      "data": "14/12 08:30"
+      "titulo": "Fábio, do Fluminense, entra para o Livro dos Recordes como jogador com mais partidas na história do futebol - ge",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNendZT20xbHg3VFh2akpkMUVzdDkzS3dXeG1zNzhESlpFN21qMlJVdFF4V1ZfXy10VWg4Y2dRS25TR0NhSGExelpkTDU0RlJiQ3RzZW1mMldfOGtLNWhSX0h0NU9veC0ydjI2dmpQTXQ2S29BeWExclJKczRoUENkOGttbjROcGxHQmhkeVBxLXNNbEkxbXc1S2hVaTI1d3BsU2pDQlJWYnN5QnVBSGJDeGlxVXNOakM1UGJtZVFhZU9UNk1xazV0ZWlhSFNyZzNJZ3gyVHZsZ0JzS2YyTkRFZkxTMXdac0VlUDNUMUNNdUdqMkdUUzhuMDNHelJkeHAzdlFraG1xa9IBlgJBVV95cUxQT2dVSXBpQWE5bFpmbExaWU5uOXVleTVaX3dRQlotQlJyR1VqMzk2V2NSRC1RS3E1MXpmZlBkTUFvNE9fQThSZzdaLTgyY1piV29MV2FDU2hKaTNSMVRoQU1STGM4NjhYV242NDczYWgzT3RIZFp4cTJqY3VzNkUxbmt2cUZrQXhwNFRMMDlYN3VGclZUWWw4LWkzaDNaOHBBbVpMNFVrYklXOHloZTJzSHJsQjBYREhsQmM5R21tcC0yQm5FUkQzMHZXanI5SjRiZEhLdlpfSDVaeHJQb2V2cGRycy1FdUVQSENEQXRaREtrM2t3RmtLZW9fdjN6NDVTcllvZXQ1OUNsY1pSam1acnNuVFR3QQ?oc=5",
+      "data": "15/12 07:00"
     },
     {
-      "titulo": "Riquelme mantém treinos nas férias e projeta virada de chave no Fluminense com mudança de postura - ge",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPS1p4Mm1RMEdaMlRGbzNFLVo1Nlk0S2R1MzZ0WElOWkpSb3VlQVFGLVRZdmRyMVFTT2pzSGRzbDAtUnFNUXpXc21RY2N4Si1oVzY2ZDA5Q3dJd0RCTWlYZ3p2bkQ1TVhsQXhaYUhLYlIzc3YzT2FULXdmcV9scWV0MTh0MFRhZ1VGYXJ0bFBfWUNLbEd3ZG05emtVeWdaWVc3U1hTWjVLemVzTENJRkJLS1Bqa09VcVpsd2JlWmd3dWp1SmtKRkZ3alRuRC1STTZJYmV3UkxQazgyYTVJaFB6dmZUMkNGb0VNM3VoS0FXdk9CLTJTZG9fTGVUTEHSAYsCQVVfeXFMTzdnQzliVlFldGNiZHJXZWtmT1VzZVBaS3lERUNHSmMybVpBSm5aRTMtcC1jamUzZjVGMVQzNWtuZ2FTdU1OX21hTmp2aE1WWG5hdWhTbDZqMEZxNF9Sby00SFE5dVFaYnVZcVl6Q3Q0OFlERVVHbHJUWTQwdVNqaExYc2VsNXRHX0ZScGowZVd2YnFqMHRYenNocU9NcmhBMjVCN1puQlpZRERvcTZGa0dJOGpHRGVDMUoycWlydzJiZHEzT21Yd0xMQjRwTXFYakxpMzU4eEwxZy16bmdVMkxyd3ZrcEk4ZDYyZGhUMlFNU08xVF9DNklkUmxmeEthejdvVU9YNUhmZzUw?oc=5",
-      "data": "14/12 07:00"
+      "titulo": "Martinelli recebe sondagens de diferentes mercados, e Fluminense determina piso para venda - ge",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOa1BqZFNLNm15WV9YV3hHU0MxX1EyZGE4MWZyeHVwQWZmS0tSSmNQUTRIMERsLXFQeXRscFBTb0otVl9LcDNHd3NUQ2k5eGhVLVNLMGNtell6SHlPWS1Nd2s1cnJJbmVtaDFib01oVDJpaWxFVzBQbC1OeXlha3lhZk1GMGYtejVtQ3hIcEFlMjN6T0VwQU1pM0ZrMERqTVdMd2NZT25Sa3RYV1pSaHFLX0RJWDBHQU1FWjluaHhMYUlqZ28zYzgyNHdVTWNXbjBQQWFiZlZKT0xheDlhaHU5UUpjdGE2QU1YWXNPQnp0QTVtUdIBgAJBVV95cUxNdXJ3cXpuT0kyQmVsQkVlM1pFbUNXbXF3ckZxaXpjTXJ3cUVCdGwyaHh1ZnotS2FxNmVhN2duY3owaWowVzhyaGhWR3B2dnNKT3B6UkQtX1VhUm1ERmhqZndaOGZKYmFieDJTSWpSMlZidkgzXzNQdkVPRHFfM3dkblRLN3dOSjNiYkRjcUpWaFZfX0tvUTdNWTc2RlZFU3RMLV9zSGxJZ19nN1RnY0tHTUwtSEJORWE4VVlZMTRuNnd5YUpHbUNTM3BDS09aNHNLTWdTWmVTT2x2Ui1SV1pwV3FxY0ZBS0ZWNzRXcm42bWhYdDdWQTVnM0l2QTFSQ0Ff?oc=5",
+      "data": "14/12 17:06"
+    },
+    {
+      "titulo": "Sem busca por reforços, Fluminense trata Martinelli e mais três como ativos de mercado - ESPN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNay1XUTV0Qy03Qkp1c282UE5OUGQ4YVBSdmcyTllnak1jRkQ2Q0xDT3FWMnFGVDJYaDNobDNFS0JLdGRBMHV6Wm1KcFpaUnV3cnRhcTNxUlRLZ2U0bl9ZajMtcnNyVkNFTVBveHdlNWJqbHRZZGpkbFk5RlZHU0V2Rl9jZ1otS0N0S1hlZjgwa1NPMmtlT3hRN3NNcE14S0pQcFFySzFJMnJIZ2ZPRnRuNEVkWXlfZXR1NTM4UVhkcjAzY3NCRGxudG8zdjktc1VFQ0FpdENEQWpncnNWMnpN?oc=5",
+      "data": "14/12 15:15"
+    },
+    {
+      "titulo": "Fluminense aceitaria cerca de R$ 124 milhões por Martinelli - O Dia",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2JzNE83ajdfTFVaYzFKTzdWM3lWSDZMMWIxbU41Y243OTVPX290NldRQnh2STRubU80bE12X1JuV3hNMXR6S1BZMGZOQUhxQVdkdjJzYWFuaWpEQUNJbl9VZV9JWFI5MlNjVXJkWTlUUDZnMmlXRkllekpsbkhpSUYtZ0owcHhZb3JMekdiZEZXZVNrd2paQTU3U1IxM0w3N3JQYmZrT19zM2ZNTzN0ZzhzMkVOVUwxVVNJMnYyMNIBxAFBVV95cUxQR3U1ZURkYjFodEVpSW5HS0Jnc2ZZY2sxY1ZpazdwVERsclQ2UHg4R2RqMzFkdk5pbWpSRE02MlJTM0tNRElQbE9zczdRSnVmbzZ4anFNUTZ4bktoVFAzdGRTVGFBdUx2VWd1ZmtZZVJGb0tXTm9SV3VsVDFGdWs5UmVUVm14MndpMzhXYVk4dXREdlQ2V1NJUzlDMWs3SmN5M3FoaWp3Zzd5Mm1tUHhGem9uNE9jS3dYVmRWd2o1cFdLaFl0?oc=5",
+      "data": "14/12 14:56"
     },
     {
       "titulo": "Fluminense busca virada com um a menos e estreia com vitória na Copa Xerém Sub-20 - Fluminense Football Club",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTGdtVVYtNVBaOVFyclRWSDR6Y3NUZ1Z6ZmMxbXIyRXlrV21fX2RfSEZCblhleEJUcTlaQUpBeWEyVXZISXZkNk13ekVDb1F0ZVpUVzVNbkVxN1ZwaHFubTE4azRsakJPU1BDU1dGWHA3TkVzbnVSZDBBc0N2bl9OVXZxa3IyWmRwaDRES2ZiVzVuT2ljM0o5ajc4Z1lfUUdQSDhoS21fMWl2QXVwM1M0VThEMGZZaTJkOHJV?oc=5",
       "data": "13/12 21:30"
-    },
-    {
-      "titulo": "No Fluminense, Savarino se sente em casa e sonha com a Libertadores - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWno0WkRYUlpfTkpDOFFsV3dqRzkwc0l0NGY0dFozUHhvUmRYeW5YNnVLSTdYNFk4MUt3V2Z5U3FkaUlUQ2NiVjM3MGNwVmU1c0ZzcEdnd1BmQk41ZkVBbjRiUUZmYTlndFNEcXJyVTRvWHhSOGw3TnJBYTVoa2plYzFPa3B1UTlNYUx3bDNHUWNkalJnT1ZmclBfb0RQQy0yaVpqd3VWWVoyWmM3S3o4bEQ0NGtRaU11NURRZFJmQWI5UHQzU1hiTNIBzgFBVV95cUxNMEo3ZXlwSGhCVnZfSkZhRVpDMXhPUWotcERjM0staWlld2pqdG9HRGx0MDhKR1JqaEt4RnpYc3I2dEpfWXV6cW9JLXJPVHlmdDA5bHdlTGZGOGJJcVpoQTFBVWlaYUxwZzJ4bHI1b2s3d0lKUW9LQzJOWUNTQ1VyUl9fTkI0SWV6WXkxTzdRZThQbmt6Wk9mR0dKdTBYeHhXbW41UmsxUTFfOGRaM1VOSk5RRENxQk44Rkpadm51Wm1wdS00TGFDQVhsemNXdw?oc=5",
-      "data": "13/12 11:30"
-    },
-    {
-      "titulo": "Com ex-jogadores de Flu e Timão, Coritiba anuncia lista de saídas - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTGZHYWxfbFZEU3JnMnpUZGtJODdISUJiNmhPWkwyMGVnNXVkRm9Xem92OVBDYTNhTVpRQ0RyYVEwYkZJRXBWeWJSbGI2VF9yS25qS1lzdFRDOUZBR0tocERxZUtZck5VLXRDVFZPUjQ5eUlyWkw5WEY2TzEwaEIwcnNZNG5ZZVZtOGpKajNCUlg0NDU4QTJaY3FCNjc0Z01mSXFWT2JYX1RJTWxSU1ZVVDd2b0xneWRTQVFKc1RCN1BBdw?oc=5",
-      "data": "12/12 22:14"
     }
   ],
   "avisos": [
