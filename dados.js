@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "16/12/2026 01:02",
+  "atualizado_em": "16/12/2026 12:45",
   "jogos": [
     {
       "sport": "futebol",
@@ -1242,58 +1242,58 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 29.1,
+      "temp_max": 32.2,
       "temp_min": 24.5,
-      "chance_chuva": 100,
-      "condicao": "Trovoada"
+      "chance_chuva": 99,
+      "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 31.0,
-      "temp_min": 25.3,
-      "chance_chuva": 94,
-      "condicao": "Trovoada"
-    },
-    {
-      "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 28.3,
-      "temp_min": 20.9,
-      "chance_chuva": 100,
+      "temp_max": 31.3,
+      "temp_min": 24.8,
+      "chance_chuva": 99,
       "condicao": "Trovoada com granizo"
     },
     {
-      "cidade": "Teresópolis",
+      "cidade": "Itaipava (Petrópolis)",
       "temp_max": 29.4,
-      "temp_min": 20.1,
+      "temp_min": 21.7,
       "chance_chuva": 100,
       "condicao": "Trovoada"
+    },
+    {
+      "cidade": "Teresópolis",
+      "temp_max": 30.0,
+      "temp_min": 19.9,
+      "chance_chuva": 100,
+      "condicao": "Trovoada com granizo"
     }
   ],
   "noticias": [
     {
-      "titulo": "Conselho Deliberativo do Fluminense aprova orçamento financeiro para 2027 - ge",
+      "titulo": "Ex-Flu, Vasco e Furacão, Léo Pelé é o novo reforço do Mirassol - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNR08zMWpSQW04RkRnUWRLS0VFUTk5djk2cGZfRkNtclBUV0ZHbUQtV2ZtaTBTWmIxdkdpaUVvVDg2RGR3eTRPZkRyWWpIakk1OHBSeEdnbEtveDQ5QnlUcjFLdXQ5enZ3NDN3LUJhYkQ4NUxIcklkNGZHN3ItaUVTOTN5OXAyWFlLWVczeVEzZU1fVjQtZVNEWnlsT1ZkV01aR1QyS201a3pITjdVOVAwU2NZcnowa3dhN0dXNmZVTEQxWWhoUGxHVHFlVXBDREFfRWY3UXZjeHhJcVNSSFZZX1pYMGRqSVFMQnFuQ2JpcW1DcWdPNWU4?oc=5",
+      "data": "16/12 15:06"
+    },
+    {
+      "titulo": "John Kennedy chama atenção com postura durante férias do Fluminense - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMWdBRS01YzBleGRMYXlvUzBSVk5JQWtZWnBRNDN2d2xqUU85R294Q1FBaklqZDg1SkotVWVqQUN6NmZtQ29RZ1BHbGNqajNaVmVIbVdEODNOMzlsSWhndkxOdWphdGFaSzhHVWVPS09rUUdSakI5X21rQ0JYenl1cFR4NTZwXzNSSDM5T0cwaHl2OTVoWFh1Nk13?oc=5",
+      "data": "16/12 14:52"
+    },
+    {
+      "titulo": "Conselho do Fluminense aprova novos uniformes para a temporada de 2027 - ge",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeXliM0JxVEpsMlVhS1owY2hId3pzdm9aeHBtbHFyY0RpNXE2SnJCNEZJSDBOaEg2WXBDdm1rUGFYeUF2QmZjQUYyaVFXTW5kcjM5bzJxM09zcVJlc01ycTJYMXF6cVNjeGxhbm1qVWlObG5Cdjd0SjlydHFnNUwzZGdCY2liVkFGMTVKNjJWQWtlTDYzNHlzSDlpVk5MUi1OMVg5VG1vdENUTmlmMU5ocUxRTlNRcnVqR3g2UDBqeGRDTjdsWjhPVndGRkgydlNjVE9QMEZJX1jSAecBQVVfeXFMT1BBZVpEU1RtUlM5M3ZXWlA2RUlVYkJXNkVTaTJXbFJ6U01pU1JvWkU5bm84NEVzM1ZvYUJXc2ppQjFSQUdzWjZSVmNYdFhGNGdEemdDTm42d3AzX28wWkkyeFdMd3JVR3d6Um8wWTVDQmZTNUpRZkJQODV6OXZ1WjQwalM0elRvODdzSXE1TWxDa1JOVGtWRDZRMmJTakVVUTV0Mkt3Wk9xamNrcnczVm5uZV9OX0JNQ3N2U1RTc0RzX3B4Tkh5LVlsRW02TElsY3llTElpY1ZMSjVBa1BLOEdkOUJmMW9Z?oc=5",
+      "data": "15/12 21:47"
+    },
+    {
+      "titulo": "Conselho Deliberativo do Fluminense aprova orçamento para 2027 - ge",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbkRrSi1NRU13UThhRTZaQVFpS0E1QmFObmZabXBDS2Ywa3AwVTFiUDM5ZURQYkRmS3YtdGhDSDBmeFVoXzlHV18tcmdydkdoQUkzR1pwX21EUzFTZVdBX2NDX2c5enhOSk5sY09zZDh3bi02aERUNEJlZjR6Wlk2Vi14cHBnSUItejJVRDBXTXVZOGV3LVRnMTY0YndvM1N3RVdRRURaeWIwNkJoX0ktbUhuX1hyb09LTDJzekRuLXJhb3p1Njc4U2t3WlVTLWpkbXRlRUV4a3FVUEFJ0gHrAUFVX3lxTE54YWdwMjhub2pIaDY3ZlBSRS1QTjVwVFRqT05HV0FxbS1fMFd2TkI4WjVxZVV3UE1DazFBckNPWVBtc0QxQ2ZlNy1YUl8xTlRrdXlFMC1HaXFBLW13TnhNZzJ1U2RlbHBUeDJxekRVVU5kWF9lWjRPWHB0WGtsZkp2T05jQUl4MGllQmlJMFVJcjZWclBWTF90VEo0dmthQUo2dy1EUUdSMnVWWWc0V01zSlA5Q0ZacVZ6OGh0V0RNbk1MRHhLanpwRU5NS0UtbFlWZG9QSURKTFg5azRhZWdLWlphMDRhdlJBR0E?oc=5",
       "data": "16/12 00:35"
     },
     {
-      "titulo": "Conselho Deliberativo do Fluminense aprova uniformes para 2027 - Gazeta Esportiva",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVExtUEpKTVNKY1NhMTB1M3dHa3ltbHRDQkFaWE1ST0tYSUNSTDFQVV9GWUhkMW1SbktjUklFX0drMVBNR001U2hXY1NkRnllLWhMM0FmSW5CaFNQYWlLYU5UYk9QZDlkVEVhUGFpTnQ4MkxmZGZjSnNpc2FMUTcwUXdsWnNsc0RYLTEzVjl1cWdZdzRCeHlZcWJPOFp0UVHSAaQBQVVfeXFMTWxfZTBSczZ6aFFSa3dMLXJ3TjJURklQNm1YYlV0M3JVM1gzcVAtaXhXaE9CSzMtSWpOZ1RDSzBBRDc1cE9TclVaRzRvcUU5clpHb3loOEdkY0FHOFVmbXJNSDI5ck1WNXZXUWpyOW9rdUMzdGpGTklvb3dMbEgyM0VmUXNnckhwRFBuSGVHdEp1LWZHMTJuM2FVbWVsczN4RkdlalI?oc=5",
-      "data": "15/12 23:51"
-    },
-    {
-      "titulo": "Fluminense Esporte Clube apresenta programação para 2027 - CidadeVerde.com",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVjBPWFFfczAweVlweG1Gek1TWnQwTW9KTkY3ckRiOXNhNk5uNk9SeHFiZ2FjcGdKQ3l1bXZmQUFOTWo2XzdtUG9HdEFCNVJ0bFY2bVNQdVhjQ1JOM2I0TEEwU3lMMEllVEk0bmNVaVVUQlRaUlQ4b2ZPRnBiQTJJZE9Ta1F5T1BlVWhHNF91cXYtYkdtXzNtZjVCdw?oc=5",
-      "data": "15/12 18:51"
-    },
-    {
-      "titulo": "Fluminense faz exigência para vender Canobbio - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb05NMjR3czJNU0lEZlRDYkFuV0VCdXNSLXF2X2xVcXhFa2d6TWdsdVVncl9jRXVRWVJSZUEydDk3d09XdF9fUVVJLVQxRFVjX0Iycld5VzFVUU9vTjFoYW4tV3hsc04xUjFfVzZadWdOQU9aek5FSXBZeldfS1ZmN0pXTkI0QjBnZEtvMTJCMGFPVjVST0JDZG9UZFIwcXpfMDlJWVAtYUNabVhtcTQ4dnE5MGpSbUM2TXdmdFRjbXQ5YnhSYlp1TDJYMWVaNnNsYVE?oc=5",
-      "data": "15/12 23:21"
-    },
-    {
-      "titulo": "Fluminense, Bahia e Grêmio estariam interessados no cria Philippe Coutinho, do Santos - NETVASCO",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbl85a0JocU9ZQXNYRzEwa1FFamhyUnZkX2dqTXZ0N0RRVk9pU01GZk9BOFE4eTRJVWo5TW95WDBZa2FmNHVIeV9rV2VheE1XTE5zU3dSWFB2TzViSlVNeVVnZEVCcEJzd1RjNUF1bzVmQ2FZMlBoU3hxNGkyNUVfVlJPdmI1cHdybWhwV092c1VPN2poa1JqcTNOU2hYbGRRMXdQa0RtaTRxajJUdnVSQWN4cG81SVhpMFFwRw?oc=5",
-      "data": "15/12 15:58"
+      "titulo": "Conselho do Fluminense aprova novos uniformes para 2027 - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeVdfSnRFVGMxcHBDajhFRGcxRWF0ZUhENXV4dmVDWVJlbnV5elRHamF3OHFfYWhBNFZ3M3VnekNYUmxkU3Bwa0FPdnk3bnY4TS1TR2cteU5BWGgtM0pxb0l3bDlvaWJkR0Rod0JtbDZrNGNfZEtyQm5SelRXMkh3Z2JscExRaHVCSTdTN2xoV1lHcXZIbmJIaHNtWGFVYnd0a1c1MzVYdmNiWk4xVnQ0Q09OUHZiZmZSVTN4b0RFbXhjTlJPazZfaGd2ZmhXdklLVDNqVEV4WDNrYkdJUmhz?oc=5",
+      "data": "16/12 14:47"
     }
   ],
   "avisos": [
