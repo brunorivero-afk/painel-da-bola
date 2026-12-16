@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "15/12/2026 05:12",
+  "atualizado_em": "16/12/2026 01:02",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,37 +1130,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-15",
-      "time": "11:45",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Campinas x Ziraat Bankart",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-15",
-      "time": "16:15",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Sir Sicoma Monini Perugia x Cruzeiro",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-15",
-      "time": "18:30",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Londrina x Mackenzie",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "time": "11:45",
       "competition": "Vôlei (SporTV2)",
       "match": "Campinas x Foolad Sirjan Iranian",
@@ -1170,7 +1140,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "time": "18:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Minas x São José",
@@ -1180,7 +1150,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Osasco x Brusque",
@@ -1190,7 +1160,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "time": "12:45",
       "competition": "Vôlei (SporTV2)",
       "match": "Al Ahly Sc x Cruzeiro",
@@ -1200,7 +1170,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "time": "15:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Aluron CMC Warta Zawiercie x Campinas",
@@ -1210,7 +1180,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Norde Vôlei x Praia Clube",
@@ -1220,7 +1190,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Goiás x Guarulhos",
@@ -1230,7 +1200,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "time": "01:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Vakifbank Sk x SESI-Bauru",
@@ -1240,7 +1210,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "time": "07:25",
       "competition": "Vôlei (SporTV2)",
       "match": "Vakifbank Sk x SESI-Bauru",
@@ -1250,7 +1220,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Montes Claros x Minas",
@@ -1260,7 +1230,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Suzano x Norde Vôlei",
@@ -1272,58 +1242,58 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 34.4,
-      "temp_min": 25.8,
-      "chance_chuva": 43,
-      "condicao": "Garoa fraca"
-    },
-    {
-      "cidade": "Araruama",
-      "temp_max": 34.3,
-      "temp_min": 24.9,
-      "chance_chuva": 4,
-      "condicao": "Neblina"
-    },
-    {
-      "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 31.1,
-      "temp_min": 21.5,
-      "chance_chuva": 89,
+      "temp_max": 29.1,
+      "temp_min": 24.5,
+      "chance_chuva": 100,
       "condicao": "Trovoada"
     },
     {
+      "cidade": "Araruama",
+      "temp_max": 31.0,
+      "temp_min": 25.3,
+      "chance_chuva": 94,
+      "condicao": "Trovoada"
+    },
+    {
+      "cidade": "Itaipava (Petrópolis)",
+      "temp_max": 28.3,
+      "temp_min": 20.9,
+      "chance_chuva": 100,
+      "condicao": "Trovoada com granizo"
+    },
+    {
       "cidade": "Teresópolis",
-      "temp_max": 32.5,
-      "temp_min": 20.8,
-      "chance_chuva": 85,
+      "temp_max": 29.4,
+      "temp_min": 20.1,
+      "chance_chuva": 100,
       "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Fábio, do Fluminense, entra para o Livro dos Recordes como jogador com mais partidas na história do futebol - ge",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNendZT20xbHg3VFh2akpkMUVzdDkzS3dXeG1zNzhESlpFN21qMlJVdFF4V1ZfXy10VWg4Y2dRS25TR0NhSGExelpkTDU0RlJiQ3RzZW1mMldfOGtLNWhSX0h0NU9veC0ydjI2dmpQTXQ2S29BeWExclJKczRoUENkOGttbjROcGxHQmhkeVBxLXNNbEkxbXc1S2hVaTI1d3BsU2pDQlJWYnN5QnVBSGJDeGlxVXNOakM1UGJtZVFhZU9UNk1xazV0ZWlhSFNyZzNJZ3gyVHZsZ0JzS2YyTkRFZkxTMXdac0VlUDNUMUNNdUdqMkdUUzhuMDNHelJkeHAzdlFraG1xa9IBlgJBVV95cUxQT2dVSXBpQWE5bFpmbExaWU5uOXVleTVaX3dRQlotQlJyR1VqMzk2V2NSRC1RS3E1MXpmZlBkTUFvNE9fQThSZzdaLTgyY1piV29MV2FDU2hKaTNSMVRoQU1STGM4NjhYV242NDczYWgzT3RIZFp4cTJqY3VzNkUxbmt2cUZrQXhwNFRMMDlYN3VGclZUWWw4LWkzaDNaOHBBbVpMNFVrYklXOHloZTJzSHJsQjBYREhsQmM5R21tcC0yQm5FUkQzMHZXanI5SjRiZEhLdlpfSDVaeHJQb2V2cGRycy1FdUVQSENEQXRaREtrM2t3RmtLZW9fdjN6NDVTcllvZXQ1OUNsY1pSam1acnNuVFR3QQ?oc=5",
-      "data": "15/12 07:00"
+      "titulo": "Conselho Deliberativo do Fluminense aprova orçamento financeiro para 2027 - ge",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbkRrSi1NRU13UThhRTZaQVFpS0E1QmFObmZabXBDS2Ywa3AwVTFiUDM5ZURQYkRmS3YtdGhDSDBmeFVoXzlHV18tcmdydkdoQUkzR1pwX21EUzFTZVdBX2NDX2c5enhOSk5sY09zZDh3bi02aERUNEJlZjR6Wlk2Vi14cHBnSUItejJVRDBXTXVZOGV3LVRnMTY0YndvM1N3RVdRRURaeWIwNkJoX0ktbUhuX1hyb09LTDJzekRuLXJhb3p1Njc4U2t3WlVTLWpkbXRlRUV4a3FVUEFJ0gHrAUFVX3lxTE54YWdwMjhub2pIaDY3ZlBSRS1QTjVwVFRqT05HV0FxbS1fMFd2TkI4WjVxZVV3UE1DazFBckNPWVBtc0QxQ2ZlNy1YUl8xTlRrdXlFMC1HaXFBLW13TnhNZzJ1U2RlbHBUeDJxekRVVU5kWF9lWjRPWHB0WGtsZkp2T05jQUl4MGllQmlJMFVJcjZWclBWTF90VEo0dmthQUo2dy1EUUdSMnVWWWc0V01zSlA5Q0ZacVZ6OGh0V0RNbk1MRHhLanpwRU5NS0UtbFlWZG9QSURKTFg5azRhZWdLWlphMDRhdlJBR0E?oc=5",
+      "data": "16/12 00:35"
     },
     {
-      "titulo": "Martinelli recebe sondagens de diferentes mercados, e Fluminense determina piso para venda - ge",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOa1BqZFNLNm15WV9YV3hHU0MxX1EyZGE4MWZyeHVwQWZmS0tSSmNQUTRIMERsLXFQeXRscFBTb0otVl9LcDNHd3NUQ2k5eGhVLVNLMGNtell6SHlPWS1Nd2s1cnJJbmVtaDFib01oVDJpaWxFVzBQbC1OeXlha3lhZk1GMGYtejVtQ3hIcEFlMjN6T0VwQU1pM0ZrMERqTVdMd2NZT25Sa3RYV1pSaHFLX0RJWDBHQU1FWjluaHhMYUlqZ28zYzgyNHdVTWNXbjBQQWFiZlZKT0xheDlhaHU5UUpjdGE2QU1YWXNPQnp0QTVtUdIBgAJBVV95cUxNdXJ3cXpuT0kyQmVsQkVlM1pFbUNXbXF3ckZxaXpjTXJ3cUVCdGwyaHh1ZnotS2FxNmVhN2duY3owaWowVzhyaGhWR3B2dnNKT3B6UkQtX1VhUm1ERmhqZndaOGZKYmFieDJTSWpSMlZidkgzXzNQdkVPRHFfM3dkblRLN3dOSjNiYkRjcUpWaFZfX0tvUTdNWTc2RlZFU3RMLV9zSGxJZ19nN1RnY0tHTUwtSEJORWE4VVlZMTRuNnd5YUpHbUNTM3BDS09aNHNLTWdTWmVTT2x2Ui1SV1pwV3FxY0ZBS0ZWNzRXcm42bWhYdDdWQTVnM0l2QTFSQ0Ff?oc=5",
-      "data": "14/12 17:06"
+      "titulo": "Conselho Deliberativo do Fluminense aprova uniformes para 2027 - Gazeta Esportiva",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVExtUEpKTVNKY1NhMTB1M3dHa3ltbHRDQkFaWE1ST0tYSUNSTDFQVV9GWUhkMW1SbktjUklFX0drMVBNR001U2hXY1NkRnllLWhMM0FmSW5CaFNQYWlLYU5UYk9QZDlkVEVhUGFpTnQ4MkxmZGZjSnNpc2FMUTcwUXdsWnNsc0RYLTEzVjl1cWdZdzRCeHlZcWJPOFp0UVHSAaQBQVVfeXFMTWxfZTBSczZ6aFFSa3dMLXJ3TjJURklQNm1YYlV0M3JVM1gzcVAtaXhXaE9CSzMtSWpOZ1RDSzBBRDc1cE9TclVaRzRvcUU5clpHb3loOEdkY0FHOFVmbXJNSDI5ck1WNXZXUWpyOW9rdUMzdGpGTklvb3dMbEgyM0VmUXNnckhwRFBuSGVHdEp1LWZHMTJuM2FVbWVsczN4RkdlalI?oc=5",
+      "data": "15/12 23:51"
     },
     {
-      "titulo": "Sem busca por reforços, Fluminense trata Martinelli e mais três como ativos de mercado - ESPN Brasil",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNay1XUTV0Qy03Qkp1c282UE5OUGQ4YVBSdmcyTllnak1jRkQ2Q0xDT3FWMnFGVDJYaDNobDNFS0JLdGRBMHV6Wm1KcFpaUnV3cnRhcTNxUlRLZ2U0bl9ZajMtcnNyVkNFTVBveHdlNWJqbHRZZGpkbFk5RlZHU0V2Rl9jZ1otS0N0S1hlZjgwa1NPMmtlT3hRN3NNcE14S0pQcFFySzFJMnJIZ2ZPRnRuNEVkWXlfZXR1NTM4UVhkcjAzY3NCRGxudG8zdjktc1VFQ0FpdENEQWpncnNWMnpN?oc=5",
-      "data": "14/12 15:15"
+      "titulo": "Fluminense Esporte Clube apresenta programação para 2027 - CidadeVerde.com",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVjBPWFFfczAweVlweG1Gek1TWnQwTW9KTkY3ckRiOXNhNk5uNk9SeHFiZ2FjcGdKQ3l1bXZmQUFOTWo2XzdtUG9HdEFCNVJ0bFY2bVNQdVhjQ1JOM2I0TEEwU3lMMEllVEk0bmNVaVVUQlRaUlQ4b2ZPRnBiQTJJZE9Ta1F5T1BlVWhHNF91cXYtYkdtXzNtZjVCdw?oc=5",
+      "data": "15/12 18:51"
     },
     {
-      "titulo": "Fluminense aceitaria cerca de R$ 124 milhões por Martinelli - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2JzNE83ajdfTFVaYzFKTzdWM3lWSDZMMWIxbU41Y243OTVPX290NldRQnh2STRubU80bE12X1JuV3hNMXR6S1BZMGZOQUhxQVdkdjJzYWFuaWpEQUNJbl9VZV9JWFI5MlNjVXJkWTlUUDZnMmlXRkllekpsbkhpSUYtZ0owcHhZb3JMekdiZEZXZVNrd2paQTU3U1IxM0w3N3JQYmZrT19zM2ZNTzN0ZzhzMkVOVUwxVVNJMnYyMNIBxAFBVV95cUxQR3U1ZURkYjFodEVpSW5HS0Jnc2ZZY2sxY1ZpazdwVERsclQ2UHg4R2RqMzFkdk5pbWpSRE02MlJTM0tNRElQbE9zczdRSnVmbzZ4anFNUTZ4bktoVFAzdGRTVGFBdUx2VWd1ZmtZZVJGb0tXTm9SV3VsVDFGdWs5UmVUVm14MndpMzhXYVk4dXREdlQ2V1NJUzlDMWs3SmN5M3FoaWp3Zzd5Mm1tUHhGem9uNE9jS3dYVmRWd2o1cFdLaFl0?oc=5",
-      "data": "14/12 14:56"
+      "titulo": "Fluminense faz exigência para vender Canobbio - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb05NMjR3czJNU0lEZlRDYkFuV0VCdXNSLXF2X2xVcXhFa2d6TWdsdVVncl9jRXVRWVJSZUEydDk3d09XdF9fUVVJLVQxRFVjX0Iycld5VzFVUU9vTjFoYW4tV3hsc04xUjFfVzZadWdOQU9aek5FSXBZeldfS1ZmN0pXTkI0QjBnZEtvMTJCMGFPVjVST0JDZG9UZFIwcXpfMDlJWVAtYUNabVhtcTQ4dnE5MGpSbUM2TXdmdFRjbXQ5YnhSYlp1TDJYMWVaNnNsYVE?oc=5",
+      "data": "15/12 23:21"
     },
     {
-      "titulo": "Fluminense busca virada com um a menos e estreia com vitória na Copa Xerém Sub-20 - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTGdtVVYtNVBaOVFyclRWSDR6Y3NUZ1Z6ZmMxbXIyRXlrV21fX2RfSEZCblhleEJUcTlaQUpBeWEyVXZISXZkNk13ekVDb1F0ZVpUVzVNbkVxN1ZwaHFubTE4azRsakJPU1BDU1dGWHA3TkVzbnVSZDBBc0N2bl9OVXZxa3IyWmRwaDRES2ZiVzVuT2ljM0o5ajc4Z1lfUUdQSDhoS21fMWl2QXVwM1M0VThEMGZZaTJkOHJV?oc=5",
-      "data": "13/12 21:30"
+      "titulo": "Fluminense, Bahia e Grêmio estariam interessados no cria Philippe Coutinho, do Santos - NETVASCO",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbl85a0JocU9ZQXNYRzEwa1FFamhyUnZkX2dqTXZ0N0RRVk9pU01GZk9BOFE4eTRJVWo5TW95WDBZa2FmNHVIeV9rV2VheE1XTE5zU3dSWFB2TzViSlVNeVVnZEVCcEJzd1RjNUF1bzVmQ2FZMlBoU3hxNGkyNUVfVlJPdmI1cHdybWhwV092c1VPN2poa1JqcTNOU2hYbGRRMXdQa0RtaTRxajJUdnVSQWN4cG81SVhpMFFwRw?oc=5",
+      "data": "15/12 15:58"
     }
   ],
   "avisos": [
