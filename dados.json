@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "16/12/2026 12:45",
+  "atualizado_em": "16/12/2026 19:51",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,16 +1131,6 @@
     {
       "sport": "volei",
       "date": "2026-12-16",
-      "time": "11:45",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Campinas x Foolad Sirjan Iranian",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-16",
       "time": "18:00",
       "competition": "Vôlei (SporTV2)",
       "match": "Minas x São José",
@@ -1242,58 +1232,58 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 32.2,
-      "temp_min": 24.5,
-      "chance_chuva": 99,
-      "condicao": "Pancadas de chuva"
-    },
-    {
-      "cidade": "Araruama",
-      "temp_max": 31.3,
+      "temp_max": 31.9,
       "temp_min": 24.8,
       "chance_chuva": 99,
       "condicao": "Trovoada com granizo"
     },
     {
+      "cidade": "Araruama",
+      "temp_max": 30.3,
+      "temp_min": 24.3,
+      "chance_chuva": 99,
+      "condicao": "Trovoada com granizo"
+    },
+    {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 29.4,
-      "temp_min": 21.7,
+      "temp_max": 28.9,
+      "temp_min": 20.9,
       "chance_chuva": 100,
-      "condicao": "Trovoada"
+      "condicao": "Trovoada com granizo"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 30.0,
-      "temp_min": 19.9,
+      "temp_max": 29.9,
+      "temp_min": 20.0,
       "chance_chuva": 100,
       "condicao": "Trovoada com granizo"
     }
   ],
   "noticias": [
     {
-      "titulo": "Ex-Flu, Vasco e Furacão, Léo Pelé é o novo reforço do Mirassol - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNR08zMWpSQW04RkRnUWRLS0VFUTk5djk2cGZfRkNtclBUV0ZHbUQtV2ZtaTBTWmIxdkdpaUVvVDg2RGR3eTRPZkRyWWpIakk1OHBSeEdnbEtveDQ5QnlUcjFLdXQ5enZ3NDN3LUJhYkQ4NUxIcklkNGZHN3ItaUVTOTN5OXAyWFlLWVczeVEzZU1fVjQtZVNEWnlsT1ZkV01aR1QyS201a3pITjdVOVAwU2NZcnowa3dhN0dXNmZVTEQxWWhoUGxHVHFlVXBDREFfRWY3UXZjeHhJcVNSSFZZX1pYMGRqSVFMQnFuQ2JpcW1DcWdPNWU4?oc=5",
-      "data": "16/12 15:06"
-    },
-    {
-      "titulo": "John Kennedy chama atenção com postura durante férias do Fluminense - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMWdBRS01YzBleGRMYXlvUzBSVk5JQWtZWnBRNDN2d2xqUU85R294Q1FBaklqZDg1SkotVWVqQUN6NmZtQ29RZ1BHbGNqajNaVmVIbVdEODNOMzlsSWhndkxOdWphdGFaSzhHVWVPS09rUUdSakI5X21rQ0JYenl1cFR4NTZwXzNSSDM5T0cwaHl2OTVoWFh1Nk13?oc=5",
-      "data": "16/12 14:52"
-    },
-    {
       "titulo": "Conselho do Fluminense aprova novos uniformes para a temporada de 2027 - ge",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeXliM0JxVEpsMlVhS1owY2hId3pzdm9aeHBtbHFyY0RpNXE2SnJCNEZJSDBOaEg2WXBDdm1rUGFYeUF2QmZjQUYyaVFXTW5kcjM5bzJxM09zcVJlc01ycTJYMXF6cVNjeGxhbm1qVWlObG5Cdjd0SjlydHFnNUwzZGdCY2liVkFGMTVKNjJWQWtlTDYzNHlzSDlpVk5MUi1OMVg5VG1vdENUTmlmMU5ocUxRTlNRcnVqR3g2UDBqeGRDTjdsWjhPVndGRkgydlNjVE9QMEZJX1jSAecBQVVfeXFMT1BBZVpEU1RtUlM5M3ZXWlA2RUlVYkJXNkVTaTJXbFJ6U01pU1JvWkU5bm84NEVzM1ZvYUJXc2ppQjFSQUdzWjZSVmNYdFhGNGdEemdDTm42d3AzX28wWkkyeFdMd3JVR3d6Um8wWTVDQmZTNUpRZkJQODV6OXZ1WjQwalM0elRvODdzSXE1TWxDa1JOVGtWRDZRMmJTakVVUTV0Mkt3Wk9xamNrcnczVm5uZV9OX0JNQ3N2U1RTc0RzX3B4Tkh5LVlsRW02TElsY3llTElpY1ZMSjVBa1BLOEdkOUJmMW9Z?oc=5",
       "data": "15/12 21:47"
     },
     {
-      "titulo": "Conselho Deliberativo do Fluminense aprova orçamento para 2027 - ge",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbkRrSi1NRU13UThhRTZaQVFpS0E1QmFObmZabXBDS2Ywa3AwVTFiUDM5ZURQYkRmS3YtdGhDSDBmeFVoXzlHV18tcmdydkdoQUkzR1pwX21EUzFTZVdBX2NDX2c5enhOSk5sY09zZDh3bi02aERUNEJlZjR6Wlk2Vi14cHBnSUItejJVRDBXTXVZOGV3LVRnMTY0YndvM1N3RVdRRURaeWIwNkJoX0ktbUhuX1hyb09LTDJzekRuLXJhb3p1Njc4U2t3WlVTLWpkbXRlRUV4a3FVUEFJ0gHrAUFVX3lxTE54YWdwMjhub2pIaDY3ZlBSRS1QTjVwVFRqT05HV0FxbS1fMFd2TkI4WjVxZVV3UE1DazFBckNPWVBtc0QxQ2ZlNy1YUl8xTlRrdXlFMC1HaXFBLW13TnhNZzJ1U2RlbHBUeDJxekRVVU5kWF9lWjRPWHB0WGtsZkp2T05jQUl4MGllQmlJMFVJcjZWclBWTF90VEo0dmthQUo2dy1EUUdSMnVWWWc0V01zSlA5Q0ZacVZ6OGh0V0RNbk1MRHhLanpwRU5NS0UtbFlWZG9QSURKTFg5azRhZWdLWlphMDRhdlJBR0E?oc=5",
-      "data": "16/12 00:35"
+      "titulo": "Fluminense apresentou planejamento para a temporada de 2027 - CidadeVerde.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOemExRG9Well5YTZWX1F1b3ZxUmVxWnB5ZnZtcmhOa2E0WU43UlctNllKNWg3VUp2ZXlhTzRFbHNkTUN0aFJvb2p1bFVHREstS2xfVHFVS1k3Y0o4XzQ5UnJqb1EyaVV1Q1l6RVYwNktQRHFjY1ZkY2pDS3ZFUExvNHlsX05XRlJHSnU3b2F3VjY4TzlzRFRRbEMzZmxjdE0?oc=5",
+      "data": "16/12 21:17"
     },
     {
-      "titulo": "Conselho do Fluminense aprova novos uniformes para 2027 - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeVdfSnRFVGMxcHBDajhFRGcxRWF0ZUhENXV4dmVDWVJlbnV5elRHamF3OHFfYWhBNFZ3M3VnekNYUmxkU3Bwa0FPdnk3bnY4TS1TR2cteU5BWGgtM0pxb0l3bDlvaWJkR0Rod0JtbDZrNGNfZEtyQm5SelRXMkh3Z2JscExRaHVCSTdTN2xoV1lHcXZIbmJIaHNtWGFVYnd0a1c1MzVYdmNiWk4xVnQ0Q09OUHZiZmZSVTN4b0RFbXhjTlJPazZfaGd2ZmhXdklLVDNqVEV4WDNrYkdJUmhz?oc=5",
-      "data": "16/12 14:47"
+      "titulo": "Fluminense estreia na Copinha de 2027 contra o Fast Clube; veja os jogos - O Fluminense",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRDdRV05qeHBLbkxKa1BhWXp1eUQzdVFGbHdSblFyQy1WS0hMN2ZlS1N0MGdOeHREVDdGRXJTOEZSSDFNTWhsdjJFYTZlS3RyUW9qQ1BWdzBFTzZfcmhUQzQ5YTc0TWhqOWVwRGFVWDIxVjU1T3N2SVFIX1VCdmdDN0NLWUxmM2lBNk1JWVkwTkJtSVRWMEhPOUpFUG1CYnoy?oc=5",
+      "data": "16/12 21:04"
+    },
+    {
+      "titulo": "Fluminense: entenda o cenário envolvendo Alan Patrick - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWFhvb29NR0h6VDZqVnFWWDNFWjFGSzN3aDBlSC05cHB5QnZOcTZxZi1IM2J0TVFTVUNhRDdNWmNPYmFOLWdfbFk1LVFld0E2RHYyc1REcHg4b2FFSlFJaXYwd2dIVTYwOVhaMVI1U2hwajliUVIzLUFRNHNHeng3amhyaEl3Y1NFVWRkUUJPR2NLU0dOMzFEbnlHYV9wRFJEaF9FRVdpeG16TUxUTFpqTm1kb2EzSzRxOXMzc3BnMDZsN2dPdjVySzdrN3BmNXp1U2xqeDB3UQ?oc=5",
+      "data": "16/12 20:47"
+    },
+    {
+      "titulo": "Ex-Vasco e Fluminense acerta com clube da Série A para 2027 - O Dia",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT0ZLTG1mcHlZQkRQVUJFTGZRQ0pWOFhzbmJtdldTQ2R4UkdxaW5QR2JCTm1Ya1ZQYVhlMTZLdXk1VzhQNWo1aXRtc1gzTFRsakJHdjNETnM5aFhSa1RmSGhUckNsb0JxaWRESnhBTHlLcHhQQm1lY3I4aFBWa3RKT1BMSmlaOEo2Ny1DdzJ4enVnLXVzbkVLT1NCUDg4Y2h2N3oyTzFrZ0prZmxQWU1uOdIBtgFBVV95cUxPdFJEcGpuV3hHaDJURFRBZUdBOWZxWVlTTUU2c0NhSlRpd25heW4yS1RxRzk2VTJheVlzM0ltdmQzakg4NXozbHd3X1BCaVp5a05wVWlRN1NYTTJhVVp0UVhKRWk5SWxTclZwZC1BY0Y4bFpua3VtWnZib3pqbENyQ3U4bG9kR0xLWldTYUJmZGtqVVZ2SjBPWlExYnMwR2E5RU5sS3Q0TVFPWHlQNTQwODNRd0wyQQ?oc=5",
+      "data": "16/12 17:42"
     }
   ],
   "avisos": [
