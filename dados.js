@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "16/12/2026 23:57",
+  "atualizado_em": "17/12/2026 06:24",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,7 +1130,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "time": "12:45",
       "competition": "Vôlei (SporTV2)",
       "match": "Al Ahly Sc x Cruzeiro",
@@ -1140,7 +1140,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "time": "15:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Aluron CMC Warta Zawiercie x Campinas",
@@ -1150,7 +1150,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Norde Vôlei x Praia Clube",
@@ -1160,7 +1160,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Goiás x Guarulhos",
@@ -1170,7 +1170,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "time": "01:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Vakifbank Sk x SESI-Bauru",
@@ -1180,7 +1180,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "time": "07:25",
       "competition": "Vôlei (SporTV2)",
       "match": "Vakifbank Sk x SESI-Bauru",
@@ -1190,7 +1190,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Montes Claros x Minas",
@@ -1200,7 +1200,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Suzano x Norde Vôlei",
@@ -1212,58 +1212,58 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 31.9,
-      "temp_min": 24.8,
-      "chance_chuva": 100,
-      "condicao": "Trovoada"
+      "temp_max": 24.9,
+      "temp_min": 22.4,
+      "chance_chuva": 96,
+      "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 30.3,
-      "temp_min": 24.9,
-      "chance_chuva": 95,
-      "condicao": "Garoa forte"
+      "temp_max": 24.9,
+      "temp_min": 22.4,
+      "chance_chuva": 100,
+      "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 28.9,
-      "temp_min": 21.5,
+      "temp_max": 23.5,
+      "temp_min": 20.0,
       "chance_chuva": 100,
-      "condicao": "Trovoada com granizo"
+      "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 29.9,
-      "temp_min": 19.7,
+      "temp_max": 20.7,
+      "temp_min": 17.8,
       "chance_chuva": 100,
-      "condicao": "Trovoada"
+      "condicao": "Pancadas de chuva"
     }
   ],
   "noticias": [
     {
-      "titulo": "Conselho do Fluminense aprova novos uniformes para a temporada de 2027 - ge",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeXliM0JxVEpsMlVhS1owY2hId3pzdm9aeHBtbHFyY0RpNXE2SnJCNEZJSDBOaEg2WXBDdm1rUGFYeUF2QmZjQUYyaVFXTW5kcjM5bzJxM09zcVJlc01ycTJYMXF6cVNjeGxhbm1qVWlObG5Cdjd0SjlydHFnNUwzZGdCY2liVkFGMTVKNjJWQWtlTDYzNHlzSDlpVk5MUi1OMVg5VG1vdENUTmlmMU5ocUxRTlNRcnVqR3g2UDBqeGRDTjdsWjhPVndGRkgydlNjVE9QMEZJX1jSAecBQVVfeXFMT1BBZVpEU1RtUlM5M3ZXWlA2RUlVYkJXNkVTaTJXbFJ6U01pU1JvWkU5bm84NEVzM1ZvYUJXc2ppQjFSQUdzWjZSVmNYdFhGNGdEemdDTm42d3AzX28wWkkyeFdMd3JVR3d6Um8wWTVDQmZTNUpRZkJQODV6OXZ1WjQwalM0elRvODdzSXE1TWxDa1JOVGtWRDZRMmJTakVVUTV0Mkt3Wk9xamNrcnczVm5uZV9OX0JNQ3N2U1RTc0RzX3B4Tkh5LVlsRW02TElsY3llTElpY1ZMSjVBa1BLOEdkOUJmMW9Z?oc=5",
-      "data": "15/12 21:47"
+      "titulo": "Copinha 2027: veja tabela detalhada da primeira fase, com datas e horários dos jogos - ge",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQYUZ3cmZ3cW9WNll6MU9uaTNsRl84dlc5U3MtYTNJcTFKQVQxYzNFMGlhdV9qcjJfREEtY3BVMDVWLTJ1WmlGcWlwaE1mMEIwdEtfYVlMdnV3Y0diY0wwWXoxS2FLdWFmYnNHTjNNZ1IwUE5QVDR5cTl3aEZsUjBEbnBLYW5jS1lMVmJUYWRYSGk1V0p0YVdoSXlhNUFSOFA2T00tTC1pbmlnLUJ0OWx5QldYa3J2UDN6Tld6OGE1YWVxYUVlZWdTWGpVa1VJOVpKYjJFcWk2MDRqaFlNRFRfRDFQZUZNcVY0Y1lPbnFYN2QtdVQ2S2lFNWJBZmNJRG0zUUtVYTZEWktPVU5uV2R4SdIBnwJBVV95cUxNcUp4eWEzc0czRElEaUJEdGd2a28yLXhiQld1Y0d2ZUJjSGMwMnRBbG9aODZweFhuTVZPSEwyTG5nZl9SbTQwXzlpWHJCRFhGWVpuT1B6Sm1YTlpzSWlGUS02dDdSRGZNTGVDaVVlTmdGYlU2cHVodXVaSHNRWTlxQUV5Wmd6eWRHbmhUaUZHaThmQ0Q3bU1qejRrU3RlelV0WkVzeGNZc3IwYm5rSUN2WFlhR3ZaRVVhcndsS1B1WndjcEpnMDZITGJXRjBqczk1aUY5LXZIWmJicWNqekpxaHRsVzVnQU1lZTNnUTJyQmpCSURXelQyMVlCLW8yWEJYOWNEYk5Qb3ZranBDX20tY2FTMXVGWFJKQ0REQVNnUQ?oc=5",
+      "data": "15/12 23:04"
     },
     {
-      "titulo": "Em meio à crise financeira, Fluminense aprova orçamento para 2027 - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUE1zNk1ZZzJPZko1RHlQb2VDTFZUYlRRblR4amNMN3lNRUJCYk1YUUhFeDVLak14dWJGN2g3bUhkVWluQ1dWblBQcWxFUVVoU0xDYVRWNlFKMFJlRk55amU5WkdaUmFYMzF2VVF2TW50cGgzVUhTRDZpSV9uSW02bmZSZ2lYN1dGQUY1bkJFb0FQZnV3alMwLTRuRW9XRU8yNTIxOTRPaDA?oc=5",
-      "data": "16/12 17:23"
+      "titulo": "Pré-lista do Fluminense na Copinha tem Wesley Natã e Ruan Sales, únicos do elenco profissional - ge",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcndHZ1VSZG96dnlIYkZscTU4UlpOZzRZbjlLY09ITFAxQktCbTUxWm9nbzBsRE5vQnZEN2swQnVmSnZaSi15cmNtcURMSkxIbHpOa096REVrRjYtUXZ6LUFWRml4ZjlrcDFLTjc4MjNnQmlRbWhSbGFwOV9iaHh4RWc4MHpqbHhIWmQzNkI3c2NVeWJnMmlWcTBHaWg0WVFCMFQxWWx4YWhwaWpTM3pFTEtJeFBNVGdJem9yUGFZaHh2VEl5QS1VSkcxV1FDdkN2U2VwRklqUXJhdzM2ZXFGRm9JdXNZRmcwNFZXTGVvdk1vQy1mVGdV0gGGAkFVX3lxTFBIY2FRem5MY3lkLUM0SV9fUVlrWnpGOVNBRHRZYUxVendKSXhNckgzNzVyQnVyRzdiU2l4Mkw2TmpUdDRkZExhZ0tlTEdKdlktMkNaYmFmTFRJRnNSVW1GLW9pbWFNREVGY0xMZ0FaVFNEUTc2RVZtRXp6NnNQLVg1SnpDR1hjVDN0X0JmSTA4Q2dpNHZ5eDhwN0FXTC0xQ2dCdkppQ0FGNXVqZm9WemxMREktcXk4SjlZSk1hMmxvZm9HUzZHQTctcTFTYlhjNHhsSVAyM3FRdkhjSk4ySm9SX2wzdzJBUGRPOFZnNVp5RDhwRzNwcVA4b3JuVG5PbldjdG1RV3c?oc=5",
+      "data": "17/12 07:00"
     },
     {
-      "titulo": "Fluminense vai estrear no Carioca contra o Nova Iguaçu no Kleber Andrade, em Cariacica - Folha Vitória",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3VtU3J2NlFPanBPWnZIaC1BNUhjenJPUGlvNE5WdlBBbXRFZUhBalhsOHIwRTlFclA1QVVzc2IwRXU0QlFCWmoyQVN3UE0zZDhkYW9aSlZjSFFsU1dQaTFQUFI2c19EOUNNcFB0QVVNRkw1T1UxSlJ2MFFYTnl6SmlRenhVUVliaXFhNDExTC04dmJrd01PbkVOYkpzMndMdkRtd21Vb2dZc0dxTldYeFBzQzk5WkU?oc=5",
-      "data": "17/12 00:16"
-    },
-    {
-      "titulo": "Fluminense está aberto a fazer uma despedida para Paulo Henrique Ganso - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUDN4MHVZTU43emEzdk1ZR19VYzU3MWFHZ3RVSWhBRFA5S1NOWHNJLVhnSFVwS1BfbTdLR2F1aWpQbF9KelNIc3NtSkJjTWlSMHFGYzlkV3liN3lfZThvb0NSdVI1ZW5NbTJTN3JrN3UzVEZvNHZKTUhUa1JYOW1BRFlkNi1pVzhqX3c4XzdVaFB4ZHYwb19XNlN3?oc=5",
-      "data": "16/12 22:26"
+      "titulo": "Fluminense estreia na Copinha de 2027 contra o Fast Clube; veja os jogos - O Fluminense",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRDdRV05qeHBLbkxKa1BhWXp1eUQzdVFGbHdSblFyQy1WS0hMN2ZlS1N0MGdOeHREVDdGRXJTOEZSSDFNTWhsdjJFYTZlS3RyUW9qQ1BWdzBFTzZfcmhUQzQ5YTc0TWhqOWVwRGFVWDIxVjU1T3N2SVFIX1VCdmdDN0NLWUxmM2lBNk1JWVkwTkJtSVRWMEhPOUpFUG1CYnoy?oc=5",
+      "data": "16/12 21:04"
     },
     {
       "titulo": "Ex-Vasco e Fluminense acerta com clube da Série A para 2027 - O Dia",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT0ZLTG1mcHlZQkRQVUJFTGZRQ0pWOFhzbmJtdldTQ2R4UkdxaW5QR2JCTm1Ya1ZQYVhlMTZLdXk1VzhQNWo1aXRtc1gzTFRsakJHdjNETnM5aFhSa1RmSGhUckNsb0JxaWRESnhBTHlLcHhQQm1lY3I4aFBWa3RKT1BMSmlaOEo2Ny1DdzJ4enVnLXVzbkVLT1NCUDg4Y2h2N3oyTzFrZ0prZmxQWU1uOdIBtgFBVV95cUxPdFJEcGpuV3hHaDJURFRBZUdBOWZxWVlTTUU2c0NhSlRpd25heW4yS1RxRzk2VTJheVlzM0ltdmQzakg4NXozbHd3X1BCaVp5a05wVWlRN1NYTTJhVVp0UVhKRWk5SWxTclZwZC1BY0Y4bFpua3VtWnZib3pqbENyQ3U4bG9kR0xLWldTYUJmZGtqVVZ2SjBPWlExYnMwR2E5RU5sS3Q0TVFPWHlQNTQwODNRd0wyQQ?oc=5",
       "data": "16/12 17:42"
+    },
+    {
+      "titulo": "Fluminense despenca em ranking de jogadores revelados por Xerém no Brasileirão - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmY2N19FcjYydm5DU09vNmd4MWFvbnBDc2REcTdxMG5LTkJGNlotVFdGR1UxbjIxYjFVRUNtakhRS245bEVGbTNTR2NQeURTNmQ1SldEb2Mtal9OcUV5bnhndnZOTVhndjZmQURPVU9hellvQTFMRk0xdHhyeXJRYmtlejBZQ2FrUXlfS3JMZE1ldnFlMmc4cGZjbkRxM3pFRFlxckR1ZGVzRE1ZVmQ0aG9iNVdhV0l1LUYw?oc=5",
+      "data": "16/12 22:48"
     }
   ],
   "avisos": [
