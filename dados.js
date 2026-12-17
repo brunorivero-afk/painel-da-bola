@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "17/12/2026 13:13",
+  "atualizado_em": "17/12/2026 17:54",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,26 +1131,6 @@ window.PAINEL_DATA = {
     {
       "sport": "volei",
       "date": "2026-12-17",
-      "time": "12:45",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Al Ahly Sc x Cruzeiro",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-17",
-      "time": "15:15",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Aluron CMC Warta Zawiercie x Campinas",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-17",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Norde Vôlei x Praia Clube",
@@ -1213,57 +1193,57 @@ window.PAINEL_DATA = {
     {
       "cidade": "Rio de Janeiro",
       "temp_max": 24.9,
-      "temp_min": 22.5,
+      "temp_min": 22.6,
       "chance_chuva": 100,
       "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Araruama",
       "temp_max": 25.0,
-      "temp_min": 22.3,
+      "temp_min": 22.2,
       "chance_chuva": 100,
       "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 24.2,
-      "temp_min": 19.5,
+      "temp_max": 22.7,
+      "temp_min": 19.1,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 21.8,
-      "temp_min": 17.7,
+      "temp_max": 20.6,
+      "temp_min": 17.2,
       "chance_chuva": 100,
-      "condicao": "Trovoada"
+      "condicao": "Pancadas de chuva"
     }
   ],
   "noticias": [
     {
-      "titulo": "Josué, Jair, Lyanco, Rômulo e Raniele: os cinco jogadores que podem reforçar o Fluminense em 2027 - Terra",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOc2lSTlNKTkpJSG9kd1M2cTJRSVQ3MmQydFpnZzdPb3ZOZWJBR0s0V0YtTmdYSEIwc0J4UjBRRnlENU0zSjFpR2g1YW16MHdHaG50WlZqVzJCVnplUGxoajA2al9uTDVNUWJHUWhXSzd5T05iUGFRNnNMT1Z3bVhHNWZOTm9WWm54XzRsTzI3Rlg3SXZzLXFZNHVXYlEwRXFSQTZ0Z3FjMmJjTkVDM2I5Mmp6WnY5S25NaUZQWXJnbGVSejlldXN2dmZLcTJHRGx4Y3BDZTdhOThqMTBGci1yNjV1M3VXRG1oTXJ4OEdxSFRiUUZaM3dHY0MzeFpiTFA0RlFvejQtRmNJMmgwX0YteS13?oc=5",
-      "data": "17/12 13:17"
+      "titulo": "Fluminense recebe lista de jogadores do Palmeiras por Martinelli - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcVZKVEZqT3k0LVpFdDdPNFJWSm5OTXVhXzM4QldvRWg5bWxEUzBpdzEtbV9sRURZdlhzTV9jaEVfbTZCV1pNQUhJU3RQd082SGFTcTk3TVZEcFNlNFZaSkdCcE5uNlctbVVhcUtfbzFodHJqZDRQcmJWbzRnVlVjRWwzcDJYWUlQaVRxaldha3pyb0dYUVA1VTd2emxkTUVEcVF6aFNCMjgzV0htVHBhX1JhNkNvMHZMRkVOWUItX2tnODFtM04wdWVGQXVFdEdwZHJYbm9SNDg0SXFpcV96Y05MWVlpUWc?oc=5",
+      "data": "15/12 22:56"
     },
     {
-      "titulo": "Fluminense conhece calendário do futebol feminino de 2027 - www.fluminense.com.br",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU280SDNCUW1jMVA5Mmx2andkeUhVNXpzQm1oclRYeE1qLXZIRTZpTjQwYUk5NUZLY2N0YlFCVnduSG5nVnpFN2EyeHBqTnA3YzN5RVRscldXT24zYU96b3RWdW0yRnQ1cXlrc0VnQXBPWEIxZ1RPbDlwajR4ZTNtT3BqcU81b1NnM0x4M2h4dUNYWVE3NENYMXlUTQ?oc=5",
-      "data": "17/12 15:22"
+      "titulo": "Em fim de contrato, Samuel Granada se despede do Fluminense - ge",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRjlYTEg2d0tMUEVVcUFtWGhKT3ZBdUExTllOc0FPeVVGWm1Ta2lUNmM1ajhENTd0eUtrVFh2Y3d2TEZHR1J3Rnp5bmdiYkJwVWNNYmVWTFBlOEpDVXY2STBWbWlHdmJiSUN4UGpWX0FSQWl4QUw3TVBjS3hmMHZIUUhzM1pDbG9ZeUNlQ3VjVlZwa1lXY3d6cVl5WHUtTGd4NXNoc3FtWEptdjZndWJKRi1TSHhXMG5YSWF2bjZSV2hGWWlSck1OLdIB1wFBVV95cUxPX09lMjdyQ3VHN21nWHNnTm02MU5mX0hJd09WbXhhblhPNG5Rc3lVV3JFTHJTM2EwVm9wMVpUdFY5SnVrT0JRZnJrM3JPWGZ6a3p6SmRHbUpGdjdySDg0ZklhZWdLODNCVHR4RTdaWHpxbjR0QnNKSXNqVmFHNzVCSlVLMklJa1hvcl9JRW5WQXlwdXR3SWlFcTdSdFQ4dTYxNmZ4MW54UnRCbkhja0YwU2x4Tml3X2dXZ3dBaGhDREJ5ZEFqeFRwU0c5NDRaSU81TGRMRHM5bw?oc=5",
+      "data": "17/12 20:39"
     },
     {
-      "titulo": "Fluminense renova com Anny por mais duas temporadas - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZExINERkZHZkZ3VFaDZKUDl1TUc3QWUtYnFVMU5QV1JrbVFNYnJCMEkzM0pDNmRQdldFbTV2Z2hIOEJzT1luRDdtOUZfSWZOYzVNeThfZzFfNnNSdjgzY24zc25lUkJLS3RYUXFCRlBQWkNiNDdBTlpYMXQyOWtOTmRpT1JsWDc1bkdySVA2ay1lams?oc=5",
-      "data": "17/12 13:02"
+      "titulo": "Fluminense aprova orçamento para 2027 com previsão de reduzir a folha em 30% - O Fluminense",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeGRmQzBaTnhIRGtyOHcyMkxtX2N0VWRFbzR4UlN3b1dDMTJmeWMzNGtCUkJWdTMxMGc3OFNQRVdlUkhCdzBVMkd5SWpCeEZwazZ0Ukx0MEh5a2hkVUJNVEZDaHVSZlBtUVRPTGRYUXdwamNmS2NRYzlOZnlDc0RHZ09zRTkxVGFhR2I1NkhZTFhaMU55dXF2RmFhMTdBczhrS0JYUENB?oc=5",
+      "data": "17/12 20:28"
     },
     {
-      "titulo": "Pré-lista do Fluminense na Copinha tem Wesley Natã e Ruan Sales, únicos do elenco profissional - ge",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcndHZ1VSZG96dnlIYkZscTU4UlpOZzRZbjlLY09ITFAxQktCbTUxWm9nbzBsRE5vQnZEN2swQnVmSnZaSi15cmNtcURMSkxIbHpOa096REVrRjYtUXZ6LUFWRml4ZjlrcDFLTjc4MjNnQmlRbWhSbGFwOV9iaHh4RWc4MHpqbHhIWmQzNkI3c2NVeWJnMmlWcTBHaWg0WVFCMFQxWWx4YWhwaWpTM3pFTEtJeFBNVGdJem9yUGFZaHh2VEl5QS1VSkcxV1FDdkN2U2VwRklqUXJhdzM2ZXFGRm9JdXNZRmcwNFZXTGVvdk1vQy1mVGdV0gGGAkFVX3lxTFBIY2FRem5MY3lkLUM0SV9fUVlrWnpGOVNBRHRZYUxVendKSXhNckgzNzVyQnVyRzdiU2l4Mkw2TmpUdDRkZExhZ0tlTEdKdlktMkNaYmFmTFRJRnNSVW1GLW9pbWFNREVGY0xMZ0FaVFNEUTc2RVZtRXp6NnNQLVg1SnpDR1hjVDN0X0JmSTA4Q2dpNHZ5eDhwN0FXTC0xQ2dCdkppQ0FGNXVqZm9WemxMREktcXk4SjlZSk1hMmxvZm9HUzZHQTctcTFTYlhjNHhsSVAyM3FRdkhjSk4ySm9SX2wzdzJBUGRPOFZnNVp5RDhwRzNwcVA4b3JuVG5PbldjdG1RV3c?oc=5",
-      "data": "17/12 07:00"
+      "titulo": "Fluminense será mais um carioca a estrear no Estadual fora do Rio de Janeiro - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSUVLOWJTSjhVbnlENlhxTGpGN1cyLTJCQ2hpWEdHUllrYm4xMERKT0ctd0hSSlNBVGJnTVlyZjRfY0pDclFjYkl5ZDNfVzFKZ3F2anpMWlVRMzAwd3JBU2laVlM3OGVuN0M2WFU5VU93ZzFQNWdoczIxZGJncXJJLVQzTU1vUWxJYXk5Ymg3VmN5cEZoTFhHRWY0d3hLQnpHZWI2QndHd18wdWQ4ZHlDeHRvenhVQ3BsaGNaeUdqR1o5SDVWTHRtd2Rtb2VzQXJMUTBUeHZyUU1FUkJzRWdRcW93aHdvUGNWRG5kV2tDSFM4WFhId242UWJ3?oc=5",
+      "data": "17/12 17:50"
     },
     {
-      "titulo": "Fluminense estreia na Copinha de 2027 contra o Fast Clube; veja os jogos - O Fluminense",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRDdRV05qeHBLbkxKa1BhWXp1eUQzdVFGbHdSblFyQy1WS0hMN2ZlS1N0MGdOeHREVDdGRXJTOEZSSDFNTWhsdjJFYTZlS3RyUW9qQ1BWdzBFTzZfcmhUQzQ5YTc0TWhqOWVwRGFVWDIxVjU1T3N2SVFIX1VCdmdDN0NLWUxmM2lBNk1JWVkwTkJtSVRWMEhPOUpFUG1CYnoy?oc=5",
-      "data": "16/12 21:04"
+      "titulo": "Fluminense despenca em ranking de jogadores revelados por Xerém no Brasileirão - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmY2N19FcjYydm5DU09vNmd4MWFvbnBDc2REcTdxMG5LTkJGNlotVFdGR1UxbjIxYjFVRUNtakhRS245bEVGbTNTR2NQeURTNmQ1SldEb2Mtal9OcUV5bnhndnZOTVhndjZmQURPVU9hellvQTFMRk0xdHhyeXJRYmtlejBZQ2FrUXlfS3JMZE1ldnFlMmc4cGZjbkRxM3pFRFlxckR1ZGVzRE1ZVmQ0aG9iNVdhV0l1LUYw?oc=5",
+      "data": "16/12 22:48"
     }
   ],
   "avisos": [
