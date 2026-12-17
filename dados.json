@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "16/12/2026 19:51",
+  "atualizado_em": "16/12/2026 23:57",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,26 +1131,6 @@
     {
       "sport": "volei",
       "date": "2026-12-16",
-      "time": "18:00",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Minas x São José",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-16",
-      "time": "20:30",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Osasco x Brusque",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-16",
       "time": "12:45",
       "competition": "Vôlei (SporTV2)",
       "match": "Al Ahly Sc x Cruzeiro",
@@ -1234,29 +1214,29 @@
       "cidade": "Rio de Janeiro",
       "temp_max": 31.9,
       "temp_min": 24.8,
-      "chance_chuva": 99,
-      "condicao": "Trovoada com granizo"
+      "chance_chuva": 100,
+      "condicao": "Trovoada"
     },
     {
       "cidade": "Araruama",
       "temp_max": 30.3,
-      "temp_min": 24.3,
-      "chance_chuva": 99,
-      "condicao": "Trovoada com granizo"
+      "temp_min": 24.9,
+      "chance_chuva": 95,
+      "condicao": "Garoa forte"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
       "temp_max": 28.9,
-      "temp_min": 20.9,
+      "temp_min": 21.5,
       "chance_chuva": 100,
       "condicao": "Trovoada com granizo"
     },
     {
       "cidade": "Teresópolis",
       "temp_max": 29.9,
-      "temp_min": 20.0,
+      "temp_min": 19.7,
       "chance_chuva": 100,
-      "condicao": "Trovoada com granizo"
+      "condicao": "Trovoada"
     }
   ],
   "noticias": [
@@ -1266,19 +1246,19 @@
       "data": "15/12 21:47"
     },
     {
-      "titulo": "Fluminense apresentou planejamento para a temporada de 2027 - CidadeVerde.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOemExRG9Well5YTZWX1F1b3ZxUmVxWnB5ZnZtcmhOa2E0WU43UlctNllKNWg3VUp2ZXlhTzRFbHNkTUN0aFJvb2p1bFVHREstS2xfVHFVS1k3Y0o4XzQ5UnJqb1EyaVV1Q1l6RVYwNktQRHFjY1ZkY2pDS3ZFUExvNHlsX05XRlJHSnU3b2F3VjY4TzlzRFRRbEMzZmxjdE0?oc=5",
-      "data": "16/12 21:17"
+      "titulo": "Em meio à crise financeira, Fluminense aprova orçamento para 2027 - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUE1zNk1ZZzJPZko1RHlQb2VDTFZUYlRRblR4amNMN3lNRUJCYk1YUUhFeDVLak14dWJGN2g3bUhkVWluQ1dWblBQcWxFUVVoU0xDYVRWNlFKMFJlRk55amU5WkdaUmFYMzF2VVF2TW50cGgzVUhTRDZpSV9uSW02bmZSZ2lYN1dGQUY1bkJFb0FQZnV3alMwLTRuRW9XRU8yNTIxOTRPaDA?oc=5",
+      "data": "16/12 17:23"
     },
     {
-      "titulo": "Fluminense estreia na Copinha de 2027 contra o Fast Clube; veja os jogos - O Fluminense",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRDdRV05qeHBLbkxKa1BhWXp1eUQzdVFGbHdSblFyQy1WS0hMN2ZlS1N0MGdOeHREVDdGRXJTOEZSSDFNTWhsdjJFYTZlS3RyUW9qQ1BWdzBFTzZfcmhUQzQ5YTc0TWhqOWVwRGFVWDIxVjU1T3N2SVFIX1VCdmdDN0NLWUxmM2lBNk1JWVkwTkJtSVRWMEhPOUpFUG1CYnoy?oc=5",
-      "data": "16/12 21:04"
+      "titulo": "Fluminense vai estrear no Carioca contra o Nova Iguaçu no Kleber Andrade, em Cariacica - Folha Vitória",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3VtU3J2NlFPanBPWnZIaC1BNUhjenJPUGlvNE5WdlBBbXRFZUhBalhsOHIwRTlFclA1QVVzc2IwRXU0QlFCWmoyQVN3UE0zZDhkYW9aSlZjSFFsU1dQaTFQUFI2c19EOUNNcFB0QVVNRkw1T1UxSlJ2MFFYTnl6SmlRenhVUVliaXFhNDExTC04dmJrd01PbkVOYkpzMndMdkRtd21Vb2dZc0dxTldYeFBzQzk5WkU?oc=5",
+      "data": "17/12 00:16"
     },
     {
-      "titulo": "Fluminense: entenda o cenário envolvendo Alan Patrick - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWFhvb29NR0h6VDZqVnFWWDNFWjFGSzN3aDBlSC05cHB5QnZOcTZxZi1IM2J0TVFTVUNhRDdNWmNPYmFOLWdfbFk1LVFld0E2RHYyc1REcHg4b2FFSlFJaXYwd2dIVTYwOVhaMVI1U2hwajliUVIzLUFRNHNHeng3amhyaEl3Y1NFVWRkUUJPR2NLU0dOMzFEbnlHYV9wRFJEaF9FRVdpeG16TUxUTFpqTm1kb2EzSzRxOXMzc3BnMDZsN2dPdjVySzdrN3BmNXp1U2xqeDB3UQ?oc=5",
-      "data": "16/12 20:47"
+      "titulo": "Fluminense está aberto a fazer uma despedida para Paulo Henrique Ganso - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUDN4MHVZTU43emEzdk1ZR19VYzU3MWFHZ3RVSWhBRFA5S1NOWHNJLVhnSFVwS1BfbTdLR2F1aWpQbF9KelNIc3NtSkJjTWlSMHFGYzlkV3liN3lfZThvb0NSdVI1ZW5NbTJTN3JrN3UzVEZvNHZKTUhUa1JYOW1BRFlkNi1pVzhqX3c4XzdVaFB4ZHYwb19XNlN3?oc=5",
+      "data": "16/12 22:26"
     },
     {
       "titulo": "Ex-Vasco e Fluminense acerta com clube da Série A para 2027 - O Dia",
