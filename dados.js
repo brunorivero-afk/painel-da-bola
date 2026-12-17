@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "17/12/2026 06:24",
+  "atualizado_em": "17/12/2026 13:13",
   "jogos": [
     {
       "sport": "futebol",
@@ -1213,37 +1213,47 @@ window.PAINEL_DATA = {
     {
       "cidade": "Rio de Janeiro",
       "temp_max": 24.9,
-      "temp_min": 22.4,
-      "chance_chuva": 96,
+      "temp_min": 22.5,
+      "chance_chuva": 100,
       "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 24.9,
-      "temp_min": 22.4,
+      "temp_max": 25.0,
+      "temp_min": 22.3,
       "chance_chuva": 100,
       "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 23.5,
-      "temp_min": 20.0,
+      "temp_max": 24.2,
+      "temp_min": 19.5,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 20.7,
-      "temp_min": 17.8,
+      "temp_max": 21.8,
+      "temp_min": 17.7,
       "chance_chuva": 100,
-      "condicao": "Pancadas de chuva"
+      "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Copinha 2027: veja tabela detalhada da primeira fase, com datas e horários dos jogos - ge",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQYUZ3cmZ3cW9WNll6MU9uaTNsRl84dlc5U3MtYTNJcTFKQVQxYzNFMGlhdV9qcjJfREEtY3BVMDVWLTJ1WmlGcWlwaE1mMEIwdEtfYVlMdnV3Y0diY0wwWXoxS2FLdWFmYnNHTjNNZ1IwUE5QVDR5cTl3aEZsUjBEbnBLYW5jS1lMVmJUYWRYSGk1V0p0YVdoSXlhNUFSOFA2T00tTC1pbmlnLUJ0OWx5QldYa3J2UDN6Tld6OGE1YWVxYUVlZWdTWGpVa1VJOVpKYjJFcWk2MDRqaFlNRFRfRDFQZUZNcVY0Y1lPbnFYN2QtdVQ2S2lFNWJBZmNJRG0zUUtVYTZEWktPVU5uV2R4SdIBnwJBVV95cUxNcUp4eWEzc0czRElEaUJEdGd2a28yLXhiQld1Y0d2ZUJjSGMwMnRBbG9aODZweFhuTVZPSEwyTG5nZl9SbTQwXzlpWHJCRFhGWVpuT1B6Sm1YTlpzSWlGUS02dDdSRGZNTGVDaVVlTmdGYlU2cHVodXVaSHNRWTlxQUV5Wmd6eWRHbmhUaUZHaThmQ0Q3bU1qejRrU3RlelV0WkVzeGNZc3IwYm5rSUN2WFlhR3ZaRVVhcndsS1B1WndjcEpnMDZITGJXRjBqczk1aUY5LXZIWmJicWNqekpxaHRsVzVnQU1lZTNnUTJyQmpCSURXelQyMVlCLW8yWEJYOWNEYk5Qb3ZranBDX20tY2FTMXVGWFJKQ0REQVNnUQ?oc=5",
-      "data": "15/12 23:04"
+      "titulo": "Josué, Jair, Lyanco, Rômulo e Raniele: os cinco jogadores que podem reforçar o Fluminense em 2027 - Terra",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOc2lSTlNKTkpJSG9kd1M2cTJRSVQ3MmQydFpnZzdPb3ZOZWJBR0s0V0YtTmdYSEIwc0J4UjBRRnlENU0zSjFpR2g1YW16MHdHaG50WlZqVzJCVnplUGxoajA2al9uTDVNUWJHUWhXSzd5T05iUGFRNnNMT1Z3bVhHNWZOTm9WWm54XzRsTzI3Rlg3SXZzLXFZNHVXYlEwRXFSQTZ0Z3FjMmJjTkVDM2I5Mmp6WnY5S25NaUZQWXJnbGVSejlldXN2dmZLcTJHRGx4Y3BDZTdhOThqMTBGci1yNjV1M3VXRG1oTXJ4OEdxSFRiUUZaM3dHY0MzeFpiTFA0RlFvejQtRmNJMmgwX0YteS13?oc=5",
+      "data": "17/12 13:17"
+    },
+    {
+      "titulo": "Fluminense conhece calendário do futebol feminino de 2027 - www.fluminense.com.br",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU280SDNCUW1jMVA5Mmx2andkeUhVNXpzQm1oclRYeE1qLXZIRTZpTjQwYUk5NUZLY2N0YlFCVnduSG5nVnpFN2EyeHBqTnA3YzN5RVRscldXT24zYU96b3RWdW0yRnQ1cXlrc0VnQXBPWEIxZ1RPbDlwajR4ZTNtT3BqcU81b1NnM0x4M2h4dUNYWVE3NENYMXlUTQ?oc=5",
+      "data": "17/12 15:22"
+    },
+    {
+      "titulo": "Fluminense renova com Anny por mais duas temporadas - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZExINERkZHZkZ3VFaDZKUDl1TUc3QWUtYnFVMU5QV1JrbVFNYnJCMEkzM0pDNmRQdldFbTV2Z2hIOEJzT1luRDdtOUZfSWZOYzVNeThfZzFfNnNSdjgzY24zc25lUkJLS3RYUXFCRlBQWkNiNDdBTlpYMXQyOWtOTmRpT1JsWDc1bkdySVA2ay1lams?oc=5",
+      "data": "17/12 13:02"
     },
     {
       "titulo": "Pré-lista do Fluminense na Copinha tem Wesley Natã e Ruan Sales, únicos do elenco profissional - ge",
@@ -1254,16 +1264,6 @@ window.PAINEL_DATA = {
       "titulo": "Fluminense estreia na Copinha de 2027 contra o Fast Clube; veja os jogos - O Fluminense",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRDdRV05qeHBLbkxKa1BhWXp1eUQzdVFGbHdSblFyQy1WS0hMN2ZlS1N0MGdOeHREVDdGRXJTOEZSSDFNTWhsdjJFYTZlS3RyUW9qQ1BWdzBFTzZfcmhUQzQ5YTc0TWhqOWVwRGFVWDIxVjU1T3N2SVFIX1VCdmdDN0NLWUxmM2lBNk1JWVkwTkJtSVRWMEhPOUpFUG1CYnoy?oc=5",
       "data": "16/12 21:04"
-    },
-    {
-      "titulo": "Ex-Vasco e Fluminense acerta com clube da Série A para 2027 - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT0ZLTG1mcHlZQkRQVUJFTGZRQ0pWOFhzbmJtdldTQ2R4UkdxaW5QR2JCTm1Ya1ZQYVhlMTZLdXk1VzhQNWo1aXRtc1gzTFRsakJHdjNETnM5aFhSa1RmSGhUckNsb0JxaWRESnhBTHlLcHhQQm1lY3I4aFBWa3RKT1BMSmlaOEo2Ny1DdzJ4enVnLXVzbkVLT1NCUDg4Y2h2N3oyTzFrZ0prZmxQWU1uOdIBtgFBVV95cUxPdFJEcGpuV3hHaDJURFRBZUdBOWZxWVlTTUU2c0NhSlRpd25heW4yS1RxRzk2VTJheVlzM0ltdmQzakg4NXozbHd3X1BCaVp5a05wVWlRN1NYTTJhVVp0UVhKRWk5SWxTclZwZC1BY0Y4bFpua3VtWnZib3pqbENyQ3U4bG9kR0xLWldTYUJmZGtqVVZ2SjBPWlExYnMwR2E5RU5sS3Q0TVFPWHlQNTQwODNRd0wyQQ?oc=5",
-      "data": "16/12 17:42"
-    },
-    {
-      "titulo": "Fluminense despenca em ranking de jogadores revelados por Xerém no Brasileirão - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmY2N19FcjYydm5DU09vNmd4MWFvbnBDc2REcTdxMG5LTkJGNlotVFdGR1UxbjIxYjFVRUNtakhRS245bEVGbTNTR2NQeURTNmQ1SldEb2Mtal9OcUV5bnhndnZOTVhndjZmQURPVU9hellvQTFMRk0xdHhyeXJRYmtlejBZQ2FrUXlfS3JMZE1ldnFlMmc4cGZjbkRxM3pFRFlxckR1ZGVzRE1ZVmQ0aG9iNVdhV0l1LUYw?oc=5",
-      "data": "16/12 22:48"
     }
   ],
   "avisos": [
