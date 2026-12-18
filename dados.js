@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "17/12/2026 17:54",
+  "atualizado_em": "17/12/2026 21:08",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,16 +1131,6 @@ window.PAINEL_DATA = {
     {
       "sport": "volei",
       "date": "2026-12-17",
-      "time": "18:10",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Norde Vôlei x Praia Clube",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-17",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Goiás x Guarulhos",
@@ -1226,24 +1216,24 @@ window.PAINEL_DATA = {
       "data": "15/12 22:56"
     },
     {
+      "titulo": "Lembra dele? Defensor revelado no Fluminense acerta com novo clube - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObDJ0R1BHWHZWUTF0SUpBX0x1SEVzNmJyZmhlWlpGTzQzcjRhYmVkc3J3R182c1M4anp6Zkdkc2JqTkUwM2E2aEl0Um9aTUxWWUplS0lPcDlrUHRWbFZHVnFOLS1ZcVc0ZFB4UnRBUW1WZ0lydkt6VENlT0lvYzJaSmRlTlA2Q1Z2TlZIQzgzc0F3N0U?oc=5",
+      "data": "16/12 14:33"
+    },
+    {
       "titulo": "Em fim de contrato, Samuel Granada se despede do Fluminense - ge",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRjlYTEg2d0tMUEVVcUFtWGhKT3ZBdUExTllOc0FPeVVGWm1Ta2lUNmM1ajhENTd0eUtrVFh2Y3d2TEZHR1J3Rnp5bmdiYkJwVWNNYmVWTFBlOEpDVXY2STBWbWlHdmJiSUN4UGpWX0FSQWl4QUw3TVBjS3hmMHZIUUhzM1pDbG9ZeUNlQ3VjVlZwa1lXY3d6cVl5WHUtTGd4NXNoc3FtWEptdjZndWJKRi1TSHhXMG5YSWF2bjZSV2hGWWlSck1OLdIB1wFBVV95cUxPX09lMjdyQ3VHN21nWHNnTm02MU5mX0hJd09WbXhhblhPNG5Rc3lVV3JFTHJTM2EwVm9wMVpUdFY5SnVrT0JRZnJrM3JPWGZ6a3p6SmRHbUpGdjdySDg0ZklhZWdLODNCVHR4RTdaWHpxbjR0QnNKSXNqVmFHNzVCSlVLMklJa1hvcl9JRW5WQXlwdXR3SWlFcTdSdFQ4dTYxNmZ4MW54UnRCbkhja0YwU2x4Tml3X2dXZ3dBaGhDREJ5ZEFqeFRwU0c5NDRaSU81TGRMRHM5bw?oc=5",
       "data": "17/12 20:39"
     },
     {
-      "titulo": "Fluminense aprova orçamento para 2027 com previsão de reduzir a folha em 30% - O Fluminense",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeGRmQzBaTnhIRGtyOHcyMkxtX2N0VWRFbzR4UlN3b1dDMTJmeWMzNGtCUkJWdTMxMGc3OFNQRVdlUkhCdzBVMkd5SWpCeEZwazZ0Ukx0MEh5a2hkVUJNVEZDaHVSZlBtUVRPTGRYUXdwamNmS2NRYzlOZnlDc0RHZ09zRTkxVGFhR2I1NkhZTFhaMU55dXF2RmFhMTdBczhrS0JYUENB?oc=5",
-      "data": "17/12 20:28"
+      "titulo": "Conselho Deliberativo do Fluminense aprova orçamento para 2027 - ge",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbkRrSi1NRU13UThhRTZaQVFpS0E1QmFObmZabXBDS2Ywa3AwVTFiUDM5ZURQYkRmS3YtdGhDSDBmeFVoXzlHV18tcmdydkdoQUkzR1pwX21EUzFTZVdBX2NDX2c5enhOSk5sY09zZDh3bi02aERUNEJlZjR6Wlk2Vi14cHBnSUItejJVRDBXTXVZOGV3LVRnMTY0YndvM1N3RVdRRURaeWIwNkJoX0ktbUhuX1hyb09LTDJzekRuLXJhb3p1Njc4U2t3WlVTLWpkbXRlRUV4a3FVUEFJ0gHrAUFVX3lxTE54YWdwMjhub2pIaDY3ZlBSRS1QTjVwVFRqT05HV0FxbS1fMFd2TkI4WjVxZVV3UE1DazFBckNPWVBtc0QxQ2ZlNy1YUl8xTlRrdXlFMC1HaXFBLW13TnhNZzJ1U2RlbHBUeDJxekRVVU5kWF9lWjRPWHB0WGtsZkp2T05jQUl4MGllQmlJMFVJcjZWclBWTF90VEo0dmthQUo2dy1EUUdSMnVWWWc0V01zSlA5Q0ZacVZ6OGh0V0RNbk1MRHhLanpwRU5NS0UtbFlWZG9QSURKTFg5azRhZWdLWlphMDRhdlJBR0E?oc=5",
+      "data": "16/12 00:35"
     },
     {
-      "titulo": "Fluminense será mais um carioca a estrear no Estadual fora do Rio de Janeiro - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSUVLOWJTSjhVbnlENlhxTGpGN1cyLTJCQ2hpWEdHUllrYm4xMERKT0ctd0hSSlNBVGJnTVlyZjRfY0pDclFjYkl5ZDNfVzFKZ3F2anpMWlVRMzAwd3JBU2laVlM3OGVuN0M2WFU5VU93ZzFQNWdoczIxZGJncXJJLVQzTU1vUWxJYXk5Ymg3VmN5cEZoTFhHRWY0d3hLQnpHZWI2QndHd18wdWQ4ZHlDeHRvenhVQ3BsaGNaeUdqR1o5SDVWTHRtd2Rtb2VzQXJMUTBUeHZyUU1FUkJzRWdRcW93aHdvUGNWRG5kV2tDSFM4WFhId242UWJ3?oc=5",
-      "data": "17/12 17:50"
-    },
-    {
-      "titulo": "Fluminense despenca em ranking de jogadores revelados por Xerém no Brasileirão - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmY2N19FcjYydm5DU09vNmd4MWFvbnBDc2REcTdxMG5LTkJGNlotVFdGR1UxbjIxYjFVRUNtakhRS245bEVGbTNTR2NQeURTNmQ1SldEb2Mtal9OcUV5bnhndnZOTVhndjZmQURPVU9hellvQTFMRk0xdHhyeXJRYmtlejBZQ2FrUXlfS3JMZE1ldnFlMmc4cGZjbkRxM3pFRFlxckR1ZGVzRE1ZVmQ0aG9iNVdhV0l1LUYw?oc=5",
-      "data": "16/12 22:48"
+      "titulo": "Fluminense perde patrocínio para 2027 - Fluminense: Últimas notícias, vídeos, onde assistir e próximos jogos - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qajMwWGVVWFY0QU5zSUQ0NGF1eWhwUm9MU1QtOUg2R1BkOFVTdV9Yd0tQbmJpbGZHYnNQM3VJbEV0YkZ0eVN5TTlVdVJwMEJyblZ1TV9MUGpXNGRMbmVmWDlRT21MdHZBanY3dE1HdzcxQQ?oc=5",
+      "data": "16/12 23:06"
     }
   ],
   "avisos": [
