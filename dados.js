@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "17/12/2026 21:08",
+  "atualizado_em": "18/12/2026 03:09",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,17 +1130,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-17",
-      "time": "20:30",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Goiás x Guarulhos",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "time": "01:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Vakifbank Sk x SESI-Bauru",
@@ -1150,7 +1140,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "time": "07:25",
       "competition": "Vôlei (SporTV2)",
       "match": "Vakifbank Sk x SESI-Bauru",
@@ -1160,7 +1150,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Montes Claros x Minas",
@@ -1170,7 +1160,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Suzano x Norde Vôlei",
@@ -1182,30 +1172,30 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 24.9,
-      "temp_min": 22.6,
-      "chance_chuva": 100,
-      "condicao": "Pancadas de chuva"
+      "temp_max": 28.1,
+      "temp_min": 22.1,
+      "chance_chuva": 61,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 25.0,
-      "temp_min": 22.2,
-      "chance_chuva": 100,
-      "condicao": "Pancadas de chuva"
+      "temp_max": 27.2,
+      "temp_min": 22.0,
+      "chance_chuva": 53,
+      "condicao": "Garoa"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 22.7,
-      "temp_min": 19.1,
-      "chance_chuva": 100,
-      "condicao": "Trovoada"
+      "temp_max": 26.0,
+      "temp_min": 18.5,
+      "chance_chuva": 89,
+      "condicao": "Garoa forte"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 20.6,
-      "temp_min": 17.2,
-      "chance_chuva": 100,
+      "temp_max": 27.4,
+      "temp_min": 17.1,
+      "chance_chuva": 94,
       "condicao": "Pancadas de chuva"
     }
   ],
@@ -1216,9 +1206,14 @@ window.PAINEL_DATA = {
       "data": "15/12 22:56"
     },
     {
-      "titulo": "Lembra dele? Defensor revelado no Fluminense acerta com novo clube - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObDJ0R1BHWHZWUTF0SUpBX0x1SEVzNmJyZmhlWlpGTzQzcjRhYmVkc3J3R182c1M4anp6Zkdkc2JqTkUwM2E2aEl0Um9aTUxWWUplS0lPcDlrUHRWbFZHVnFOLS1ZcVc0ZFB4UnRBUW1WZ0lydkt6VENlT0lvYzJaSmRlTlA2Q1Z2TlZIQzgzc0F3N0U?oc=5",
-      "data": "16/12 14:33"
+      "titulo": "Libertadores 2027: veja quais times podem cair no grupo do Fluminense - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcDdyakdWV0xHVmxVMjBtRWw2X2pkZlI0bGJUTjFRbE5Wa21ScjFXYkxlQ2NQbU1XVzVrZlozMzdwc2dZeFJOM2xzemhZc0RJWE9zVG9JQ1N3YWVzakVVWkRwTHh0N1UtTFpBZ2pkNC14dXV0bWtuR2E1QnBfdHRUempGQ1Rhd0dmS0NPS3FhZzNZUWI0WlBaRFlhcXVUOERzUWZkZGdsZkhfZDhvRFpGNXBRQzFoZllZVkJ0czZxUlBUOFZMMnpDa1I1THNnNklTNFFjY3VTbWxRNkVQZmlnUWlUM1JtMUNIcEs4ZUdTR1Q?oc=5",
+      "data": "18/12 01:58"
+    },
+    {
+      "titulo": "Fluminense pode lucrar com nova contratação do Palmeiras - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWVpwRnZyRmtEQmRVcGZxamEwVlJlcDJWSWhsTkZYbW1TeVZ0ZWZhRXhCN0d1YjR3aWdYeXpKYi1wc1ZhTDFsY0VrMXBTRVk3MHZsTnc1WThWbU8yd0EyT3l3dldSWGdid3JfaHBCVmRCRlZXVnYwb21GQkRnZ2QyV3c1RHNnOXhDQU5YU0g3YkluOUFsVXU1bElmVUszbHNBaVhWU2xQcTE3b0FyQUVxMl9tRWtxRGJaSXg2dmRmVlBGcDRYRFQzcUtkbEl2cFo0NjF4eVZGaXRtcDBNbkxVbg?oc=5",
+      "data": "18/12 02:23"
     },
     {
       "titulo": "Em fim de contrato, Samuel Granada se despede do Fluminense - ge",
@@ -1226,14 +1221,9 @@ window.PAINEL_DATA = {
       "data": "17/12 20:39"
     },
     {
-      "titulo": "Conselho Deliberativo do Fluminense aprova orçamento para 2027 - ge",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbkRrSi1NRU13UThhRTZaQVFpS0E1QmFObmZabXBDS2Ywa3AwVTFiUDM5ZURQYkRmS3YtdGhDSDBmeFVoXzlHV18tcmdydkdoQUkzR1pwX21EUzFTZVdBX2NDX2c5enhOSk5sY09zZDh3bi02aERUNEJlZjR6Wlk2Vi14cHBnSUItejJVRDBXTXVZOGV3LVRnMTY0YndvM1N3RVdRRURaeWIwNkJoX0ktbUhuX1hyb09LTDJzekRuLXJhb3p1Njc4U2t3WlVTLWpkbXRlRUV4a3FVUEFJ0gHrAUFVX3lxTE54YWdwMjhub2pIaDY3ZlBSRS1QTjVwVFRqT05HV0FxbS1fMFd2TkI4WjVxZVV3UE1DazFBckNPWVBtc0QxQ2ZlNy1YUl8xTlRrdXlFMC1HaXFBLW13TnhNZzJ1U2RlbHBUeDJxekRVVU5kWF9lWjRPWHB0WGtsZkp2T05jQUl4MGllQmlJMFVJcjZWclBWTF90VEo0dmthQUo2dy1EUUdSMnVWWWc0V01zSlA5Q0ZacVZ6OGh0V0RNbk1MRHhLanpwRU5NS0UtbFlWZG9QSURKTFg5azRhZWdLWlphMDRhdlJBR0E?oc=5",
-      "data": "16/12 00:35"
-    },
-    {
-      "titulo": "Fluminense perde patrocínio para 2027 - Fluminense: Últimas notícias, vídeos, onde assistir e próximos jogos - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qajMwWGVVWFY0QU5zSUQ0NGF1eWhwUm9MU1QtOUg2R1BkOFVTdV9Yd0tQbmJpbGZHYnNQM3VJbEV0YkZ0eVN5TTlVdVJwMEJyblZ1TV9MUGpXNGRMbmVmWDlRT21MdHZBanY3dE1HdzcxQQ?oc=5",
-      "data": "16/12 23:06"
+      "titulo": "Pré-lista do Fluminense na Copinha tem Wesley Natã e Ruan Sales, únicos do elenco profissional - ge",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcndHZ1VSZG96dnlIYkZscTU4UlpOZzRZbjlLY09ITFAxQktCbTUxWm9nbzBsRE5vQnZEN2swQnVmSnZaSi15cmNtcURMSkxIbHpOa096REVrRjYtUXZ6LUFWRml4ZjlrcDFLTjc4MjNnQmlRbWhSbGFwOV9iaHh4RWc4MHpqbHhIWmQzNkI3c2NVeWJnMmlWcTBHaWg0WVFCMFQxWWx4YWhwaWpTM3pFTEtJeFBNVGdJem9yUGFZaHh2VEl5QS1VSkcxV1FDdkN2U2VwRklqUXJhdzM2ZXFGRm9JdXNZRmcwNFZXTGVvdk1vQy1mVGdV0gGGAkFVX3lxTFBIY2FRem5MY3lkLUM0SV9fUVlrWnpGOVNBRHRZYUxVendKSXhNckgzNzVyQnVyRzdiU2l4Mkw2TmpUdDRkZExhZ0tlTEdKdlktMkNaYmFmTFRJRnNSVW1GLW9pbWFNREVGY0xMZ0FaVFNEUTc2RVZtRXp6NnNQLVg1SnpDR1hjVDN0X0JmSTA4Q2dpNHZ5eDhwN0FXTC0xQ2dCdkppQ0FGNXVqZm9WemxMREktcXk4SjlZSk1hMmxvZm9HUzZHQTctcTFTYlhjNHhsSVAyM3FRdkhjSk4ySm9SX2wzdzJBUGRPOFZnNVp5RDhwRzNwcVA4b3JuVG5PbldjdG1RV3c?oc=5",
+      "data": "17/12 07:00"
     }
   ],
   "avisos": [
