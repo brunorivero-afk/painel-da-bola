@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "18/12/2026 15:35",
+  "atualizado_em": "18/12/2026 19:35",
   "jogos": [
     {
       "sport": "futebol",
@@ -1192,31 +1192,31 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 27.3,
+      "temp_max": 27.9,
       "temp_min": 22.2,
       "chance_chuva": 86,
       "condicao": "Garoa fraca"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 27.2,
+      "temp_max": 28.2,
       "temp_min": 22.0,
       "chance_chuva": 100,
       "condicao": "Garoa forte"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 26.9,
+      "temp_max": 25.2,
       "temp_min": 18.6,
       "chance_chuva": 100,
-      "condicao": "Trovoada"
+      "condicao": "Garoa forte"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 27.2,
+      "temp_max": 27.1,
       "temp_min": 17.5,
       "chance_chuva": 100,
-      "condicao": "Trovoada"
+      "condicao": "Garoa"
     }
   ],
   "noticias": [
@@ -1226,24 +1226,24 @@ window.PAINEL_DATA = {
       "data": "15/12 22:56"
     },
     {
-      "titulo": "Edson Leivinha cita motivos de ida ao Fluminense-PI e destaca estilo de jogo que deseja para 2027 - ge",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOcGo1Y1FrOC1mSjduMnlCOVFOOWJHR2dXeDczZTZDYnNLMEpFSG1kNTBUa2l3LUh3SUcyandsUFBBeU44NWJTWmo1dGE1LU0yN09uQWxoVk5RRl9ONWk5RUNWem9SV0F3VjFHdkpWazR5VDA2YWVBZ1FGdWRucHJJc2w5OGsyM2p6ZWFMZTZ5U0tpOTlQT0wwUTdYUEtQQjBTY3ozNXJ5MnpKN01yZXBYWkVhVDVUWTJFTWtxcTRWSjkteFVrWnI0MDJBaWt3M2c0Z2w0YldVUlVvYTVyMHdXMF9zdGRwclA1RU1RTzhRUjN3Z2h4NUZYTmh3bGpVRXlUWjNoM9IBkwJBVV95cUxOM0g5SkZZSUx2ZWgyMFRsNmNDcHJJSzBLeGt0ckd0Rnc5eHlsZFlpc0IxbVlETHE1ekxlX2tLWGhxempQN1RXQS1sX1NRZ3hZM2w0X3NkY216b3hvTWdJMzRpeHhfNGVNRDkyWGFCVnA1c1VNNmxEY01vWWpYRVZwTmxROE1wYVN4SDRCNVJHeUhaNzJXaUI0YnN4cjRKSnRKbzQ1ZTV4aFdtWG8yNmdkdVhEUkNpZVRCdTN0Yl9XWW1lLUhlbm5peTlISnB3ckpjdEdTOG5uaXBRSXo2OFUwWWxuU21QMHZNMF9pMlZjLVhhOWZmLWFMNElTR2VhS0NETm90Ry1yaFd2ZFFtcG1qbmI2RQ?oc=5",
-      "data": "18/12 18:08"
+      "titulo": "Presidente do Fluminense aponta principal reforço para 2027: \"Manter a base\" - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUE41cm9EWXJoMVo4UWxMTzV4VE41UWNFWGsxcXNVQXdRcTBGT3p6U0s0b1kzMEh0NFFZWnB5Mk9IUWwtUkg2cjVCMDFyOXFnRFcySjFrUU9iVTFEaDVxTUJnTFBCWFR1OUl4NEFPV29URGxzN1Vad3hDSUJVVjhxVHdFaVpCNXJnLWQ4ZHNTdmJTUTNqcURESzlmYmI1TExtSU9oWVlKc191eHh3MHhUOHRiaTZwV3F4QmdTY0tJZ2ZJVUJKdlBJNjktUVE3SEdhTGJTa2dzSE4tWXI4MVRDZGtUbERnMHFTUjNua0JBZ01kQ0trc3k0?oc=5",
+      "data": "18/12 20:40"
     },
     {
-      "titulo": "Fluminense e Teresina apresentam novos uniformes para a temporada 2027; confira - CidadeVerde.com",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdkRvTUE5WjcxNUhjR0F3Ym42c1FPdWx4QW00TjAzNGlRbm1zRkVVeF9EMm5CYlZXTmhnMmdMVF9VZVYxM0kzR1NYQ0VkN1NZc1JUY0pHQUNVdlBXNmk3VEJTc0hHRUpOc0thekFYNzlfUFQ1SmJhaHo1MDZrellwbEptTnlEaXJya0ItYWhKLWtjYzJ1S0lXcnBnakpXMG1XdDlSYTFYUWxpdzBrU3hUZk4yX1FCRVU5dXc?oc=5",
-      "data": "18/12 18:30"
+      "titulo": "Fluminense confirma Marcão como técnico para 2027 - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcEE1S2JyOTY0YUVjSkoyR29nd3BSQm1kVENTWkhnVkJHTTJhN0RabWRQcnh1Vl96eGx3RHNHWlAtSjl1RHkySVg0UWpZSFk0N214bEx4RHU5cEdoVnpuSFk2eG1kRVZvbFYwbC05QWthUVFxOGdHTWFueWJrbFlTSi1nR2tlR1lPdEllZnkzc2ZWTWp6?oc=5",
+      "data": "18/12 21:55"
     },
     {
-      "titulo": "Artilheiro do Fluminense entra em último ano de contrato e aguarda contato da direção - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNU0k1WjdWd3l6WlZoWmZFeDl2eEw0ZFFHQ1ZrWWxaeWdLc21VZWEwQlhhTmZsSlhlQjdjM1FqcmVMTFNFM0dzN3JXdVZEaG1zQ2Y5YVRRbTYxX2o2UkhXdzlSWnR0R1JLUmRIdHpqZHlzVnd3RUZLSF9hY0VnZmFpd2dSRUpvb09rVEpZVFEtUUtNZERSS1hNU1pTMzRkdENXUDBjSm4taTZCcVRSMHJiRlkyM2xmVjkzM0R3SVNCYm9aSTZ2STdfNDRIRGpka1dHeXlVUm42V2x4Tmo4TTdzZnRpWi12eWcwSlRPR0hOSF9GVnRvQ3F3WHBNNTZDZ3lHS29iUGRR?oc=5",
-      "data": "18/12 15:09"
+      "titulo": "Presidente do Fluminense diz que clube não fará grandes investimentos em 2027 - O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQXFBUEZNQnhTalpabERQT182OUVTN0pjV21aeTZVdkdkQklobDVLMWQ4RUg3clFYQWx5ZHQyQm9fa0xwVHdHRlUzWndjXzN6RkVKZE13V3ctZmVqa1ltUGc1dTRqZnVwWU9OeFdlck1CUXpqaUwzWmZOd0VqWXU3LXlyYTVkdTlkcHNpR0V2eFhiS3ZucG1HemFfUFp1Q1NQQTk0M2h6cjdDSmZlX3JIXzh5aDVTM2VJOXZPVndzY1VfMzF6c3U4cFJWYXJlQ09MUTBncm1RVnlmWFk4eWxoZTlRN0lqcGVaQzM40gH6AUFVX3lxTE13bGxVQWRPVWhQOC1nekpPY2Y5NVdCN3BsY2d5V0g4eDZGZmFkVXdtU1l6ZFlmeWZhUjFLQVpZZWd1Z2NQckxFa3ZvSERTTmY3Z0VmQmlIYjd2ZGJITVQyTDJnZG9FX184d2prTmlMQ29sYjNvR2k0NUg1cmNySC1DRHY2WG4wQTlod08zbnBGWGlGX0o1Zk9pTlNLUHN2LWJKQ1ZIXy1BRUdXc0VKWXMtU0F0NGk2cFY5Z3pXNUZTdUFuVzFTNlI2SnRCRzJWWUx6XzVKeFgyZS0yQnBobTlGVHNWckxiTGhKVm42Q0JrTkpuWjFEQ2dWc1E?oc=5",
+      "data": "18/12 19:05"
     },
     {
-      "titulo": "Wesley Natã aparece na pré-lista do Fluminense para a Copinha - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeS1yR1FLYUViSjJuU2pYT2VwM0QtaFZseUhRMUQzWnpTamtMRHpYek9ZeFFYcGQtLXpRZnNXdzBsVjFOTHVtNEpxcHR3bnhlMUJ6ZV82TlFEbWNicndMQVJacjItME5KOGtRM0NkMVhWMTZLYWFKdm04VVFheGV6dU9LcHZDUVp4anpTYmlpSDRXNWs4RU9SRnZYMTZoUGo2SVd6cg?oc=5",
-      "data": "18/12 01:14"
+      "titulo": "Ex-Fluminense é suspenso por dois anos por doping - O Dia",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejl5RkViLUQ5c1hXYWo2WFA2dWs4TkV0UDRmWHh0Y0VRMzFYMjdmU1VJT2x3eW15NGJ3U3NaT1FuTmp5YzF5a2EzLVB4QWFybXEtVkF0aFZiVVdPZW40SW9PXzF5cVBxZXBVTnhoX09SdzlQUWNUbmh3aHRCLXFLTGFleS1NckJyTS1MVU1CYzhySnpQaVlXTDNMYm50Yl9YYmNn0gGoAUFVX3lxTE9oOGFRX3hFX2d6dVR2NkMwbnE1NWkxQVlKckwyT3pUOENXMG42eTJOSnMzSDhkN1cwNDM4OGJSeHQ2ZDNGOTZodUcyUG5WYU1IbU5tb3ZuR1NjT19YR0p4TnBiRVppYjZwMzhjV3plWUVwQ2FvQnJIVld5bkxsLWdUQTFBUVRLOGFmaktGV2tUNTA4UWNZX21FaUppRDVfcENyNTdkZjlSRQ?oc=5",
+      "data": "18/12 21:35"
     }
   ],
   "avisos": [
