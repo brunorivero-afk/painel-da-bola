@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "18/12/2026 03:09",
+  "atualizado_em": "18/12/2026 10:35",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,9 +1131,9 @@ window.PAINEL_DATA = {
     {
       "sport": "volei",
       "date": "2026-12-18",
-      "time": "01:30",
+      "time": "16:30",
       "competition": "Vôlei (SporTV2)",
-      "match": "Vakifbank Sk x SESI-Bauru",
+      "match": "Mackenzie x Fluminense",
       "channels": [
         "SporTV2"
       ]
@@ -1141,19 +1141,9 @@ window.PAINEL_DATA = {
     {
       "sport": "volei",
       "date": "2026-12-18",
-      "time": "07:25",
+      "time": "18:30",
       "competition": "Vôlei (SporTV2)",
-      "match": "Vakifbank Sk x SESI-Bauru",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-18",
-      "time": "18:10",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Montes Claros x Minas",
+      "match": "Brusque x Sesc-Flamengo",
       "channels": [
         "SporTV2"
       ]
@@ -1163,7 +1153,37 @@ window.PAINEL_DATA = {
       "date": "2026-12-18",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
-      "match": "Suzano x Norde Vôlei",
+      "match": "Paulistano Barueri x Osasco",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-18",
+      "time": "11:50",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Campinas x Foolad Sirjan Iranian",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-18",
+      "time": "18:10",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Minas x São José",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-18",
+      "time": "20:30",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Osasco x Brusque",
       "channels": [
         "SporTV2"
       ]
@@ -1172,31 +1192,31 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 28.1,
-      "temp_min": 22.1,
-      "chance_chuva": 61,
+      "temp_max": 27.3,
+      "temp_min": 22.2,
+      "chance_chuva": 86,
       "condicao": "Garoa fraca"
     },
     {
       "cidade": "Araruama",
       "temp_max": 27.2,
       "temp_min": 22.0,
-      "chance_chuva": 53,
-      "condicao": "Garoa"
-    },
-    {
-      "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 26.0,
-      "temp_min": 18.5,
-      "chance_chuva": 89,
+      "chance_chuva": 100,
       "condicao": "Garoa forte"
     },
     {
+      "cidade": "Itaipava (Petrópolis)",
+      "temp_max": 26.9,
+      "temp_min": 18.6,
+      "chance_chuva": 100,
+      "condicao": "Trovoada"
+    },
+    {
       "cidade": "Teresópolis",
-      "temp_max": 27.4,
-      "temp_min": 17.1,
-      "chance_chuva": 94,
-      "condicao": "Pancadas de chuva"
+      "temp_max": 27.2,
+      "temp_min": 17.5,
+      "chance_chuva": 100,
+      "condicao": "Trovoada"
     }
   ],
   "noticias": [
@@ -1206,24 +1226,24 @@ window.PAINEL_DATA = {
       "data": "15/12 22:56"
     },
     {
-      "titulo": "Libertadores 2027: veja quais times podem cair no grupo do Fluminense - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcDdyakdWV0xHVmxVMjBtRWw2X2pkZlI0bGJUTjFRbE5Wa21ScjFXYkxlQ2NQbU1XVzVrZlozMzdwc2dZeFJOM2xzemhZc0RJWE9zVG9JQ1N3YWVzakVVWkRwTHh0N1UtTFpBZ2pkNC14dXV0bWtuR2E1QnBfdHRUempGQ1Rhd0dmS0NPS3FhZzNZUWI0WlBaRFlhcXVUOERzUWZkZGdsZkhfZDhvRFpGNXBRQzFoZllZVkJ0czZxUlBUOFZMMnpDa1I1THNnNklTNFFjY3VTbWxRNkVQZmlnUWlUM1JtMUNIcEs4ZUdTR1Q?oc=5",
-      "data": "18/12 01:58"
+      "titulo": "Wesley Natã aparece na pré-lista do Fluminense para a Copinha - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeS1yR1FLYUViSjJuU2pYT2VwM0QtaFZseUhRMUQzWnpTamtMRHpYek9ZeFFYcGQtLXpRZnNXdzBsVjFOTHVtNEpxcHR3bnhlMUJ6ZV82TlFEbWNicndMQVJacjItME5KOGtRM0NkMVhWMTZLYWFKdm04VVFheGV6dU9LcHZDUVp4anpTYmlpSDRXNWs4RU9SRnZYMTZoUGo2SVd6cg?oc=5",
+      "data": "18/12 01:14"
     },
     {
-      "titulo": "Fluminense pode lucrar com nova contratação do Palmeiras - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWVpwRnZyRmtEQmRVcGZxamEwVlJlcDJWSWhsTkZYbW1TeVZ0ZWZhRXhCN0d1YjR3aWdYeXpKYi1wc1ZhTDFsY0VrMXBTRVk3MHZsTnc1WThWbU8yd0EyT3l3dldSWGdid3JfaHBCVmRCRlZXVnYwb21GQkRnZ2QyV3c1RHNnOXhDQU5YU0g3YkluOUFsVXU1bElmVUszbHNBaVhWU2xQcTE3b0FyQUVxMl9tRWtxRGJaSXg2dmRmVlBGcDRYRFQzcUtkbEl2cFo0NjF4eVZGaXRtcDBNbkxVbg?oc=5",
-      "data": "18/12 02:23"
-    },
-    {
-      "titulo": "Em fim de contrato, Samuel Granada se despede do Fluminense - ge",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRjlYTEg2d0tMUEVVcUFtWGhKT3ZBdUExTllOc0FPeVVGWm1Ta2lUNmM1ajhENTd0eUtrVFh2Y3d2TEZHR1J3Rnp5bmdiYkJwVWNNYmVWTFBlOEpDVXY2STBWbWlHdmJiSUN4UGpWX0FSQWl4QUw3TVBjS3hmMHZIUUhzM1pDbG9ZeUNlQ3VjVlZwa1lXY3d6cVl5WHUtTGd4NXNoc3FtWEptdjZndWJKRi1TSHhXMG5YSWF2bjZSV2hGWWlSck1OLdIB1wFBVV95cUxPX09lMjdyQ3VHN21nWHNnTm02MU5mX0hJd09WbXhhblhPNG5Rc3lVV3JFTHJTM2EwVm9wMVpUdFY5SnVrT0JRZnJrM3JPWGZ6a3p6SmRHbUpGdjdySDg0ZklhZWdLODNCVHR4RTdaWHpxbjR0QnNKSXNqVmFHNzVCSlVLMklJa1hvcl9JRW5WQXlwdXR3SWlFcTdSdFQ4dTYxNmZ4MW54UnRCbkhja0YwU2x4Tml3X2dXZ3dBaGhDREJ5ZEFqeFRwU0c5NDRaSU81TGRMRHM5bw?oc=5",
-      "data": "17/12 20:39"
+      "titulo": "Fluminense inclui dois jogadores do profissional na pré-lista da Copinha - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSTZOc0xuU0hxd1BCV1VLTW43bmdUS2Z6QllreHdaR1R5emdVU3JXSFBMQUhjX3RKZ09YNnBWYVRrRWx4S1p3YlZtbHkxQ2N1QjdmcmRFa0I3OHFmMWFrWFItV3llQVd0Vnl0cTcxMGNqcEkyc1NDam9rOHY3UlRQcjl1X0VlN3JrUjBLRVFGMXktR3hEM1Awc1MzVGcxNjho?oc=5",
+      "data": "17/12 11:30"
     },
     {
       "titulo": "Pré-lista do Fluminense na Copinha tem Wesley Natã e Ruan Sales, únicos do elenco profissional - ge",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcndHZ1VSZG96dnlIYkZscTU4UlpOZzRZbjlLY09ITFAxQktCbTUxWm9nbzBsRE5vQnZEN2swQnVmSnZaSi15cmNtcURMSkxIbHpOa096REVrRjYtUXZ6LUFWRml4ZjlrcDFLTjc4MjNnQmlRbWhSbGFwOV9iaHh4RWc4MHpqbHhIWmQzNkI3c2NVeWJnMmlWcTBHaWg0WVFCMFQxWWx4YWhwaWpTM3pFTEtJeFBNVGdJem9yUGFZaHh2VEl5QS1VSkcxV1FDdkN2U2VwRklqUXJhdzM2ZXFGRm9JdXNZRmcwNFZXTGVvdk1vQy1mVGdV0gGGAkFVX3lxTFBIY2FRem5MY3lkLUM0SV9fUVlrWnpGOVNBRHRZYUxVendKSXhNckgzNzVyQnVyRzdiU2l4Mkw2TmpUdDRkZExhZ0tlTEdKdlktMkNaYmFmTFRJRnNSVW1GLW9pbWFNREVGY0xMZ0FaVFNEUTc2RVZtRXp6NnNQLVg1SnpDR1hjVDN0X0JmSTA4Q2dpNHZ5eDhwN0FXTC0xQ2dCdkppQ0FGNXVqZm9WemxMREktcXk4SjlZSk1hMmxvZm9HUzZHQTctcTFTYlhjNHhsSVAyM3FRdkhjSk4ySm9SX2wzdzJBUGRPOFZnNVp5RDhwRzNwcVA4b3JuVG5PbldjdG1RV3c?oc=5",
       "data": "17/12 07:00"
+    },
+    {
+      "titulo": "Fluminense pode ganhar dinheiro com contratação encaminhada pelo Palmeiras; entenda - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ3pHUE1MMTdlbUJNVG9hVllJSWM1dm9sWVQxc01kSXQ3TWp3ZmI1YWRUbGF2ajNrWV9DOURDYUlmU1lLZEItbTBKcy16Ri01anhkQUlIMjdkXzRETHFvN2E3TDhaYUVLRHBYdWpzYjZOdlZlbmRwdDg1NzY4UGFiRWxRWWZfZUlwUG52ek54cDE5Q0tuZGt5amFPLXRDX25HVXlDQlAxVEFhUTN0Qnc?oc=5",
+      "data": "18/12 12:01"
     }
   ],
   "avisos": [
