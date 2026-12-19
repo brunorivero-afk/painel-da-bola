@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "18/12/2026 22:51",
+  "atualizado_em": "19/12/2026 04:22",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,7 +1130,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "time": "16:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Mackenzie x Fluminense",
@@ -1140,7 +1140,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "time": "18:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Brusque x Sesc-Flamengo",
@@ -1150,7 +1150,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Paulistano Barueri x Osasco",
@@ -1160,7 +1160,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "time": "11:50",
       "competition": "Vôlei (SporTV2)",
       "match": "Campinas x Foolad Sirjan Iranian",
@@ -1170,7 +1170,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Minas x São José",
@@ -1180,7 +1180,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Osasco x Brusque",
@@ -1192,31 +1192,31 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 27.9,
-      "temp_min": 22.2,
-      "chance_chuva": 86,
-      "condicao": "Garoa fraca"
+      "temp_max": 30.3,
+      "temp_min": 24.3,
+      "chance_chuva": 47,
+      "condicao": "Trovoada com granizo"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 28.2,
-      "temp_min": 22.0,
-      "chance_chuva": 100,
-      "condicao": "Garoa forte"
+      "temp_max": 29.6,
+      "temp_min": 23.8,
+      "chance_chuva": 39,
+      "condicao": "Trovoada com granizo"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 25.2,
-      "temp_min": 18.6,
-      "chance_chuva": 100,
-      "condicao": "Garoa forte"
+      "temp_max": 28.8,
+      "temp_min": 19.4,
+      "chance_chuva": 66,
+      "condicao": "Trovoada com granizo"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 27.1,
-      "temp_min": 17.5,
-      "chance_chuva": 100,
-      "condicao": "Garoa"
+      "temp_max": 29.4,
+      "temp_min": 19.1,
+      "chance_chuva": 68,
+      "condicao": "Trovoada"
     }
   ],
   "noticias": [
@@ -1226,24 +1226,24 @@ window.PAINEL_DATA = {
       "data": "15/12 22:56"
     },
     {
-      "titulo": "Presidente do Fluminense banca Mário Bittencourt e SAF: 'Excelente trabalho' - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzNjdUpEU0l2dzQzQ0NzYXd3VTU4anhyQXQwSzl3aG1yMlNMcHJoaDNna1FrYXhraU9LSjlkVUtLb2lFdThWWGNqbXBfdnM0aVZITWZGc3RfdHlSTDhna2UxS3RDRTE1U2lFVkEzYWtPam9oTnhUWlB4WGxydXA2VWI3Ml9zQ2dFN2ZXSWk3LVVEYzRNcVMwRE5oRVlNd1pHOGZuaWxUeWdnbHYxRUFBNEN4d2Q?oc=5",
-      "data": "18/12 21:30"
+      "titulo": "Dívidas, recuperação judicial e SAF: veja o que disse Mattheus Montenegro sobre as finanças do Fluminense - O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQUHowOFUxR25qYkdEQlFISGRVR3RPazZvRW5nbW9qaVpmYWlQcEVSNFBYSHlSRDA5MXBnSG0zS1dYSjA4dnowRGNSUUZoSE5NWXM0aVllNFdvOVJBRWRGcUNYakpmMDF3ZjktNUg2ZVBOOTNPeFV5QV9FUEgyRVE2bjdxMHp0ZDFJcUcyYXcwdDJtUTFPU2tCX215UVVjcElyamZibnZjQVVnV0d0cDZ1SWdfRDVUbXpBRXRFVmJocXRTdkVIVmNEQ19Fa0s0d2RHSGpLYThwektKR1dHcU83eU1EU0lJU0tDNWJlbFVGMk9DTmpTdVdyTzZmVmhXTWJKbHRxVEJSNmFYMk1Ld0HSAZwCQVVfeXFMUGEtZUh1US1pOXNqZXM0cFJPUTFqRFltNVFZLVFPSHMxSEZVUmtqU2pHX2VpTnZLWUVUc1lJbXJ0VnVuV2xUcnVoZU5McDhpWGp6VXl0d09nbjBKZ2FWbE00aUNoX05CR29pSkNnUW1IMEwxZGZ3OGdlN3l0SXJ4QWcwQktLN096a2ZjTXhJMkF5LVVlUWpxTVFfSlIxbmZpdzBYTjJRQ0JBY2s3YWdXaGxzNFdKYTZCdkJIZ1hGU3hjczVBdlJHdkFoZ2hNVThjc3gwaVV1bnBFZDV2Y3ZsSEZjeW1kZGNKWXF3RVRxcnkxV0lIMEx3REZsMmhucG9hamJ6cmVJc2R1Zlk1WXJHOWwycGo2YkxReDhPNWU?oc=5",
+      "data": "19/12 07:00"
+    },
+    {
+      "titulo": "Fluminense pode ganhar dinheiro com contratação encaminhada pelo Palmeiras; entenda - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ3pHUE1MMTdlbUJNVG9hVllJSWM1dm9sWVQxc01kSXQ3TWp3ZmI1YWRUbGF2ajNrWV9DOURDYUlmU1lLZEItbTBKcy16Ri01anhkQUlIMjdkXzRETHFvN2E3TDhaYUVLRHBYdWpzYjZOdlZlbmRwdDg1NzY4UGFiRWxRWWZfZUlwUG52ek54cDE5Q0tuZGt5amFPLXRDX25HVXlDQlAxVEFhUTN0Qnc?oc=5",
+      "data": "18/12 12:01"
+    },
+    {
+      "titulo": "Martinelli na mira? Palmeiras mapeia opções e faz contatos em meio a impasse por Danilo - ge",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZEtmYTNkWjNhLVNlcWpXa1pWdnFIX3VoTU5XSlprU29TWEtLLUlpNVVUcjBINWVDQllMS3BUYnNpWXNSM1hKVkRQMmNibnhUdm5vS20ybGxabUFaZldzcnJScVFscUp1b2RraDN0U2JSR2drMElyVURwaFdCcDRzS2xQNXFMcTB5V1JSZWdhYmw0UGtnR3BnU3RTQTEzaHZVVmZYSS1sTW51cjFyZ0E4M3Q2LTVzMDBPcUJMd1p3MzNlamtKX0hiYUJSelBNSXEtS2tWUHdadjk4Tmpvd2pCbng0YlQ4YUREN0daVg?oc=5",
+      "data": "19/12 07:00"
     },
     {
       "titulo": "Ex-Fluminense é suspenso por dois anos por doping - O Dia",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejl5RkViLUQ5c1hXYWo2WFA2dWs4TkV0UDRmWHh0Y0VRMzFYMjdmU1VJT2x3eW15NGJ3U3NaT1FuTmp5YzF5a2EzLVB4QWFybXEtVkF0aFZiVVdPZW40SW9PXzF5cVBxZXBVTnhoX09SdzlQUWNUbmh3aHRCLXFLTGFleS1NckJyTS1MVU1CYzhySnpQaVlXTDNMYm50Yl9YYmNn0gGoAUFVX3lxTE9oOGFRX3hFX2d6dVR2NkMwbnE1NWkxQVlKckwyT3pUOENXMG42eTJOSnMzSDhkN1cwNDM4OGJSeHQ2ZDNGOTZodUcyUG5WYU1IbU5tb3ZuR1NjT19YR0p4TnBiRVppYjZwMzhjV3plWUVwQ2FvQnJIVld5bkxsLWdUQTFBUVRLOGFmaktGV2tUNTA4UWNZX21FaUppRDVfcENyNTdkZjlSRQ?oc=5",
       "data": "18/12 21:35"
-    },
-    {
-      "titulo": "Fluminense confirma Marcão como técnico do clube para a temporada de 2027 - Gazeta Esportiva",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTE2eWY0Ty1jdWxwa2s1VldyeEJtWkhqT21jeDhPVlFSSVdOZEpiWVg0TzQzQmdXT3lXYjloSWZnTmJENEM5N2x3RTFSbGJDVzBpSVJHU3VyYlZ0MTlqa2ozY2k5VGxzTk5NRU5ndTR4eU5rOHI3YmhHNVBiRHRBbkZrY2lRSFByMy1MVndJNV94Njd2VUUwUmVlM2dWSExK0gGmAUFVX3lxTE1KZ3JfejhyUC1kRHFDLUZCVWZOdFc2R1JqUlNLWVc4MUhGRFVvSkJVd09sSnc2dnRwZkpYWEpTYnJvODNzQ0VWamg2RmhsRHlCM05QR0h1NGVtQjBPQ2VLOE9sdlk4cnRJZFBtaE1jeVRiMUxra3huVURmTHpTN2VMeVh3MXVCbUhFYXdCRVIydHRmQ2VEMVE1NG5BWDduck1hNHk3dUE?oc=5",
-      "data": "18/12 21:17"
-    },
-    {
-      "titulo": "Montenegro diz que Fluminense não fará grande investimento em 2027, mas garante que não vai desmontar o time - ge",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVmoweXZqRkJpNXNUQUdQUXgyUFNqT1luaWlsTGd5WDYzMk81aTVPQnZYLUxGQm9YT3cxQ1hfLTBId2ZxSU1wa3VBMGpRZ1VQSW84NTlzQlN3V2dFS015Skl3eWlNeEIwRW9Sd3J4YUJUWGt3QUttU0ViM1JIdVppZEk2YjV5c3RDSVVvbm5nS2ZtR3R3YnhRUU1TX0pRN0RBa295S1hrSXNsX083RkR4aXRyVWlZcTJXOEg0Q0FUa1NpWnZLRl90bGdzNDduWS1nNm5JN3I1VnltNGIyZ1k3RGttVFNpcTRrT2NfdW1RbDNGQ3NIUDFoRjV5c2llZ9IBjAJBVV95cUxNNi1NaTZlbzRFdE1sZVB5MTkxUzg1a2VGYllUQWFzMTRrcEJKdlFiOXJOY1hwRmFxbG9fYWVKLVY3cWl0bzIyU3dNTm53emF3VldVY2kwOVluQWRFbTNPaWYxYm05T08xYlEzQWdxcDVJWXpCZ3lHbUEySnRTNlVGSE1Ic3M3dW9WMGhIZWNEbzNhdHpfZGgwbTFEaHlZay1FTVRvWFBsaFBkbWduczJNeEd4ZElOQ1VFSF9qbUc2Y1p3M3pCSWN6cUMxX3hDMnpyckNscXEtZ19JbWtIRW9BT3AzTFBUcGZoOVFBdC1UTE41MnhKaUtEV2dRbkNkN1pfMUxsQkFNOXlfaGM0?oc=5",
-      "data": "18/12 19:16"
     }
   ],
   "avisos": [
