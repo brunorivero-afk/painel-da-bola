@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "19/12/2026 10:47",
+  "atualizado_em": "19/12/2026 15:01",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,16 +1131,6 @@
     {
       "sport": "volei",
       "date": "2026-12-19",
-      "time": "10:50",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Warta Zawiercie x Al Ahly",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-19",
       "time": "14:20",
       "competition": "Vôlei (SporTV2)",
       "match": "Perugia x Foolad Sirjan",
@@ -1222,58 +1212,58 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 30.3,
-      "temp_min": 24.3,
-      "chance_chuva": 59,
+      "temp_max": 31.7,
+      "temp_min": 24.5,
+      "chance_chuva": 92,
       "condicao": "Trovoada com granizo"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 29.6,
-      "temp_min": 23.8,
-      "chance_chuva": 51,
-      "condicao": "Trovoada com granizo"
+      "temp_max": 30.1,
+      "temp_min": 23.3,
+      "chance_chuva": 67,
+      "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 28.8,
-      "temp_min": 19.4,
-      "chance_chuva": 84,
+      "temp_max": 28.1,
+      "temp_min": 19.8,
+      "chance_chuva": 94,
       "condicao": "Trovoada com granizo"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 29.4,
-      "temp_min": 19.1,
-      "chance_chuva": 85,
-      "condicao": "Trovoada"
+      "temp_max": 29.0,
+      "temp_min": 19.4,
+      "chance_chuva": 94,
+      "condicao": "Trovoada com granizo"
     }
   ],
   "noticias": [
     {
-      "titulo": "Athletico-PR tem interesse na contratação de Kevin Serna - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONHo1OGU4TjlNVnRSSnBRMXk1TFhzNE95Z3FZNGJDc3haV3NUV2JYM0VSYl9xS1RDNDUtTElLbVFLNWRhTjJwc0JRdDJnQU1DcGhRRElhclJyOG8xaWxTMVVQX3JXQmdhckIybzQyWmh1bkJCSXBQMHBCcWtXc0JsNjIzVlhtYVJOdXMzUE84LVVabTVXYm9DeHhfbENaWmR5R2ZhQ2tFY0NVR1JVVXJSRzRpbTY2ZjFTbGxN?oc=5",
-      "data": "19/12 11:53"
+      "titulo": "Marcão poderá voltar ao posto de auxiliar em caso de insucesso como técnico do Fluminense; veja detalhes - ge",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQN0Zhb01jbmVjNFp1VWM5VDFWdEVSS01qZl9OZzNsc1pvT2drcC1MVXB4MjdiUkpwdzN2TGtlOWNSMmU1ZkV5MVV4WkRGd1ZEeVYySW1DLVFwb252MGhBYVhvQldoa1d4T0pVR2l4Z0lRX0ZoTGRkUFNjR3V4d3Z5cGtGNnVRX3U2QXNGbGRvc25JeV80VFFWd0hGWElyS2oxbEdCNG9FemJZVlpnb1lIVVR3aEJQMTJ2RERsb3VYUXkzTFd6RWVJc2dJZGk5UnJ4bDN3a05vUWNpLWVRNHpSUHZhWGxuZ3JKeU9RVTJKUTZNemVrclVpbWFEdGl0SUZFazVJMdIBkwJBVV95cUxNRHhDenNGYUFnQm53NnptV0U4ODN0LTJyRWxWYmNKbmdUWjNOWHFncERXRmxFQ3hCQzdXMUptYi16eTF3YzV5bkl3VXdsQ2k1cUc1RFY1SEdyOU8tcEdnYUNCUUVtcUt3MGJ0TmZYX2tJQllwS2tPU2ZfWFJVdDU3bWJjSnFCcmNqanBWeS0zdzU0UFY5WWpyV1NEeXVEQUZKUURGM0Rfc294VmFRbEN5cXFoZHdTNnp4TGI2MS1rOEF4OGotVWlVZU5jMFlOcjVGUUVVdzZTcjQtMFRVelJIaTVyQzJiN1hhTUd6VmNQblhxYmRKdFI3Z2pNVldjc0ZQdldvenNMYjFRbG1xUmI4aTcxRQ?oc=5",
+      "data": "19/12 15:00"
     },
     {
-      "titulo": "John Kennedy, Fábio e mais: veja jogadores que entrarão no último ano de contrato com o Fluminense - ge",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQLVBFaTNCMlRPU2d0VFQxNXNTYnhkVVZnRVpsNEE1bkpLZldqNEM3Y1JWREZBazBkUDJLTkhmOV82QTBBVk96dENtR19PXzQtTlk0bzVfSlFJTkRzVnRTcFVDY3ZBU3haR0d6RUpONFpYWHhLVjR6MVd2WVU0OGF0Q1h3Z2lGSEZxQUllaFhHNlZBaVdLclB6YWgxa2pBQWpCQ1VyY0tSVDF2MGNUNHZ6aWJQYjdWRUl5OUhPUWFOM3VpUDRQODlwaklaMkl2aW1MMGgzQ0FxZlluSmJrcnVZb2QwQ0ZaMFIzTHNlbFFrem9fRzJUbFdlc2tzb9IBigJBVV95cUxNdzBLelY1ZGhhbGh5ZTdpbVdBcnl0NGZyT0NsWHhHYkNNcHhKbGJqZXpIYXF3WVp5bVJmOUs0dFZFYkVfczB2Sm1FMkxzdHZxTTFUQ2otWWM5RHJ1SkRPRlF6ckRaT1lfOFZYV0VrTWdTb3J6anltYXlETm5fQkZxUlNjN0puMjdYcTg1bmxJUEFuaXNsbV9jMzJuTkdTRFFTTWo2NE5aekRBRnA0X0lKVjFuOTVQTUNJd2tYcTB1VlJuV2tVZlVhRmo0WUxDLVVxb01nRnhCTzhfOUVCdlRVYXRGR2ZvTEFzNjczaVJCeUpJLW1aM1FYajNmaHhER0RmUXhhWnkxZ0doZw?oc=5",
-      "data": "18/12 07:00"
+      "titulo": "Hulk aceita acordo com Fluminense para diluir salários; entenda - ge",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc3V1WkZ2QUlrRzJNajRocS1JNVo5Yk1OSTB5WXUwSF9jeEs3MFRFUUNkcTM4NnZUbXZJNWJxbWRIVXh4ZzY5dmZMcXZGdXkzbWt1Ym5TZVo2YV9SNlRpTUJKSWJFc1ZaQVFsNGFmbGNibnBQQW53QmxPdFlvcUFoLW9NNUNCLUdoTld0aTBVTUswUXBlam5JVWZ5dzdKeC1BSEhIcjNyN3U0MFpBRHZIWkt2QkVMS3B1dmlhejJkeWd1Q1JTbGdCWjd5bTZnQdIB3AFBVV95cUxPUFppdGpJcUZHWENGT2NBYm45OE5SWlNtRE4yR0prZzJrc2Q3cUxhWHlCZ3hKUkhaS0pwY0M3bVdDM2pua280M2ZfWmtvbUVIek5BU0hfWWlsSWdtS1lvTWZoalJYS0kwRDRTcWhkWjBNa2hVRVdZRW55Vk5DN2o5bzNlMENJNlIxOE1TdU5QandFNXpEXzZJaXh3bi1oZkRJTGcyM1hKMVI2LUpickhoQW12Z3JHeWtiZ3dpODdtS1ZmUkJtMlN3R1h3dVlPZFFFRzFQVXozbzYwMHd6?oc=5",
+      "data": "19/12 07:00"
     },
     {
-      "titulo": "John Kennedy, Fábio e mais: veja os jogadores do Fluminense que entram no último ano de contrato em 2027 - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOEhtbGZCYVVHODRnVWsxUHl4ZkYwUFVheFZZQ2dOYUpCOG5zLWowcnlNQkRnOXJvcGNpcGl1QWZFR1dhQi1RaWw5YjJnQjNraGZFeHdyRklsc0VsV2dyVlFIdzRvNU1LVGpYWnVoak9zWG1Qd1BFbS10cDkxQU5Dd0w2bkFObkhkeUpZcnhpQTB2MUlyYXJEU21TLUdtN3phVnFKa1B6UXlVMExyekFQMVR2TVJKSHZncDE2QjJTUXowT3ZsRXBPbFBVU0EtaUFUQ1IyZUVXRk5VXzA?oc=5",
-      "data": "19/12 10:00"
+      "titulo": "Fluminense corta cerca de 20% da folha salarial e mira mais 10% - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX1huMk5mTWJwclFBTHd0MEFXVDhlYU1Gd1BfREJMSmMtM0I4WlFBaHpVXzdRaVp3YUw4enhIdUdWQWJNbGc4TE1fVnZSeTV6b1A4cVdkSFlCOEJhcFBsNUsxU1hOZ2VsN1k0MDgyVzEtOEFidWlsenlnaUFNSU5LR3BXMXNZOUNfX0VfM0xQd091Zw?oc=5",
+      "data": "19/12 13:24"
     },
     {
-      "titulo": "Fluminense ainda não procura artilheiro para discutir renovação de contrato - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOa0dFcWx3RXo0bEpwcUVSSTl5d3M3NXVfakZSLXh4cklIYVh0RUxvbFcyS2FIQk12dmwtclh5MEpaZHZFT0pWd3VpQzJWUjhfenF4cDgycUJNNDlaalFsYWRhY2RfdFkxZk5wMFFYdWgzVFRNRXNNOUg1a3VsYy1CVW9iRE05Qm42WXdFdm9JVnRRV04teU5IbzN4Nkt2czBKMzhVMFdsTVJIZVg0ZXd3cjkwRnR0QXBEaWNEbVZiYjhKYjhxM1RtV083S0VjRVJ5enk0cTlmRDRrVUFaMzV4bmdTeHVNTG00dDZGS1FCMFZ1OTJFQmhZQlJR?oc=5",
-      "data": "18/12 16:18"
+      "titulo": "Hulk aceita acordo para diluir salários e aliviar folha do Fluminense em 2027 - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUnNKMU9EUThXdDloaVpsazg0WVMtVVJnRWNjVVUzNjhubTVTYmh2REVoYXVsNkx6cnNnTFdWaEFWYlB6VF9sLVZ6V1MxLV82TVMwZG1scTZYdG9LUm8yTXpZdVRWc3RrNThXbXE2WEJJLWJIbkxGdmZUaGdZa2E4bmhwTkZUZlNTU2E3OTJuU3hiRHpObVVlYUtDNGx6cVFTSllRRXRsM21ldldhWUE1UGJRT28tbnNQdDRMclhXSk1HN3hScm9Fb3F1MVBid3RzNjU4Tw?oc=5",
+      "data": "19/12 13:42"
     },
     {
-      "titulo": "Fluminense acerta renovação de Cotrim para o futebol feminino - www.fluminense.com.br",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3JSUFZFVktTcXpQQ1FtcDB3Ym1HS01feHdTTEdpOHBBbWNfUVRPSlo5YjV5bk85eVpXVlFfNEZTczlrbDRuU3Z0VkdObzhpWklmN3BxMDZEd2NPczJqanZib2hYRHdMUVlUZmY2UE5kYk5EOGxTS1FZYVZqRnZfWi14Ui1PQXR1aVZVblJ5dGY2aUVHWVIyN1hOTklRTXZ6?oc=5",
-      "data": "19/12 12:06"
+      "titulo": "Palmeiras prioriza Danilo, mas monitora dupla do Fluminense - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYW02RVdzOEg0enJfSUFWTVpWLWVrUnQ4NjNncG1MbFc5ZTJXaVRfUDAzbXNIUlpRSkdCX3lKdzNCTDduajdBckIyREJZTWNFeGtPSThVR0QwckxZYUJ0cjJjRS1CTHJ5Um8xM3Ryc0ZEa1JPaUVMNGIyUkwzU2V0dVNMZ2psM3JfWkVkYkZ4Ql9qeS01eGl5MG9MVHk0S04yV3FJ?oc=5",
+      "data": "19/12 15:35"
     }
   ],
   "avisos": [
