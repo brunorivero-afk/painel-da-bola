@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "19/12/2026 04:22",
+  "atualizado_em": "19/12/2026 10:47",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,6 +1131,26 @@ window.PAINEL_DATA = {
     {
       "sport": "volei",
       "date": "2026-12-19",
+      "time": "10:50",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Warta Zawiercie x Al Ahly",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-19",
+      "time": "14:20",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Perugia x Foolad Sirjan",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-19",
       "time": "16:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Mackenzie x Fluminense",
@@ -1161,19 +1181,9 @@ window.PAINEL_DATA = {
     {
       "sport": "volei",
       "date": "2026-12-19",
-      "time": "11:50",
+      "time": "18:15",
       "competition": "Vôlei (SporTV2)",
-      "match": "Campinas x Foolad Sirjan Iranian",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-19",
-      "time": "18:10",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Minas x São José",
+      "match": "Monte Carmelo x Goiás",
       "channels": [
         "SporTV2"
       ]
@@ -1183,7 +1193,27 @@ window.PAINEL_DATA = {
       "date": "2026-12-19",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
-      "match": "Osasco x Brusque",
+      "match": "Minas x Praia Clube",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-19",
+      "time": "18:10",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Brusque x Sesi-Bauru",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-19",
+      "time": "20:30",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Norde Vôlei x Minas",
       "channels": [
         "SporTV2"
       ]
@@ -1194,56 +1224,56 @@ window.PAINEL_DATA = {
       "cidade": "Rio de Janeiro",
       "temp_max": 30.3,
       "temp_min": 24.3,
-      "chance_chuva": 47,
+      "chance_chuva": 59,
       "condicao": "Trovoada com granizo"
     },
     {
       "cidade": "Araruama",
       "temp_max": 29.6,
       "temp_min": 23.8,
-      "chance_chuva": 39,
+      "chance_chuva": 51,
       "condicao": "Trovoada com granizo"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
       "temp_max": 28.8,
       "temp_min": 19.4,
-      "chance_chuva": 66,
+      "chance_chuva": 84,
       "condicao": "Trovoada com granizo"
     },
     {
       "cidade": "Teresópolis",
       "temp_max": 29.4,
       "temp_min": 19.1,
-      "chance_chuva": 68,
+      "chance_chuva": 85,
       "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Fluminense recebe lista de jogadores do Palmeiras por Martinelli - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcVZKVEZqT3k0LVpFdDdPNFJWSm5OTXVhXzM4QldvRWg5bWxEUzBpdzEtbV9sRURZdlhzTV9jaEVfbTZCV1pNQUhJU3RQd082SGFTcTk3TVZEcFNlNFZaSkdCcE5uNlctbVVhcUtfbzFodHJqZDRQcmJWbzRnVlVjRWwzcDJYWUlQaVRxaldha3pyb0dYUVA1VTd2emxkTUVEcVF6aFNCMjgzV0htVHBhX1JhNkNvMHZMRkVOWUItX2tnODFtM04wdWVGQXVFdEdwZHJYbm9SNDg0SXFpcV96Y05MWVlpUWc?oc=5",
-      "data": "15/12 22:56"
+      "titulo": "Athletico-PR tem interesse na contratação de Kevin Serna - O Dia",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONHo1OGU4TjlNVnRSSnBRMXk1TFhzNE95Z3FZNGJDc3haV3NUV2JYM0VSYl9xS1RDNDUtTElLbVFLNWRhTjJwc0JRdDJnQU1DcGhRRElhclJyOG8xaWxTMVVQX3JXQmdhckIybzQyWmh1bkJCSXBQMHBCcWtXc0JsNjIzVlhtYVJOdXMzUE84LVVabTVXYm9DeHhfbENaWmR5R2ZhQ2tFY0NVR1JVVXJSRzRpbTY2ZjFTbGxN?oc=5",
+      "data": "19/12 11:53"
     },
     {
-      "titulo": "Dívidas, recuperação judicial e SAF: veja o que disse Mattheus Montenegro sobre as finanças do Fluminense - O GLOBO",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQUHowOFUxR25qYkdEQlFISGRVR3RPazZvRW5nbW9qaVpmYWlQcEVSNFBYSHlSRDA5MXBnSG0zS1dYSjA4dnowRGNSUUZoSE5NWXM0aVllNFdvOVJBRWRGcUNYakpmMDF3ZjktNUg2ZVBOOTNPeFV5QV9FUEgyRVE2bjdxMHp0ZDFJcUcyYXcwdDJtUTFPU2tCX215UVVjcElyamZibnZjQVVnV0d0cDZ1SWdfRDVUbXpBRXRFVmJocXRTdkVIVmNEQ19Fa0s0d2RHSGpLYThwektKR1dHcU83eU1EU0lJU0tDNWJlbFVGMk9DTmpTdVdyTzZmVmhXTWJKbHRxVEJSNmFYMk1Ld0HSAZwCQVVfeXFMUGEtZUh1US1pOXNqZXM0cFJPUTFqRFltNVFZLVFPSHMxSEZVUmtqU2pHX2VpTnZLWUVUc1lJbXJ0VnVuV2xUcnVoZU5McDhpWGp6VXl0d09nbjBKZ2FWbE00aUNoX05CR29pSkNnUW1IMEwxZGZ3OGdlN3l0SXJ4QWcwQktLN096a2ZjTXhJMkF5LVVlUWpxTVFfSlIxbmZpdzBYTjJRQ0JBY2s3YWdXaGxzNFdKYTZCdkJIZ1hGU3hjczVBdlJHdkFoZ2hNVThjc3gwaVV1bnBFZDV2Y3ZsSEZjeW1kZGNKWXF3RVRxcnkxV0lIMEx3REZsMmhucG9hamJ6cmVJc2R1Zlk1WXJHOWwycGo2YkxReDhPNWU?oc=5",
-      "data": "19/12 07:00"
+      "titulo": "John Kennedy, Fábio e mais: veja jogadores que entrarão no último ano de contrato com o Fluminense - ge",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQLVBFaTNCMlRPU2d0VFQxNXNTYnhkVVZnRVpsNEE1bkpLZldqNEM3Y1JWREZBazBkUDJLTkhmOV82QTBBVk96dENtR19PXzQtTlk0bzVfSlFJTkRzVnRTcFVDY3ZBU3haR0d6RUpONFpYWHhLVjR6MVd2WVU0OGF0Q1h3Z2lGSEZxQUllaFhHNlZBaVdLclB6YWgxa2pBQWpCQ1VyY0tSVDF2MGNUNHZ6aWJQYjdWRUl5OUhPUWFOM3VpUDRQODlwaklaMkl2aW1MMGgzQ0FxZlluSmJrcnVZb2QwQ0ZaMFIzTHNlbFFrem9fRzJUbFdlc2tzb9IBigJBVV95cUxNdzBLelY1ZGhhbGh5ZTdpbVdBcnl0NGZyT0NsWHhHYkNNcHhKbGJqZXpIYXF3WVp5bVJmOUs0dFZFYkVfczB2Sm1FMkxzdHZxTTFUQ2otWWM5RHJ1SkRPRlF6ckRaT1lfOFZYV0VrTWdTb3J6anltYXlETm5fQkZxUlNjN0puMjdYcTg1bmxJUEFuaXNsbV9jMzJuTkdTRFFTTWo2NE5aekRBRnA0X0lKVjFuOTVQTUNJd2tYcTB1VlJuV2tVZlVhRmo0WUxDLVVxb01nRnhCTzhfOUVCdlRVYXRGR2ZvTEFzNjczaVJCeUpJLW1aM1FYajNmaHhER0RmUXhhWnkxZ0doZw?oc=5",
+      "data": "18/12 07:00"
     },
     {
-      "titulo": "Fluminense pode ganhar dinheiro com contratação encaminhada pelo Palmeiras; entenda - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ3pHUE1MMTdlbUJNVG9hVllJSWM1dm9sWVQxc01kSXQ3TWp3ZmI1YWRUbGF2ajNrWV9DOURDYUlmU1lLZEItbTBKcy16Ri01anhkQUlIMjdkXzRETHFvN2E3TDhaYUVLRHBYdWpzYjZOdlZlbmRwdDg1NzY4UGFiRWxRWWZfZUlwUG52ek54cDE5Q0tuZGt5amFPLXRDX25HVXlDQlAxVEFhUTN0Qnc?oc=5",
-      "data": "18/12 12:01"
+      "titulo": "John Kennedy, Fábio e mais: veja os jogadores do Fluminense que entram no último ano de contrato em 2027 - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOEhtbGZCYVVHODRnVWsxUHl4ZkYwUFVheFZZQ2dOYUpCOG5zLWowcnlNQkRnOXJvcGNpcGl1QWZFR1dhQi1RaWw5YjJnQjNraGZFeHdyRklsc0VsV2dyVlFIdzRvNU1LVGpYWnVoak9zWG1Qd1BFbS10cDkxQU5Dd0w2bkFObkhkeUpZcnhpQTB2MUlyYXJEU21TLUdtN3phVnFKa1B6UXlVMExyekFQMVR2TVJKSHZncDE2QjJTUXowT3ZsRXBPbFBVU0EtaUFUQ1IyZUVXRk5VXzA?oc=5",
+      "data": "19/12 10:00"
     },
     {
-      "titulo": "Martinelli na mira? Palmeiras mapeia opções e faz contatos em meio a impasse por Danilo - ge",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZEtmYTNkWjNhLVNlcWpXa1pWdnFIX3VoTU5XSlprU29TWEtLLUlpNVVUcjBINWVDQllMS3BUYnNpWXNSM1hKVkRQMmNibnhUdm5vS20ybGxabUFaZldzcnJScVFscUp1b2RraDN0U2JSR2drMElyVURwaFdCcDRzS2xQNXFMcTB5V1JSZWdhYmw0UGtnR3BnU3RTQTEzaHZVVmZYSS1sTW51cjFyZ0E4M3Q2LTVzMDBPcUJMd1p3MzNlamtKX0hiYUJSelBNSXEtS2tWUHdadjk4Tmpvd2pCbng0YlQ4YUREN0daVg?oc=5",
-      "data": "19/12 07:00"
+      "titulo": "Fluminense ainda não procura artilheiro para discutir renovação de contrato - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOa0dFcWx3RXo0bEpwcUVSSTl5d3M3NXVfakZSLXh4cklIYVh0RUxvbFcyS2FIQk12dmwtclh5MEpaZHZFT0pWd3VpQzJWUjhfenF4cDgycUJNNDlaalFsYWRhY2RfdFkxZk5wMFFYdWgzVFRNRXNNOUg1a3VsYy1CVW9iRE05Qm42WXdFdm9JVnRRV04teU5IbzN4Nkt2czBKMzhVMFdsTVJIZVg0ZXd3cjkwRnR0QXBEaWNEbVZiYjhKYjhxM1RtV083S0VjRVJ5enk0cTlmRDRrVUFaMzV4bmdTeHVNTG00dDZGS1FCMFZ1OTJFQmhZQlJR?oc=5",
+      "data": "18/12 16:18"
     },
     {
-      "titulo": "Ex-Fluminense é suspenso por dois anos por doping - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejl5RkViLUQ5c1hXYWo2WFA2dWs4TkV0UDRmWHh0Y0VRMzFYMjdmU1VJT2x3eW15NGJ3U3NaT1FuTmp5YzF5a2EzLVB4QWFybXEtVkF0aFZiVVdPZW40SW9PXzF5cVBxZXBVTnhoX09SdzlQUWNUbmh3aHRCLXFLTGFleS1NckJyTS1MVU1CYzhySnpQaVlXTDNMYm50Yl9YYmNn0gGoAUFVX3lxTE9oOGFRX3hFX2d6dVR2NkMwbnE1NWkxQVlKckwyT3pUOENXMG42eTJOSnMzSDhkN1cwNDM4OGJSeHQ2ZDNGOTZodUcyUG5WYU1IbU5tb3ZuR1NjT19YR0p4TnBiRVppYjZwMzhjV3plWUVwQ2FvQnJIVld5bkxsLWdUQTFBUVRLOGFmaktGV2tUNTA4UWNZX21FaUppRDVfcENyNTdkZjlSRQ?oc=5",
-      "data": "18/12 21:35"
+      "titulo": "Fluminense acerta renovação de Cotrim para o futebol feminino - www.fluminense.com.br",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3JSUFZFVktTcXpQQ1FtcDB3Ym1HS01feHdTTEdpOHBBbWNfUVRPSlo5YjV5bk85eVpXVlFfNEZTczlrbDRuU3Z0VkdObzhpWklmN3BxMDZEd2NPczJqanZib2hYRHdMUVlUZmY2UE5kYk5EOGxTS1FZYVZqRnZfWi14Ui1PQXR1aVZVblJ5dGY2aUVHWVIyN1hOTklRTXZ6?oc=5",
+      "data": "19/12 12:06"
     }
   ],
   "avisos": [
