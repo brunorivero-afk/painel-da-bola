@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "19/12/2026 15:01",
+  "atualizado_em": "19/12/2026 18:50",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,26 +1131,6 @@
     {
       "sport": "volei",
       "date": "2026-12-19",
-      "time": "14:20",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Perugia x Foolad Sirjan",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-19",
-      "time": "16:30",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Mackenzie x Fluminense",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-19",
       "time": "18:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Brusque x Sesc-Flamengo",
@@ -1212,38 +1192,43 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 31.7,
+      "temp_max": 31.8,
       "temp_min": 24.5,
       "chance_chuva": 92,
       "condicao": "Trovoada com granizo"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 30.1,
+      "temp_max": 31.6,
       "temp_min": 23.3,
       "chance_chuva": 67,
-      "condicao": "Pancadas de chuva"
+      "condicao": "Trovoada com granizo"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 28.1,
+      "temp_max": 30.0,
       "temp_min": 19.8,
       "chance_chuva": 94,
-      "condicao": "Trovoada com granizo"
+      "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 29.0,
+      "temp_max": 29.4,
       "temp_min": 19.4,
       "chance_chuva": 94,
-      "condicao": "Trovoada com granizo"
+      "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Marcão poderá voltar ao posto de auxiliar em caso de insucesso como técnico do Fluminense; veja detalhes - ge",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQN0Zhb01jbmVjNFp1VWM5VDFWdEVSS01qZl9OZzNsc1pvT2drcC1MVXB4MjdiUkpwdzN2TGtlOWNSMmU1ZkV5MVV4WkRGd1ZEeVYySW1DLVFwb252MGhBYVhvQldoa1d4T0pVR2l4Z0lRX0ZoTGRkUFNjR3V4d3Z5cGtGNnVRX3U2QXNGbGRvc25JeV80VFFWd0hGWElyS2oxbEdCNG9FemJZVlpnb1lIVVR3aEJQMTJ2RERsb3VYUXkzTFd6RWVJc2dJZGk5UnJ4bDN3a05vUWNpLWVRNHpSUHZhWGxuZ3JKeU9RVTJKUTZNemVrclVpbWFEdGl0SUZFazVJMdIBkwJBVV95cUxNRHhDenNGYUFnQm53NnptV0U4ODN0LTJyRWxWYmNKbmdUWjNOWHFncERXRmxFQ3hCQzdXMUptYi16eTF3YzV5bkl3VXdsQ2k1cUc1RFY1SEdyOU8tcEdnYUNCUUVtcUt3MGJ0TmZYX2tJQllwS2tPU2ZfWFJVdDU3bWJjSnFCcmNqanBWeS0zdzU0UFY5WWpyV1NEeXVEQUZKUURGM0Rfc294VmFRbEN5cXFoZHdTNnp4TGI2MS1rOEF4OGotVWlVZU5jMFlOcjVGUUVVdzZTcjQtMFRVelJIaTVyQzJiN1hhTUd6VmNQblhxYmRKdFI3Z2pNVldjc0ZQdldvenNMYjFRbG1xUmI4aTcxRQ?oc=5",
-      "data": "19/12 15:00"
+      "titulo": "Com nova regra da CBF, Fluminense chega próximo ao limite de jogadores com mais de 23 anos - ge",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZUZ2WEd1c3d2amc1UDFueThXUGUta0p1TWtXcVhNVWh5a1BkQXl6MDF0MlBiTVB0SXNfYXN2UWsxNnotbFFGbHVjbjZoZDQwRlBnNzVwbElWWTh2eFNHN1JkZ1Z6eEVKRzlQeUhyV3I0OE93aUlreDJtNmJHYzVSNGNHbGcxVC1CakRHLWFlb1BGUUQ1a0dWWVpmYnhZTVc3MF9xTHZtSnAxQmlNa3Z1U1RicFJQVzl6VTZKWFdiLThNemFfYWRGeG5JOFRTZU1TZ3A2M3dUM0p3eWRXbkxLSXYyU1BucUNhR2pNakFhbzJSUdIBgAJBVV95cUxOOS02bUhPaTRESjk1cGxsMFpGYk43SlRFbnduQzBKbGY4QlpIT3p3TVBVeEhkdVZNZVFHT3M2RGtmR0RWVUhJaEN1bllGWHhidmdrRE5YM1R5WWdFLU9yTUZRbUZLZTdDMjdFTFNGZUhwLXhQT2JhRWNicXFPc1FuYUtoN0UyME1CazRxTjBfb1E0bG1DbWV6eFQ1U3RvMnpWSGpmZTEza2UzQklTY29zeGJITFQ2aDhralJ4eVRPWm5rdTdrT2Jlc1lXdU9TUGJvQkRPSHVSa3g2YlZpVkd0c2NUeUdabFlEa1BSaWlObHQydlF5ZTNKZWliNHZIR3p3?oc=5",
+      "data": "19/12 18:00"
+    },
+    {
+      "titulo": "Pedro Bial sai em defesa de Hulk no Fluminense e critica torcida: “Isso não existe” - CartaCapital",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMG4xYUIzR2JPMndPdWVCM09sS1QzQmVPY2d0blR3ZTNMcFVRMDhndzNWZEctbzJPTWU5Q3k0WjJPNnowelBfWnZUSDRLRFowWXhCZ0lmYTFJakxCSW1ZOUVHb2lSSmF1Q0RBUUFCcFJTVG5qMlgwYTNTWFNpSHJkR1VxS3V2dndpNnpXQ3VsM19ja2N6VkhJa2xBSkpjTFMxZHo2blU5TU4xWkY0YjhsTHRhSm56ZzNHdnR5Zkp3?oc=5",
+      "data": "19/12 18:01"
     },
     {
       "titulo": "Hulk aceita acordo com Fluminense para diluir salários; entenda - ge",
@@ -1251,19 +1236,14 @@
       "data": "19/12 07:00"
     },
     {
-      "titulo": "Fluminense corta cerca de 20% da folha salarial e mira mais 10% - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX1huMk5mTWJwclFBTHd0MEFXVDhlYU1Gd1BfREJMSmMtM0I4WlFBaHpVXzdRaVp3YUw4enhIdUdWQWJNbGc4TE1fVnZSeTV6b1A4cVdkSFlCOEJhcFBsNUsxU1hOZ2VsN1k0MDgyVzEtOEFidWlsenlnaUFNSU5LR3BXMXNZOUNfX0VfM0xQd091Zw?oc=5",
-      "data": "19/12 13:24"
+      "titulo": "Fluminense alinha acordo com Hulk para reduzir gastos em 2027, diz site - No Ataque",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUl3UnBDbHVzZnE3SWI2eHFxZU9XdWRuNDYyd2pNTUpjZU5WMmh0dlpaSWtpblAzLUNGWS11MjJyVEVQV3BxdUVWOFFwbm5DaFF2WURrRXVBOWhRUzlEUEg1MVJDemdBcUJLVTE2ZVY3Vk1qdmZwQ2JBRXNDakFXVWVXa1Y3cThXMU1QSEQtTV9EN0toYWJXQlJoV0M2ZzJRRjZGX0JuU19sTXZXT3QwbmNTbUQ?oc=5",
+      "data": "19/12 19:48"
     },
     {
       "titulo": "Hulk aceita acordo para diluir salários e aliviar folha do Fluminense em 2027 - O Tempo",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUnNKMU9EUThXdDloaVpsazg0WVMtVVJnRWNjVVUzNjhubTVTYmh2REVoYXVsNkx6cnNnTFdWaEFWYlB6VF9sLVZ6V1MxLV82TVMwZG1scTZYdG9LUm8yTXpZdVRWc3RrNThXbXE2WEJJLWJIbkxGdmZUaGdZa2E4bmhwTkZUZlNTU2E3OTJuU3hiRHpObVVlYUtDNGx6cVFTSllRRXRsM21ldldhWUE1UGJRT28tbnNQdDRMclhXSk1HN3hScm9Fb3F1MVBid3RzNjU4Tw?oc=5",
       "data": "19/12 13:42"
-    },
-    {
-      "titulo": "Palmeiras prioriza Danilo, mas monitora dupla do Fluminense - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYW02RVdzOEg0enJfSUFWTVpWLWVrUnQ4NjNncG1MbFc5ZTJXaVRfUDAzbXNIUlpRSkdCX3lKdzNCTDduajdBckIyREJZTWNFeGtPSThVR0QwckxZYUJ0cjJjRS1CTHJ5Um8xM3Ryc0ZEa1JPaUVMNGIyUkwzU2V0dVNMZ2psM3JfWkVkYkZ4Ql9qeS01eGl5MG9MVHk0S04yV3FJ?oc=5",
-      "data": "19/12 15:35"
     }
   ],
   "avisos": [
