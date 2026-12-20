@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "19/12/2026 21:23",
+  "atualizado_em": "20/12/2026 02:51",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,17 +1130,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-19",
-      "time": "20:30",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Paulistano Barueri x Osasco",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "time": "18:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Monte Carmelo x Goiás",
@@ -1150,7 +1140,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Minas x Praia Clube",
@@ -1160,7 +1150,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Brusque x Sesi-Bauru",
@@ -1170,7 +1160,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Norde Vôlei x Minas",
@@ -1182,38 +1172,48 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 31.8,
-      "temp_min": 24.5,
-      "chance_chuva": 92,
+      "temp_max": 33.1,
+      "temp_min": 25.2,
+      "chance_chuva": 90,
       "condicao": "Trovoada com granizo"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 31.6,
-      "temp_min": 23.3,
-      "chance_chuva": 67,
+      "temp_max": 31.0,
+      "temp_min": 24.8,
+      "chance_chuva": 81,
       "condicao": "Trovoada com granizo"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 30.0,
-      "temp_min": 19.8,
-      "chance_chuva": 94,
+      "temp_max": 29.5,
+      "temp_min": 21.5,
+      "chance_chuva": 100,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 29.4,
-      "temp_min": 19.4,
-      "chance_chuva": 94,
+      "temp_max": 30.3,
+      "temp_min": 20.5,
+      "chance_chuva": 100,
       "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Fluminense conhece tabela do Brasileirão 2027; veja os jogos - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSE1BQVRPMXlfcVR0M1VhMjZXWm4zdjRTUXRwN3hTdTVWdEhTMXlZYm5PbmZSZFJmVEY2eTB6LWd1YlBRVXNtWE10VWt3bU5wemhCOUplTm85RGkyY2RXLXlqR0Y1R1FvY2lkQ2ZsNFpYQkhycUtmdGZmVmFwQ3N5ZXF6YWMwTG9LZUV4RzdFeEVPYjVCdEI2X3cxQzdnZ2RxUHc?oc=5",
-      "data": "19/12 22:26"
+      "titulo": "Hulk aceita acordo com Fluminense para diluir salários; entenda - ge",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc3V1WkZ2QUlrRzJNajRocS1JNVo5Yk1OSTB5WXUwSF9jeEs3MFRFUUNkcTM4NnZUbXZJNWJxbWRIVXh4ZzY5dmZMcXZGdXkzbWt1Ym5TZVo2YV9SNlRpTUJKSWJFc1ZaQVFsNGFmbGNibnBQQW53QmxPdFlvcUFoLW9NNUNCLUdoTld0aTBVTUswUXBlam5JVWZ5dzdKeC1BSEhIcjNyN3U0MFpBRHZIWkt2QkVMS3B1dmlhejJkeWd1Q1JTbGdCWjd5bTZnQdIB3AFBVV95cUxPUFppdGpJcUZHWENGT2NBYm45OE5SWlNtRE4yR0prZzJrc2Q3cUxhWHlCZ3hKUkhaS0pwY0M3bVdDM2pua280M2ZfWmtvbUVIek5BU0hfWWlsSWdtS1lvTWZoalJYS0kwRDRTcWhkWjBNa2hVRVdZRW55Vk5DN2o5bzNlMENJNlIxOE1TdU5QandFNXpEXzZJaXh3bi1oZkRJTGcyM1hKMVI2LUpickhoQW12Z3JHeWtiZ3dpODdtS1ZmUkJtMlN3R1h3dVlPZFFFRzFQVXozbzYwMHd6?oc=5",
+      "data": "19/12 07:00"
+    },
+    {
+      "titulo": "Hulk aceita diluir salários e ajuda Fluminense a cortar folha; entenda acordo - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ19HYXRNdXNWb3RIaFFTSkN4WlB0dFBXbG8wRGpOa1M2N0diVi1VblBqU3RCUWEtLU5XVVQ0Tmo1a05jVWgzMUx2ZlU2RE9MUGhqVXdoQkhqTGpZdm9lZXpuYTBtVEFMQklaTVoxLUJqUnp3SlY4TXdyc3FmM0NyTVdNa1M1WU9QSV9vcTZxRWNHWHI1aDNxLWxHWFU3RGo1Tl85ajJR?oc=5",
+      "data": "19/12 13:28"
+    },
+    {
+      "titulo": "Fluminense vai embolsar valor expressivo graças a Canobbio - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZWZndk1fY3dMZzlhVk56cFUyaEl3a25nVmdxcGxRWGNJQ1ZLMzZEejNrMTFFNUZFTC1yOVlGTC01Tkc5SzNJOWk0alJQME1wRjhqSFR4Nlhma2dQZWw3bkxCNVVFNlpUZDRlUk9DczhsWklFQWVHQm1GZDhEaG55UmhncWM3YldOQ29HREdoWEV6cWdxS05IWkw1aVlkMGhLcWFyZlZPX0VHRm41Y000ZkxHMnIwNVA3YUJZWGxTSVRWUm9MOHVkenNRUDFjZENZUzdTcnBtZ1AxaW9ncWc3cV9lUQ?oc=5",
+      "data": "20/12 01:28"
     },
     {
       "titulo": "CBF divulga tabela do Brasileirão 2027; Saiba contra quem o Fluminense estreia - NETFLU",
@@ -1221,19 +1221,9 @@ window.PAINEL_DATA = {
       "data": "19/12 21:44"
     },
     {
-      "titulo": "Fluminense estreia contra o Mirassol no Brasileirão de 2027 - UOL",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPY2pSM2JCajhiWk5BM2x5bGVGajVfRzJIdEk5aGtjWWRZQU52SDk1Smx6Qzd2TU53bDVXa2Y1WXdyTnIzMjdLU2lWM1gtUldMZHBJVG4wRm4yWkZKM2tpN3otbWtzRWxrYXpMdFhQanhrc2RoR0tsNUgyUm9QQk55aUU3bjNRT3BkSU9FeGhoNjVZazhFR2VOellJdW52ako3M0trVU1ZY0NkZzAwa1BWT2EtZkwtYk5XWVhxX2ZLdGFEdjVmVHFLWHVTMzl5N3pRQURaNnRhaWhEenZGQzhPUUZCdw?oc=5",
-      "data": "19/12 22:40"
-    },
-    {
-      "titulo": "Hulk aceita acordo com Fluminense para diluir salários; entenda - ge",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc3V1WkZ2QUlrRzJNajRocS1JNVo5Yk1OSTB5WXUwSF9jeEs3MFRFUUNkcTM4NnZUbXZJNWJxbWRIVXh4ZzY5dmZMcXZGdXkzbWt1Ym5TZVo2YV9SNlRpTUJKSWJFc1ZaQVFsNGFmbGNibnBQQW53QmxPdFlvcUFoLW9NNUNCLUdoTld0aTBVTUswUXBlam5JVWZ5dzdKeC1BSEhIcjNyN3U0MFpBRHZIWkt2QkVMS3B1dmlhejJkeWd1Q1JTbGdCWjd5bTZnQdIB3AFBVV95cUxPUFppdGpJcUZHWENGT2NBYm45OE5SWlNtRE4yR0prZzJrc2Q3cUxhWHlCZ3hKUkhaS0pwY0M3bVdDM2pua280M2ZfWmtvbUVIek5BU0hfWWlsSWdtS1lvTWZoalJYS0kwRDRTcWhkWjBNa2hVRVdZRW55Vk5DN2o5bzNlMENJNlIxOE1TdU5QandFNXpEXzZJaXh3bi1oZkRJTGcyM1hKMVI2LUpickhoQW12Z3JHeWtiZ3dpODdtS1ZmUkJtMlN3R1h3dVlPZFFFRzFQVXozbzYwMHd6?oc=5",
-      "data": "19/12 07:00"
-    },
-    {
-      "titulo": "Fluminense alinha acordo com Hulk para reduzir gastos em 2027, diz site - No Ataque",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUl3UnBDbHVzZnE3SWI2eHFxZU9XdWRuNDYyd2pNTUpjZU5WMmh0dlpaSWtpblAzLUNGWS11MjJyVEVQV3BxdUVWOFFwbm5DaFF2WURrRXVBOWhRUzlEUEg1MVJDemdBcUJLVTE2ZVY3Vk1qdmZwQ2JBRXNDakFXVWVXa1Y3cThXMU1QSEQtTV9EN0toYWJXQlJoV0M2ZzJRRjZGX0JuU19sTXZXT3QwbmNTbUQ?oc=5",
-      "data": "19/12 19:48"
+      "titulo": "Com nova regra da CBF, Fluminense chega próximo ao limite de jogadores com mais de 23 anos - ge",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZUZ2WEd1c3d2amc1UDFueThXUGUta0p1TWtXcVhNVWh5a1BkQXl6MDF0MlBiTVB0SXNfYXN2UWsxNnotbFFGbHVjbjZoZDQwRlBnNzVwbElWWTh2eFNHN1JkZ1Z6eEVKRzlQeUhyV3I0OE93aUlreDJtNmJHYzVSNGNHbGcxVC1CakRHLWFlb1BGUUQ1a0dWWVpmYnhZTVc3MF9xTHZtSnAxQmlNa3Z1U1RicFJQVzl6VTZKWFdiLThNemFfYWRGeG5JOFRTZU1TZ3A2M3dUM0p3eWRXbkxLSXYyU1BucUNhR2pNakFhbzJSUdIBgAJBVV95cUxOOS02bUhPaTRESjk1cGxsMFpGYk43SlRFbnduQzBKbGY4QlpIT3p3TVBVeEhkdVZNZVFHT3M2RGtmR0RWVUhJaEN1bllGWHhidmdrRE5YM1R5WWdFLU9yTUZRbUZLZTdDMjdFTFNGZUhwLXhQT2JhRWNicXFPc1FuYUtoN0UyME1CazRxTjBfb1E0bG1DbWV6eFQ1U3RvMnpWSGpmZTEza2UzQklTY29zeGJITFQ2aDhralJ4eVRPWm5rdTdrT2Jlc1lXdU9TUGJvQkRPSHVSa3g2YlZpVkd0c2NUeUdabFlEa1BSaWlObHQydlF5ZTNKZWliNHZIR3p3?oc=5",
+      "data": "19/12 18:00"
     }
   ],
   "avisos": [
