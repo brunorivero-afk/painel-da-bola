@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "20/12/2026 08:32",
+  "atualizado_em": "20/12/2026 13:44",
   "jogos": [
     {
       "sport": "futebol",
@@ -1172,58 +1172,58 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 31.7,
-      "temp_min": 24.0,
+      "temp_max": 34.4,
+      "temp_min": 23.8,
       "chance_chuva": 73,
       "condicao": "Garoa"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 31.9,
-      "temp_min": 24.1,
-      "chance_chuva": 62,
+      "temp_max": 32.4,
+      "temp_min": 23.5,
+      "chance_chuva": 67,
       "condicao": "Pancadas de chuva"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 28.2,
-      "temp_min": 20.3,
-      "chance_chuva": 95,
+      "temp_max": 28.1,
+      "temp_min": 20.2,
+      "chance_chuva": 93,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 29.2,
-      "temp_min": 19.0,
-      "chance_chuva": 91,
+      "temp_max": 28.8,
+      "temp_min": 18.6,
+      "chance_chuva": 89,
       "condicao": "Trovoada com granizo"
     }
   ],
   "noticias": [
     {
-      "titulo": "Savarino, do Fluminense, é o vice-artilheiro do Maracanã em 2026, atrás de Pedro, do Flamengo; veja os gols - ge",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcmhGTEZJSmRFNWs0ckIwdWdpWm9IUHc1bFI2LXFTY0RscHU2OHdnOVBHQm9lZk5KZUx1Y0JWU1BNT201STNXUC13TVNDMm1uNWVXX0tJNTJ6ZFljcWd3VHZyYzBpcDMzRnJnZ2FaaF8wQkxDdF9iQkRuNEk4LU5mNWpseG9jUXhueWY3WWs1bG5UQm4ycnNFQ09aNVhUQ1cyaHRndEJoblV2aldaMFRVdkpzTWJxR0Z6Ymc3WnJRaEZNYmF0MmdZUUFfMXJJQVdBam5RQTdGOExhTWNsdFR3ZnE5bUhHYktyZWhRRW9KclpXYWxBaHhwWE1fUEVId0JoLVhR?oc=5",
-      "data": "20/12 07:00"
+      "titulo": "Martinelli, Hércules, John Kennedy, Canobbio, Savarino, Guilherme Arana, Riquelme, Rodrigo Castillo, Kevin Serna, Freytes, Luciano Acosta, Julián Millán, Ignácio e Soteldo: os 14 jogadores mais valiosos do Fluminense e até quando possuem contrato - Terra",
+      "link": "https://news.google.com/rss/articles/CBMizANBVV95cUxOYmR4bDFDTmQtMDJtbzhVaS1tb0lCaTJ5SGJDd3ctSzhOUV94QVJqMTQ0SWozeUg0dWQtZGI5eGx2cEJyTnNHTWhtNkR6RXI3czZWSHpPM25JNEs5WkV6YWRFOTFpQVRiOE43bDdybXc3cnFSc3ZkUDdMNUEyQ0JIZGhzNERxYkNOY0xSMllvUG9JYUp2RFFsWnRldno3a1JRMDNCWkU4SVJha19qQXBncGY1YnU3bHk3NUsyX3N4MzFNOWFPNVZ4NlFVd3RadTU2UkdwdkVQWkxLNW0xbEVhQVVmZGNPY05kWEJwR2Rnc2NFSHc5RDUzTThCZG5WZTE0QXowYUtPQklMVkxxejdLWHpsQk1LSHd0b0Q2UlNJcWJxUTZDYnNlZWdWM3k1V0JkWVZsdkdvakxubHJfVUhMQmpqcjZzV3FUWWJ6VHUwSU1wUjYtT1h1cVVnWUp4cXc1SHM5OXVNMWNaVWFFbzhicklMOTFzeU9JbFJnZHNhOTdHWmR6ZENOdnEwWUF1cWZBd2RVZl9MMUZJc3Q4R0xDSTc3UnJUMmlGMUEyQXluRXpuQXdxNjhDV1RHMmc1a2FMRmpqdG1zQUFGd0F0?oc=5",
+      "data": "20/12 15:11"
     },
     {
-      "titulo": "Salário de Soteldo contrasta com cortes no Fluminense; entenda - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdW13MzFsWHNVSGJOUkxaSWVfVDh4UG9aQnRKSFlQRzBJZUxJMUs3QkMzZ2owSmRwRnFVZEszd3owTVFwTFh2dGhMSUJHX2dhemIzXy1GRFE2XzJFcHdYYk55SG1EemlmWS10dnIxZElKUmNpUzJxZGNPb1JodUFCLTIzYWV0N0s5T3d0dVdEb04ta0h5UFhmSXpOcnJ1MF9tQjRRQVJuU2FsVWVQZU1tRDNRcVcyY0FNa01UaThiNzNsV0laT1hXcVBDbnFpaUI5N0tIcjAxSHZJTVVsZFp3R3d3Mjg0T2s?oc=5",
-      "data": "20/12 10:20"
+      "titulo": "Fluminense acerta renovação de cinco jogadoras do futebol feminino - ge",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSXB2dHZ1SE9xZ0dsRDk4WmJMQzBtME9RX3FNY1FZbnRMWFdaQVF2djBSVTJuM1FhSWIwMHYyeVg3X1ZiQnV6dUtIeWViRUNob01qanpGUFlwZTJvUWQwSERibmJ0ekNlai1Ld1l6Rkl4WGM3c3hoeUN0QkR0bDlVNzliT0VEYjN3Z1VQMmdwcE5xdzNjRC1ITlZnUUZVVk44a21BV0VQZ1lQdGd6QUx1aHlwU3ZzOTloMFMtdlJpMldKMUVVMkMtMnVHNlBma2Nrd3Y40gHiAUFVX3lxTE5aaTdTc3hHNHo0eFh2ZXk2dzJkZ2RwRTk5Nzh0QlViaHhIYlJoc21YMG5EUG5OZUFJQl85ZnZtdDh1UFZDaTJLeF9xQnY5bFZoalRISmJmcFJKM2xGTFRfdHVOSHl5MVUyaU1aN0VEb2RacmpIaXJFTFBJSzRsVFNENThkN2FRaDhpcDBFTWNiMEZOMEdOSHY2LURDREVPb3ZrQ1ozQlpLYUpmZE5DVTRDT3dnVFRaODJ6M25rNE4wWDB6TlZNYW1aSVo1ODhYNDlseG1vajJkMkNkaERTRmRRcEE?oc=5",
+      "data": "20/12 15:00"
     },
     {
-      "titulo": "Fluminense conhece a ordem dos confrontos no Brasileirão de 2027 - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN1BpVmZlSVpIZmRIZS0yVmRYYjVUTHk2S3ZYWU1tWjM3aktiRktQX0ZjMkltR3BIQWlqcUFiMVZoX0hROXp6bV9qUklOTXlrSFlxNGd5TXBXTDNTbzFvQkd5VjVEaEtQaFhNVVo4LVpYcWxHY0F5V3dZNnBkLUJ1bVNlNEZjMWNBbWpqOUUtcnF2OG1Ra2VlN3pGQkVPYk91ZC1pdEVVQ1NBb3lPRlU0TEZZR1pIc04tVV9JMFRnZWU4WUlEZVd5UFYtNGhSVUxSVHVXR0k5LUV3d2tzUXE4T1lWOWpWeGk4YjFV?oc=5",
-      "data": "19/12 22:59"
-    },
-    {
-      "titulo": "CBF divulga tabela do Brasileirão 2027; Saiba contra quem o Fluminense estreia - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMl8yeFR6VW96ZzNneExSYnVGdkw3NVBIc2NvZHBQaHo2c0Q4N2R1ZVZxUFdqcmNXQlN3enoyOGtDZjRqb0s5WXVtdDRxamZIaGF6WDd5dUd1WW5ETE1CM1RzTi1NaEktQnRPdkxxSlNYYWFEajZjcXBuXzRCRF9pNVdLQTI4d1pzbndUdkpTMmVkR2VvVWNMeF9zWTdTNzJwMnJ6MU5XQQ?oc=5",
-      "data": "19/12 21:44"
+      "titulo": "Saiba quando o Fluminense deve renovar com John Kennedy - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS1ByNkVUeGVEeFdiZWU0bHNCWUhRZmJFTll3Wk8yM0k3dE1sSkJzOG5tYmhySTZSM1dfVkQ5NXBPbUE3b09RcGVzTDZrX2VwSmhDbXBicjdXQ05KOE5OcFAxOGotcWRGakVrRWdXdmdNempoeXpWSXR4ZEtxSzFXVExn?oc=5",
+      "data": "20/12 14:48"
     },
     {
       "titulo": "Fluminense conhece tabela do Brasileirão 2027; veja os jogos - LANCE!",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSE1BQVRPMXlfcVR0M1VhMjZXWm4zdjRTUXRwN3hTdTVWdEhTMXlZYm5PbmZSZFJmVEY2eTB6LWd1YlBRVXNtWE10VWt3bU5wemhCOUplTm85RGkyY2RXLXlqR0Y1R1FvY2lkQ2ZsNFpYQkhycUtmdGZmVmFwQ3N5ZXF6YWMwTG9LZUV4RzdFeEVPYjVCdEI2X3cxQzdnZ2RxUHc?oc=5",
       "data": "19/12 22:26"
+    },
+    {
+      "titulo": "Pedro Bial sai em defesa de Hulk no Fluminense e critica torcida: “Isso não existe” - CartaCapital",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMG4xYUIzR2JPMndPdWVCM09sS1QzQmVPY2d0blR3ZTNMcFVRMDhndzNWZEctbzJPTWU5Q3k0WjJPNnowelBfWnZUSDRLRFowWXhCZ0lmYTFJakxCSW1ZOUVHb2lSSmF1Q0RBUUFCcFJTVG5qMlgwYTNTWFNpSHJkR1VxS3V2dndpNnpXQ3VsM19ja2N6VkhJa2xBSkpjTFMxZHo2blU5TU4xWkY0YjhsTHRhSm56ZzNHdnR5Zkp3?oc=5",
+      "data": "19/12 18:01"
     }
   ],
   "avisos": [
