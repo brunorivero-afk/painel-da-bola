@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "20/12/2026 13:44",
+  "atualizado_em": "20/12/2026 17:24",
   "jogos": [
     {
       "sport": "futebol",
@@ -1172,58 +1172,58 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 34.4,
+      "temp_max": 34.2,
       "temp_min": 23.8,
       "chance_chuva": 73,
-      "condicao": "Garoa"
-    },
-    {
-      "cidade": "Araruama",
-      "temp_max": 32.4,
-      "temp_min": 23.5,
-      "chance_chuva": 67,
       "condicao": "Pancadas de chuva"
     },
     {
+      "cidade": "Araruama",
+      "temp_max": 33.5,
+      "temp_min": 23.5,
+      "chance_chuva": 67,
+      "condicao": "Trovoada com granizo"
+    },
+    {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 28.1,
+      "temp_max": 28.2,
       "temp_min": 20.2,
       "chance_chuva": 93,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 28.8,
+      "temp_max": 29.3,
       "temp_min": 18.6,
       "chance_chuva": 89,
-      "condicao": "Trovoada com granizo"
+      "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "Martinelli, Hércules, John Kennedy, Canobbio, Savarino, Guilherme Arana, Riquelme, Rodrigo Castillo, Kevin Serna, Freytes, Luciano Acosta, Julián Millán, Ignácio e Soteldo: os 14 jogadores mais valiosos do Fluminense e até quando possuem contrato - Terra",
-      "link": "https://news.google.com/rss/articles/CBMizANBVV95cUxOYmR4bDFDTmQtMDJtbzhVaS1tb0lCaTJ5SGJDd3ctSzhOUV94QVJqMTQ0SWozeUg0dWQtZGI5eGx2cEJyTnNHTWhtNkR6RXI3czZWSHpPM25JNEs5WkV6YWRFOTFpQVRiOE43bDdybXc3cnFSc3ZkUDdMNUEyQ0JIZGhzNERxYkNOY0xSMllvUG9JYUp2RFFsWnRldno3a1JRMDNCWkU4SVJha19qQXBncGY1YnU3bHk3NUsyX3N4MzFNOWFPNVZ4NlFVd3RadTU2UkdwdkVQWkxLNW0xbEVhQVVmZGNPY05kWEJwR2Rnc2NFSHc5RDUzTThCZG5WZTE0QXowYUtPQklMVkxxejdLWHpsQk1LSHd0b0Q2UlNJcWJxUTZDYnNlZWdWM3k1V0JkWVZsdkdvakxubHJfVUhMQmpqcjZzV3FUWWJ6VHUwSU1wUjYtT1h1cVVnWUp4cXc1SHM5OXVNMWNaVWFFbzhicklMOTFzeU9JbFJnZHNhOTdHWmR6ZENOdnEwWUF1cWZBd2RVZl9MMUZJc3Q4R0xDSTc3UnJUMmlGMUEyQXluRXpuQXdxNjhDV1RHMmc1a2FMRmpqdG1zQUFGd0F0?oc=5",
-      "data": "20/12 15:11"
+      "titulo": "Alerta ligado! Veja os jogadores do Fluminense que ficarão em fim de contrato na temporada 2027 - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT0k2M2UwNkQ0TFh2NlNybHBtQzZqWWJIaTB0bUFJRHBUTzhTVWJNcFdkYS1XZklVaE1UT3FSckxCbU9fTmlTRExuT3Npems0OWxUMkFDSTA1RFljYS0tZE1jWlM3S2Q3ZERKWmpEa28tWi1PbDF1OXRPSlBjMHRSUWxuOV8yUWRTT0U0czRzZlVxTEtoQ0JUbGJYWUVLaS1sTERjZG0zeXBvZC1RVnptWllCLUpfb3FWaXY0NnpR?oc=5",
+      "data": "20/12 11:32"
     },
     {
-      "titulo": "Fluminense acerta renovação de cinco jogadoras do futebol feminino - ge",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSXB2dHZ1SE9xZ0dsRDk4WmJMQzBtME9RX3FNY1FZbnRMWFdaQVF2djBSVTJuM1FhSWIwMHYyeVg3X1ZiQnV6dUtIeWViRUNob01qanpGUFlwZTJvUWQwSERibmJ0ekNlai1Ld1l6Rkl4WGM3c3hoeUN0QkR0bDlVNzliT0VEYjN3Z1VQMmdwcE5xdzNjRC1ITlZnUUZVVk44a21BV0VQZ1lQdGd6QUx1aHlwU3ZzOTloMFMtdlJpMldKMUVVMkMtMnVHNlBma2Nrd3Y40gHiAUFVX3lxTE5aaTdTc3hHNHo0eFh2ZXk2dzJkZ2RwRTk5Nzh0QlViaHhIYlJoc21YMG5EUG5OZUFJQl85ZnZtdDh1UFZDaTJLeF9xQnY5bFZoalRISmJmcFJKM2xGTFRfdHVOSHl5MVUyaU1aN0VEb2RacmpIaXJFTFBJSzRsVFNENThkN2FRaDhpcDBFTWNiMEZOMEdOSHY2LURDREVPb3ZrQ1ozQlpLYUpmZE5DVTRDT3dnVFRaODJ6M25rNE4wWDB6TlZNYW1aSVo1ODhYNDlseG1vajJkMkNkaERTRmRRcEE?oc=5",
-      "data": "20/12 15:00"
+      "titulo": "Jornal espanhol chama joia do Fluminense de \"novo Marcelo\" e aponta interesse de gigantes europeus - ge",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcnNVVV9IRG83ZDBJLW5hRHBWRXg0OFQwUkctTmtVNzNCaDMzRHVWSm5GbFlaRGVxbXdsUUhEakxsUmItQjhnTTMxZXlPV3Vza042dE9vM2FLaXZWM2FmbXhBV2djUHVVX3hSUjBpSU1NQ25qMlQ0MmVvMDhxZ24zRTVsM0ZOTTI3ak91SGJKd2pISFI5UjdHSXNKVXlSRXcxWUJUVmowTG9wakxKdXZ1VHBDRHcxNFRyTFgzTTBtZ1FINk1qWW53eEdoSzlHUl9teG96ekJ4cU9HcnB5RWtweXJUd1Ytd2F3cHM1TjJRelRVWXNORGdvbDlvc9IBigJBVV95cUxNbDNoNXd2SVk5VWtDTkprWWhDT1JFTmZuVjI3STZrNnRVOWd3OTJlVjVveU5tellQSl9OSHloNXlSaEh6bDFTUGZLeFlURU1FTk5XWHdnWF90a3VlcWlUcjhyaDRUZGxGV0hHRUQ0X2VPV2czNlIzLTI0Z1d0N1hhRXY2SDFGTFJKMENPSWZSa1NHa0NSWkw5cUJZYWJTeF9FZW1WUWZJV19kZm5hOE56bnU5RnlmOVdkSm5rWE1qbnloT0h5NUwtNldFOHNrYjlSclUyaEJUbWxqSlBsMDRGdkxXb3RjZ05VT1lLazh2THJBYzl2bG83UWNtcy02QTJ6dzBiZHJVMGZ0QQ?oc=5",
+      "data": "20/12 16:41"
     },
     {
-      "titulo": "Saiba quando o Fluminense deve renovar com John Kennedy - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS1ByNkVUeGVEeFdiZWU0bHNCWUhRZmJFTll3Wk8yM0k3dE1sSkJzOG5tYmhySTZSM1dfVkQ5NXBPbUE3b09RcGVzTDZrX2VwSmhDbXBicjdXQ05KOE5OcFAxOGotcWRGakVrRWdXdmdNempoeXpWSXR4ZEtxSzFXVExn?oc=5",
-      "data": "20/12 14:48"
+      "titulo": "Marcão poderá voltar ao posto de auxiliar em caso de insucesso como técnico do Fluminense; entenda - ge",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQN0Zhb01jbmVjNFp1VWM5VDFWdEVSS01qZl9OZzNsc1pvT2drcC1MVXB4MjdiUkpwdzN2TGtlOWNSMmU1ZkV5MVV4WkRGd1ZEeVYySW1DLVFwb252MGhBYVhvQldoa1d4T0pVR2l4Z0lRX0ZoTGRkUFNjR3V4d3Z5cGtGNnVRX3U2QXNGbGRvc25JeV80VFFWd0hGWElyS2oxbEdCNG9FemJZVlpnb1lIVVR3aEJQMTJ2RERsb3VYUXkzTFd6RWVJc2dJZGk5UnJ4bDN3a05vUWNpLWVRNHpSUHZhWGxuZ3JKeU9RVTJKUTZNemVrclVpbWFEdGl0SUZFazVJMdIBkwJBVV95cUxNRHhDenNGYUFnQm53NnptV0U4ODN0LTJyRWxWYmNKbmdUWjNOWHFncERXRmxFQ3hCQzdXMUptYi16eTF3YzV5bkl3VXdsQ2k1cUc1RFY1SEdyOU8tcEdnYUNCUUVtcUt3MGJ0TmZYX2tJQllwS2tPU2ZfWFJVdDU3bWJjSnFCcmNqanBWeS0zdzU0UFY5WWpyV1NEeXVEQUZKUURGM0Rfc294VmFRbEN5cXFoZHdTNnp4TGI2MS1rOEF4OGotVWlVZU5jMFlOcjVGUUVVdzZTcjQtMFRVelJIaTVyQzJiN1hhTUd6VmNQblhxYmRKdFI3Z2pNVldjc0ZQdldvenNMYjFRbG1xUmI4aTcxRQ?oc=5",
+      "data": "19/12 15:00"
     },
     {
-      "titulo": "Fluminense conhece tabela do Brasileirão 2027; veja os jogos - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSE1BQVRPMXlfcVR0M1VhMjZXWm4zdjRTUXRwN3hTdTVWdEhTMXlZYm5PbmZSZFJmVEY2eTB6LWd1YlBRVXNtWE10VWt3bU5wemhCOUplTm85RGkyY2RXLXlqR0Y1R1FvY2lkQ2ZsNFpYQkhycUtmdGZmVmFwQ3N5ZXF6YWMwTG9LZUV4RzdFeEVPYjVCdEI2X3cxQzdnZ2RxUHc?oc=5",
-      "data": "19/12 22:26"
+      "titulo": "Thiago Silva fala sobre carreira como treinador e projeta Fluminense para 2027: 'Começar a programar' - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcVlONVpic0RuNElIVUxPang3Mkp4ZXZxZ1RxS0ZlbVJDZmY3R3YyOXBnMkpfMXNRN1JKVlN5RkI4UDNPNk5Vc1QzdVJESkRGWmh0MzNOYXRucENGYTNCNVRDM1M5Wk85TndNel9YYmVReVVkc2YzQ0hmOEFCamo2WVRYd0E1ZU15eTV4T2luN0lEV1ltcklDX3hUUkVULVVXLVdfQlJUOVhJT1dGZDE2X052ZEM3cTNJQWV5U2kweFV5eHRTUG9UVW5JTm90akw5NkVqOGhn?oc=5",
+      "data": "20/12 20:13"
     },
     {
-      "titulo": "Pedro Bial sai em defesa de Hulk no Fluminense e critica torcida: “Isso não existe” - CartaCapital",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMG4xYUIzR2JPMndPdWVCM09sS1QzQmVPY2d0blR3ZTNMcFVRMDhndzNWZEctbzJPTWU5Q3k0WjJPNnowelBfWnZUSDRLRFowWXhCZ0lmYTFJakxCSW1ZOUVHb2lSSmF1Q0RBUUFCcFJTVG5qMlgwYTNTWFNpSHJkR1VxS3V2dndpNnpXQ3VsM19ja2N6VkhJa2xBSkpjTFMxZHo2blU5TU4xWkY0YjhsTHRhSm56ZzNHdnR5Zkp3?oc=5",
-      "data": "19/12 18:01"
+      "titulo": "Fluminense oficializa Marcão como técnico para 2027 - iG Esportes",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc205MFppc2dLZFV4UEhLNzNnVmdUaThONjk0RjN5SkxqR0I5al9tTTlzQmExT2VJNldwcEE2eXptaVFjWEhQaFJ5bnZHRjFidnROS0hJUklnaGhyNGlVeWN3NmpCTGtJaGEtWGNBQTRHX3daRWYzNXFJb09QZDBmOEdCUDF2NnVQOWcyX1JyeENMUdIBlwFBVV95cUxOblk0X0RWS1ZsazJ4Z3VZcHEtc1ZNbXZZMlR4TVJwYWtBeGlOZUdQUlRlZU5xYi1jbTdfcWk1SEpmRm96b245VkVrMHkxNGR6WVI2TjFGdXNqMGo1VnVpQ0UtT1RwMklpaWo5NmNPR3FCd1VKLTNNYVowWUotN1JpVlFPcE1xX0xtR291RENxM1ZTQnUyUngw?oc=5",
+      "data": "18/12 21:58"
     }
   ],
   "avisos": [
