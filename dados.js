@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "21/12/2026 03:47",
+  "atualizado_em": "21/12/2026 13:32",
   "jogos": [
     {
       "sport": "futebol",
@@ -1172,9 +1172,9 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 30.0,
-      "temp_min": 24.9,
-      "chance_chuva": 18,
+      "temp_max": 30.1,
+      "temp_min": 24.6,
+      "chance_chuva": 8,
       "condicao": "Nublado"
     },
     {
@@ -1193,41 +1193,43 @@ window.PAINEL_DATA = {
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 29.3,
-      "temp_min": 21.0,
-      "chance_chuva": 100,
-      "condicao": "Trovoada com granizo"
+      "temp_max": 29.7,
+      "temp_min": 20.2,
+      "chance_chuva": 77,
+      "condicao": "Trovoada"
     }
   ],
   "noticias": [
     {
-      "titulo": "CBF divulga tabela do Brasileirão 2027; Saiba contra quem o Fluminense estreia - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMl8yeFR6VW96ZzNneExSYnVGdkw3NVBIc2NvZHBQaHo2c0Q4N2R1ZVZxUFdqcmNXQlN3enoyOGtDZjRqb0s5WXVtdDRxamZIaGF6WDd5dUd1WW5ETE1CM1RzTi1NaEktQnRPdkxxSlNYYWFEajZjcXBuXzRCRF9pNVdLQTI4d1pzbndUdkpTMmVkR2VvVWNMeF9zWTdTNzJwMnJ6MU5XQQ?oc=5",
-      "data": "19/12 21:44"
+      "titulo": "Alerta ligado! Veja os jogadores do Fluminense que ficarão em fim de contrato na temporada 2027 - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT0k2M2UwNkQ0TFh2NlNybHBtQzZqWWJIaTB0bUFJRHBUTzhTVWJNcFdkYS1XZklVaE1UT3FSckxCbU9fTmlTRExuT3Npems0OWxUMkFDSTA1RFljYS0tZE1jWlM3S2Q3ZERKWmpEa28tWi1PbDF1OXRPSlBjMHRSUWxuOV8yUWRTT0U0czRzZlVxTEtoQ0JUbGJYWUVLaS1sTERjZG0zeXBvZC1RVnptWllCLUpfb3FWaXY0NnpR?oc=5",
+      "data": "20/12 11:32"
     },
     {
-      "titulo": "Fluminense renova com cinco atletas do elenco principal; saiba quais - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONWtqaHJrNFM1NE13aHJwV3QyNHR5OEhIRmQ5SVZJbHBEX1pfeE9KazZsTWFTT3ZoVFNTWTFxa2w4WkJGM3NRUVUyQzZJTlZyc0FyZjZHMWlGcW9aaGxoWkVIM2tXNFcxcWptMVZGYWJMbjJBWkNTS3hEQXdaa0tiWm5JRFlMTWNIMlVDUHhWSjVtNy02NlA5S29ZdXhwMUpCWXh0RjJWZHUtcEs1Y21BZ3JscWU5dmRBWElWVWx3ZmIyRldWZWVsQW82Y25OYjl3cEcwblc3a0JGbUpjSGFzZjhyOWhodGwtUlVqT3VLbw?oc=5",
-      "data": "20/12 16:43"
+      "titulo": "Fluminense se aproxima de meta de redução salarial para 2027 - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTVBiSkpIcnlDOHZuOGYzVm1NS3A0Y21sMm1Yc1Z5VTdtb0tLTVBrdkxnbEw4d0pMQURTNTg3T0xzbS01eHlVeGlDM1A3NkdIbk1yaU1wNWFRX1c1dF83MlZGNjlWWjFRQUMzU0loTDJrcXlicEhqd3RYQ0drTHRqbThIUmFhdEliV3FlOFZwajMteW5BTmgzaTRHM2t5dTVhQUg0cmVsLVI1WjYwcFA1dHdMdXJkVFFDYWpCdEVVbGRCZUFldXNzX3NyVktSU3VhUVYzTDVBczVPY01qSHJQbVJwc2xIdw?oc=5",
+      "data": "21/12 13:10"
     },
     {
-      "titulo": "Fluminense acerta renovação de cinco jogadoras do futebol feminino - ge",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSXB2dHZ1SE9xZ0dsRDk4WmJMQzBtME9RX3FNY1FZbnRMWFdaQVF2djBSVTJuM1FhSWIwMHYyeVg3X1ZiQnV6dUtIeWViRUNob01qanpGUFlwZTJvUWQwSERibmJ0ekNlai1Ld1l6Rkl4WGM3c3hoeUN0QkR0bDlVNzliT0VEYjN3Z1VQMmdwcE5xdzNjRC1ITlZnUUZVVk44a21BV0VQZ1lQdGd6QUx1aHlwU3ZzOTloMFMtdlJpMldKMUVVMkMtMnVHNlBma2Nrd3Y40gHiAUFVX3lxTE5aaTdTc3hHNHo0eFh2ZXk2dzJkZ2RwRTk5Nzh0QlViaHhIYlJoc21YMG5EUG5OZUFJQl85ZnZtdDh1UFZDaTJLeF9xQnY5bFZoalRISmJmcFJKM2xGTFRfdHVOSHl5MVUyaU1aN0VEb2RacmpIaXJFTFBJSzRsVFNENThkN2FRaDhpcDBFTWNiMEZOMEdOSHY2LURDREVPb3ZrQ1ozQlpLYUpmZE5DVTRDT3dnVFRaODJ6M25rNE4wWDB6TlZNYW1aSVo1ODhYNDlseG1vajJkMkNkaERTRmRRcEE?oc=5",
-      "data": "20/12 15:00"
+      "titulo": "Saiba quanto o Fluminense já reduziu da folha salarial para 2027 - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNak9Ta1RHQ3pmLWlZeVU3OEk0NlBpVnBHMldzcGVfZEFpb1o3SFhkcWhWSmVpclRLWmpkUkY0YUNLNGZjSmRyLXZPT2pVQTlIUzhSZkkxLXl5ZmlSbWdoTXZZV3Fkb1pIYUZNRU1Jc09lQUw5UGIzZGNyeXJLTHBwT2hnZHRFS1lvTXI1bFU5UDlaYU5Ia3c?oc=5",
+      "data": "21/12 13:30"
     },
     {
-      "titulo": "Fluminense renova com a volante Driely até o fim de 2027 - O Fluminense",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JTUh4SEFZZVlQaGpjQ0RPQUVzSFVoNDdDZ3B5VmtEbmFVZ1Q5V2ZWQWd1YmJRZVFRVnpkWDYxNjFMazl2YmN6bzUycmhNeGNmVnNKV2pKTUpXUk5ILUhCNUZzQ2RzTWJ2S3Z1ZFk4amRUem9UZTlkdWRYTTdwMDQ?oc=5",
-      "data": "20/12 21:07"
+      "titulo": "Fluminense ultrapassa metade da meta de redução salarial prevista para 2027; veja detalhes - ge",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQR1JROXpsWTRCYTRBcVVpamM0aHFmdVVQaEUtUWRueDF3YXpoU3RaWFh3TGpQbnJteHA1Ty00ZDdyZ0tEOHFZQ2xUTm5aOWpaX1B6LWZpd1MxQ3pHeno5U1ZzTVlPdUNTTGRQNERzSGRrUENBZTdCUmZhbFFidVcwVzA5VE1kWUd1SzAtV205XzB5TUZIdDJiRkE5alU3VmpoWGlvdDU1SHNzOUpQeWhOdl9STGNaNWM3OUVVMm4tVF9WOWhHbDFncWhQUUZYWU5JZldzQWVFQWcxTFdqcEQweEMtTU1rLXlBRF9fZW9nOWFNZ9IBgAJBVV95cUxONlRsX0lNTGp2LWZ6LTJsTG9ObV9MRDhLNXgzcW5TcVB6OFM5ZC1PZkdvYWMzd0JYTEJXbFdxWXRCa3E4TURoS25VRkNSRy1LekJTeFBiQjN3c1VqbVZyQTBVdHJRY3NIOGQwMmRxUnRIREprbEpWU1RtcnI3T3VXVGd0T2NlX3pQdDB0YUdsaXAyQXd4NDE3Sm1xVy1oOFpwaTI2bVBKeEE1eXNwQXVUQkhlQTlXRG1sajNBdnczVTdONnBDUFIwMHBMdzlNSXNvUTFMMGstSGZVMWhFaUJ3QmJtcC1SeW42bGNMWXpCcnBBaHl4ZmxvMTBGMG1nWUdB?oc=5",
+      "data": "21/12 07:00"
     },
     {
-      "titulo": "Thiago Silva fala sobre carreira como treinador e projeta Fluminense para 2027: 'Começar a programar' - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcVlONVpic0RuNElIVUxPang3Mkp4ZXZxZ1RxS0ZlbVJDZmY3R3YyOXBnMkpfMXNRN1JKVlN5RkI4UDNPNk5Vc1QzdVJESkRGWmh0MzNOYXRucENGYTNCNVRDM1M5Wk85TndNel9YYmVReVVkc2YzQ0hmOEFCamo2WVRYd0E1ZU15eTV4T2luN0lEV1ltcklDX3hUUkVULVVXLVdfQlJUOVhJT1dGZDE2X052ZEM3cTNJQWV5U2kweFV5eHRTUG9UVW5JTm90akw5NkVqOGhn?oc=5",
-      "data": "20/12 20:13"
+      "titulo": "Jornal espanhol chama joia do Fluminense de \"novo Marcelo\" e aponta interesse de gigantes europeus - ge",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcnNVVV9IRG83ZDBJLW5hRHBWRXg0OFQwUkctTmtVNzNCaDMzRHVWSm5GbFlaRGVxbXdsUUhEakxsUmItQjhnTTMxZXlPV3Vza042dE9vM2FLaXZWM2FmbXhBV2djUHVVX3hSUjBpSU1NQ25qMlQ0MmVvMDhxZ24zRTVsM0ZOTTI3ak91SGJKd2pISFI5UjdHSXNKVXlSRXcxWUJUVmowTG9wakxKdXZ1VHBDRHcxNFRyTFgzTTBtZ1FINk1qWW53eEdoSzlHUl9teG96ekJ4cU9HcnB5RWtweXJUd1Ytd2F3cHM1TjJRelRVWXNORGdvbDlvc9IBigJBVV95cUxNbDNoNXd2SVk5VWtDTkprWWhDT1JFTmZuVjI3STZrNnRVOWd3OTJlVjVveU5tellQSl9OSHloNXlSaEh6bDFTUGZLeFlURU1FTk5XWHdnWF90a3VlcWlUcjhyaDRUZGxGV0hHRUQ0X2VPV2czNlIzLTI0Z1d0N1hhRXY2SDFGTFJKMENPSWZSa1NHa0NSWkw5cUJZYWJTeF9FZW1WUWZJV19kZm5hOE56bnU5RnlmOVdkSm5rWE1qbnloT0h5NUwtNldFOHNrYjlSclUyaEJUbWxqSlBsMDRGdkxXb3RjZ05VT1lLazh2THJBYzl2bG83UWNtcy02QTJ6dzBiZHJVMGZ0QQ?oc=5",
+      "data": "20/12 16:41"
     }
   ],
   "avisos": [
     "Falha ao buscar futebol na TV: Nenhum jogo de futebol encontrado no HTML (o site pode ter mudado de layout).",
-    "Futebol: mantendo dados do último sucesso."
+    "Futebol: mantendo dados do último sucesso.",
+    "Falha ao buscar clima de Araruama: The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing.",
+    "Falha ao buscar clima de Itaipava (Petrópolis): The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing."
   ]
 };
