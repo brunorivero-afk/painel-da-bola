@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "20/12/2026 21:07",
+  "atualizado_em": "21/12/2026 03:47",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,7 +1130,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "time": "18:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Monte Carmelo x Goiás",
@@ -1140,7 +1140,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Minas x Praia Clube",
@@ -1150,7 +1150,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Brusque x Sesi-Bauru",
@@ -1160,7 +1160,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Norde Vôlei x Minas",
@@ -1172,58 +1172,58 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 34.2,
-      "temp_min": 23.8,
-      "chance_chuva": 73,
-      "condicao": "Pancadas de chuva"
+      "temp_max": 30.0,
+      "temp_min": 24.9,
+      "chance_chuva": 18,
+      "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 33.5,
-      "temp_min": 23.5,
-      "chance_chuva": 88,
-      "condicao": "Trovoada com granizo"
+      "temp_max": 29.9,
+      "temp_min": 25.2,
+      "chance_chuva": 37,
+      "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 28.2,
-      "temp_min": 20.2,
-      "chance_chuva": 88,
+      "temp_max": 29.0,
+      "temp_min": 22.1,
+      "chance_chuva": 99,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
       "temp_max": 29.3,
-      "temp_min": 18.6,
-      "chance_chuva": 96,
-      "condicao": "Trovoada"
+      "temp_min": 21.0,
+      "chance_chuva": 100,
+      "condicao": "Trovoada com granizo"
     }
   ],
   "noticias": [
     {
-      "titulo": "Alerta ligado! Veja os jogadores do Fluminense que ficarão em fim de contrato na temporada 2027 - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT0k2M2UwNkQ0TFh2NlNybHBtQzZqWWJIaTB0bUFJRHBUTzhTVWJNcFdkYS1XZklVaE1UT3FSckxCbU9fTmlTRExuT3Npems0OWxUMkFDSTA1RFljYS0tZE1jWlM3S2Q3ZERKWmpEa28tWi1PbDF1OXRPSlBjMHRSUWxuOV8yUWRTT0U0czRzZlVxTEtoQ0JUbGJYWUVLaS1sTERjZG0zeXBvZC1RVnptWllCLUpfb3FWaXY0NnpR?oc=5",
-      "data": "20/12 11:32"
+      "titulo": "CBF divulga tabela do Brasileirão 2027; Saiba contra quem o Fluminense estreia - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMl8yeFR6VW96ZzNneExSYnVGdkw3NVBIc2NvZHBQaHo2c0Q4N2R1ZVZxUFdqcmNXQlN3enoyOGtDZjRqb0s5WXVtdDRxamZIaGF6WDd5dUd1WW5ETE1CM1RzTi1NaEktQnRPdkxxSlNYYWFEajZjcXBuXzRCRF9pNVdLQTI4d1pzbndUdkpTMmVkR2VvVWNMeF9zWTdTNzJwMnJ6MU5XQQ?oc=5",
+      "data": "19/12 21:44"
     },
     {
-      "titulo": "Thiago Silva revela que mobilização no Fluminense o fez desistir de aposentadoria: \"Feliz que voltei atrás\" - ge",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPZG5xUGlOZFdPN20yXzlfazRCWkhjOXVjWlU1X2NKNlVRRVppOXRvenpTa1I2MEQ4RmJRVnplNUY4blc0R0NlVFNYTDRTcDNsVjFjOHJZdkktSGY4Z2dqX0ZzeEdqakdIWExVTVJHTGdka05Wcy12UzVBWXNMaWkzX05vNmJLeXpMc0FhSWk0TG8xUTZHa0FOWHl6aFUzS2wtVTlJYTZqZ3lzTHphajJ0eHRvUFM3UFd1V0lSNF9XdkFjb1lXcE42VXRRcW1IbEE5YTNmYm1GNXFyUkk3SW9mX1VlUkhQVHhNN1NrOUZZMVItVXhIVUx6ZjRkdW54ak53OEwtVG530gGUAkFVX3lxTE9RelNLbjUyRkZCcUVDQks4Wk5sLW9vc0V6b2dUaWZHZ0hkNEpGMkJ0QUFZTk1IMnBfejMzVklMZjJScVRMLXpEbnBuWTBjQVBCUWhFcEJnNXMzaGdiMUl4RU95YTl3MGFWc3JrUjB3RHlfb3ZKanVoNFljYzFjczhZVTVrd2tXMl9kV0ExekRHRzNmZ1NTSndpSDRmQUs4VGdzX3dlTGt4Tm05a05JR2p2N1VEOFJhNFRveU5LRlJkbnYwR3BBeEZ2cXktSXZVb0t6b3F2aGhVSjVyc0I0akZjZEFlNVphbGUxbEszem9YZUpkSExwSEJ1YVNNRTd6bmhhajhuZGctQ1E3cmVNOUd0UFdnSQ?oc=5",
-      "data": "20/12 20:04"
+      "titulo": "Fluminense renova com cinco atletas do elenco principal; saiba quais - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONWtqaHJrNFM1NE13aHJwV3QyNHR5OEhIRmQ5SVZJbHBEX1pfeE9KazZsTWFTT3ZoVFNTWTFxa2w4WkJGM3NRUVUyQzZJTlZyc0FyZjZHMWlGcW9aaGxoWkVIM2tXNFcxcWptMVZGYWJMbjJBWkNTS3hEQXdaa0tiWm5JRFlMTWNIMlVDUHhWSjVtNy02NlA5S29ZdXhwMUpCWXh0RjJWZHUtcEs1Y21BZ3JscWU5dmRBWElWVWx3ZmIyRldWZWVsQW82Y25OYjl3cEcwblc3a0JGbUpjSGFzZjhyOWhodGwtUlVqT3VLbw?oc=5",
+      "data": "20/12 16:43"
     },
     {
-      "titulo": "Thiago Silva fala sobre seguir no Flu após cogitar parar: 'Voltei atrás' - UOL",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaXRlRDctbFJBMjVEelBnZzlPM05uNzBHek1mUjBDTkZCVTZuTGpDZ1plUkJtVlotTVlKMDVvSWV3M0lKUHk4LTE5TGcwV0tMaXFITGRYNWk2b3FUeWxGWmUtTUE3T2JPaUlrWFhvbXJZcE56Z2lxQlhGbmVmOTd6ZFZPeUE1Rk8yM3VCR1BHNXdjcW1PMS1RV21LZ3hSTThraUFBWF9VbE5SXzBaemd5eW4tUzUwT29faWdzcXpjZGVmdG1mdEY2N0ZNbjFSMlIxaURGWDNlWHg?oc=5",
-      "data": "20/12 20:13"
+      "titulo": "Fluminense acerta renovação de cinco jogadoras do futebol feminino - ge",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSXB2dHZ1SE9xZ0dsRDk4WmJMQzBtME9RX3FNY1FZbnRMWFdaQVF2djBSVTJuM1FhSWIwMHYyeVg3X1ZiQnV6dUtIeWViRUNob01qanpGUFlwZTJvUWQwSERibmJ0ekNlai1Ld1l6Rkl4WGM3c3hoeUN0QkR0bDlVNzliT0VEYjN3Z1VQMmdwcE5xdzNjRC1ITlZnUUZVVk44a21BV0VQZ1lQdGd6QUx1aHlwU3ZzOTloMFMtdlJpMldKMUVVMkMtMnVHNlBma2Nrd3Y40gHiAUFVX3lxTE5aaTdTc3hHNHo0eFh2ZXk2dzJkZ2RwRTk5Nzh0QlViaHhIYlJoc21YMG5EUG5OZUFJQl85ZnZtdDh1UFZDaTJLeF9xQnY5bFZoalRISmJmcFJKM2xGTFRfdHVOSHl5MVUyaU1aN0VEb2RacmpIaXJFTFBJSzRsVFNENThkN2FRaDhpcDBFTWNiMEZOMEdOSHY2LURDREVPb3ZrQ1ozQlpLYUpmZE5DVTRDT3dnVFRaODJ6M25rNE4wWDB6TlZNYW1aSVo1ODhYNDlseG1vajJkMkNkaERTRmRRcEE?oc=5",
+      "data": "20/12 15:00"
+    },
+    {
+      "titulo": "Fluminense renova com a volante Driely até o fim de 2027 - O Fluminense",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JTUh4SEFZZVlQaGpjQ0RPQUVzSFVoNDdDZ3B5VmtEbmFVZ1Q5V2ZWQWd1YmJRZVFRVnpkWDYxNjFMazl2YmN6bzUycmhNeGNmVnNKV2pKTUpXUk5ILUhCNUZzQ2RzTWJ2S3Z1ZFk4amRUem9UZTlkdWRYTTdwMDQ?oc=5",
+      "data": "20/12 21:07"
     },
     {
       "titulo": "Thiago Silva fala sobre carreira como treinador e projeta Fluminense para 2027: 'Começar a programar' - LANCE!",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcVlONVpic0RuNElIVUxPang3Mkp4ZXZxZ1RxS0ZlbVJDZmY3R3YyOXBnMkpfMXNRN1JKVlN5RkI4UDNPNk5Vc1QzdVJESkRGWmh0MzNOYXRucENGYTNCNVRDM1M5Wk85TndNel9YYmVReVVkc2YzQ0hmOEFCamo2WVRYd0E1ZU15eTV4T2luN0lEV1ltcklDX3hUUkVULVVXLVdfQlJUOVhJT1dGZDE2X052ZEM3cTNJQWV5U2kweFV5eHRTUG9UVW5JTm90akw5NkVqOGhn?oc=5",
       "data": "20/12 20:13"
-    },
-    {
-      "titulo": "Joia do Fluminense vira assunto no exterior: 'Novo Marcelo' - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWxYaXIxNmlpVkdwbHpuTk9ydFMxZlk5Yk44YzBfeVdzQkY5QjlJNFQ0c09KdzRnbG5ScUtkYUhWcjY3QktRbzdPeHM3cXhCX1dHUXFKS2xmMmdBc0stNUFxUWZSS0RDS0IyUE5OSE8waE5FX3NSZF9xN2YwM3pVelFrV1puWjZOamhxZ056aWk3blpZZ0FXeUs1SGFpSGM3cXc?oc=5",
-      "data": "20/12 17:20"
     }
   ],
   "avisos": [
