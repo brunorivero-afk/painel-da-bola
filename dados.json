@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "20/12/2026 17:24",
+  "atualizado_em": "20/12/2026 21:07",
   "jogos": [
     {
       "sport": "futebol",
@@ -1181,21 +1181,21 @@
       "cidade": "Araruama",
       "temp_max": 33.5,
       "temp_min": 23.5,
-      "chance_chuva": 67,
+      "chance_chuva": 88,
       "condicao": "Trovoada com granizo"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
       "temp_max": 28.2,
       "temp_min": 20.2,
-      "chance_chuva": 93,
+      "chance_chuva": 88,
       "condicao": "Trovoada"
     },
     {
       "cidade": "Teresópolis",
       "temp_max": 29.3,
       "temp_min": 18.6,
-      "chance_chuva": 89,
+      "chance_chuva": 96,
       "condicao": "Trovoada"
     }
   ],
@@ -1206,14 +1206,14 @@
       "data": "20/12 11:32"
     },
     {
-      "titulo": "Jornal espanhol chama joia do Fluminense de \"novo Marcelo\" e aponta interesse de gigantes europeus - ge",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcnNVVV9IRG83ZDBJLW5hRHBWRXg0OFQwUkctTmtVNzNCaDMzRHVWSm5GbFlaRGVxbXdsUUhEakxsUmItQjhnTTMxZXlPV3Vza042dE9vM2FLaXZWM2FmbXhBV2djUHVVX3hSUjBpSU1NQ25qMlQ0MmVvMDhxZ24zRTVsM0ZOTTI3ak91SGJKd2pISFI5UjdHSXNKVXlSRXcxWUJUVmowTG9wakxKdXZ1VHBDRHcxNFRyTFgzTTBtZ1FINk1qWW53eEdoSzlHUl9teG96ekJ4cU9HcnB5RWtweXJUd1Ytd2F3cHM1TjJRelRVWXNORGdvbDlvc9IBigJBVV95cUxNbDNoNXd2SVk5VWtDTkprWWhDT1JFTmZuVjI3STZrNnRVOWd3OTJlVjVveU5tellQSl9OSHloNXlSaEh6bDFTUGZLeFlURU1FTk5XWHdnWF90a3VlcWlUcjhyaDRUZGxGV0hHRUQ0X2VPV2czNlIzLTI0Z1d0N1hhRXY2SDFGTFJKMENPSWZSa1NHa0NSWkw5cUJZYWJTeF9FZW1WUWZJV19kZm5hOE56bnU5RnlmOVdkSm5rWE1qbnloT0h5NUwtNldFOHNrYjlSclUyaEJUbWxqSlBsMDRGdkxXb3RjZ05VT1lLazh2THJBYzl2bG83UWNtcy02QTJ6dzBiZHJVMGZ0QQ?oc=5",
-      "data": "20/12 16:41"
+      "titulo": "Thiago Silva revela que mobilização no Fluminense o fez desistir de aposentadoria: \"Feliz que voltei atrás\" - ge",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPZG5xUGlOZFdPN20yXzlfazRCWkhjOXVjWlU1X2NKNlVRRVppOXRvenpTa1I2MEQ4RmJRVnplNUY4blc0R0NlVFNYTDRTcDNsVjFjOHJZdkktSGY4Z2dqX0ZzeEdqakdIWExVTVJHTGdka05Wcy12UzVBWXNMaWkzX05vNmJLeXpMc0FhSWk0TG8xUTZHa0FOWHl6aFUzS2wtVTlJYTZqZ3lzTHphajJ0eHRvUFM3UFd1V0lSNF9XdkFjb1lXcE42VXRRcW1IbEE5YTNmYm1GNXFyUkk3SW9mX1VlUkhQVHhNN1NrOUZZMVItVXhIVUx6ZjRkdW54ak53OEwtVG530gGUAkFVX3lxTE9RelNLbjUyRkZCcUVDQks4Wk5sLW9vc0V6b2dUaWZHZ0hkNEpGMkJ0QUFZTk1IMnBfejMzVklMZjJScVRMLXpEbnBuWTBjQVBCUWhFcEJnNXMzaGdiMUl4RU95YTl3MGFWc3JrUjB3RHlfb3ZKanVoNFljYzFjczhZVTVrd2tXMl9kV0ExekRHRzNmZ1NTSndpSDRmQUs4VGdzX3dlTGt4Tm05a05JR2p2N1VEOFJhNFRveU5LRlJkbnYwR3BBeEZ2cXktSXZVb0t6b3F2aGhVSjVyc0I0akZjZEFlNVphbGUxbEszem9YZUpkSExwSEJ1YVNNRTd6bmhhajhuZGctQ1E3cmVNOUd0UFdnSQ?oc=5",
+      "data": "20/12 20:04"
     },
     {
-      "titulo": "Marcão poderá voltar ao posto de auxiliar em caso de insucesso como técnico do Fluminense; entenda - ge",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQN0Zhb01jbmVjNFp1VWM5VDFWdEVSS01qZl9OZzNsc1pvT2drcC1MVXB4MjdiUkpwdzN2TGtlOWNSMmU1ZkV5MVV4WkRGd1ZEeVYySW1DLVFwb252MGhBYVhvQldoa1d4T0pVR2l4Z0lRX0ZoTGRkUFNjR3V4d3Z5cGtGNnVRX3U2QXNGbGRvc25JeV80VFFWd0hGWElyS2oxbEdCNG9FemJZVlpnb1lIVVR3aEJQMTJ2RERsb3VYUXkzTFd6RWVJc2dJZGk5UnJ4bDN3a05vUWNpLWVRNHpSUHZhWGxuZ3JKeU9RVTJKUTZNemVrclVpbWFEdGl0SUZFazVJMdIBkwJBVV95cUxNRHhDenNGYUFnQm53NnptV0U4ODN0LTJyRWxWYmNKbmdUWjNOWHFncERXRmxFQ3hCQzdXMUptYi16eTF3YzV5bkl3VXdsQ2k1cUc1RFY1SEdyOU8tcEdnYUNCUUVtcUt3MGJ0TmZYX2tJQllwS2tPU2ZfWFJVdDU3bWJjSnFCcmNqanBWeS0zdzU0UFY5WWpyV1NEeXVEQUZKUURGM0Rfc294VmFRbEN5cXFoZHdTNnp4TGI2MS1rOEF4OGotVWlVZU5jMFlOcjVGUUVVdzZTcjQtMFRVelJIaTVyQzJiN1hhTUd6VmNQblhxYmRKdFI3Z2pNVldjc0ZQdldvenNMYjFRbG1xUmI4aTcxRQ?oc=5",
-      "data": "19/12 15:00"
+      "titulo": "Thiago Silva fala sobre seguir no Flu após cogitar parar: 'Voltei atrás' - UOL",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaXRlRDctbFJBMjVEelBnZzlPM05uNzBHek1mUjBDTkZCVTZuTGpDZ1plUkJtVlotTVlKMDVvSWV3M0lKUHk4LTE5TGcwV0tMaXFITGRYNWk2b3FUeWxGWmUtTUE3T2JPaUlrWFhvbXJZcE56Z2lxQlhGbmVmOTd6ZFZPeUE1Rk8yM3VCR1BHNXdjcW1PMS1RV21LZ3hSTThraUFBWF9VbE5SXzBaemd5eW4tUzUwT29faWdzcXpjZGVmdG1mdEY2N0ZNbjFSMlIxaURGWDNlWHg?oc=5",
+      "data": "20/12 20:13"
     },
     {
       "titulo": "Thiago Silva fala sobre carreira como treinador e projeta Fluminense para 2027: 'Começar a programar' - LANCE!",
@@ -1221,9 +1221,9 @@
       "data": "20/12 20:13"
     },
     {
-      "titulo": "Fluminense oficializa Marcão como técnico para 2027 - iG Esportes",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc205MFppc2dLZFV4UEhLNzNnVmdUaThONjk0RjN5SkxqR0I5al9tTTlzQmExT2VJNldwcEE2eXptaVFjWEhQaFJ5bnZHRjFidnROS0hJUklnaGhyNGlVeWN3NmpCTGtJaGEtWGNBQTRHX3daRWYzNXFJb09QZDBmOEdCUDF2NnVQOWcyX1JyeENMUdIBlwFBVV95cUxOblk0X0RWS1ZsazJ4Z3VZcHEtc1ZNbXZZMlR4TVJwYWtBeGlOZUdQUlRlZU5xYi1jbTdfcWk1SEpmRm96b245VkVrMHkxNGR6WVI2TjFGdXNqMGo1VnVpQ0UtT1RwMklpaWo5NmNPR3FCd1VKLTNNYVowWUotN1JpVlFPcE1xX0xtR291RENxM1ZTQnUyUngw?oc=5",
-      "data": "18/12 21:58"
+      "titulo": "Joia do Fluminense vira assunto no exterior: 'Novo Marcelo' - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWxYaXIxNmlpVkdwbHpuTk9ydFMxZlk5Yk44YzBfeVdzQkY5QjlJNFQ0c09KdzRnbG5ScUtkYUhWcjY3QktRbzdPeHM3cXhCX1dHUXFKS2xmMmdBc0stNUFxUWZSS0RDS0IyUE5OSE8waE5FX3NSZF9xN2YwM3pVelFrV1puWjZOamhxZ056aWk3blpZZ0FXeUs1SGFpSGM3cXc?oc=5",
+      "data": "20/12 17:20"
     }
   ],
   "avisos": [
