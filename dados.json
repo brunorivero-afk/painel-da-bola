@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "21/12/2026 13:32",
+  "atualizado_em": "21/12/2026 20:24",
   "jogos": [
     {
       "sport": "futebol",
@@ -1172,64 +1172,62 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 30.1,
+      "temp_max": 31.0,
       "temp_min": 24.6,
       "chance_chuva": 8,
-      "condicao": "Nublado"
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 29.9,
-      "temp_min": 25.2,
-      "chance_chuva": 37,
-      "condicao": "Nublado"
+      "temp_max": 30.0,
+      "temp_min": 24.7,
+      "chance_chuva": 51,
+      "condicao": "Neblina"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 29.0,
-      "temp_min": 22.1,
-      "chance_chuva": 99,
-      "condicao": "Trovoada"
+      "temp_max": 28.5,
+      "temp_min": 21.5,
+      "chance_chuva": 100,
+      "condicao": "Garoa"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 29.7,
+      "temp_max": 30.8,
       "temp_min": 20.2,
-      "chance_chuva": 77,
-      "condicao": "Trovoada"
+      "chance_chuva": 100,
+      "condicao": "Trovoada com granizo"
     }
   ],
   "noticias": [
     {
-      "titulo": "Alerta ligado! Veja os jogadores do Fluminense que ficarão em fim de contrato na temporada 2027 - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT0k2M2UwNkQ0TFh2NlNybHBtQzZqWWJIaTB0bUFJRHBUTzhTVWJNcFdkYS1XZklVaE1UT3FSckxCbU9fTmlTRExuT3Npems0OWxUMkFDSTA1RFljYS0tZE1jWlM3S2Q3ZERKWmpEa28tWi1PbDF1OXRPSlBjMHRSUWxuOV8yUWRTT0U0czRzZlVxTEtoQ0JUbGJYWUVLaS1sTERjZG0zeXBvZC1RVnptWllCLUpfb3FWaXY0NnpR?oc=5",
-      "data": "20/12 11:32"
+      "titulo": "Negócio milionário de Richarlison pode render bolada ao Fluminense; veja quanto - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFVaMmpqRmphOXNVTDJjNGROU2pmVjZibnQ5ZGhEYkVWbUZKdUFBUkdMQnhBa0tBVmlCdmN5SmpidW9OWXR1Ull2UkFHZG5hLVZxcjVyaWJ2X01ZeDg0NU1sWjFDMUN1aG5fUzZZNXN1UmcwMlIyd0ltU1FCNW9jZ1ExcXJ6V2lWbkVKVzZUT3BXX2lWTUpxajcxRXdFdVgxZTlmSHU3Vmg?oc=5",
+      "data": "21/12 13:53"
     },
     {
-      "titulo": "Fluminense se aproxima de meta de redução salarial para 2027 - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTVBiSkpIcnlDOHZuOGYzVm1NS3A0Y21sMm1Yc1Z5VTdtb0tLTVBrdkxnbEw4d0pMQURTNTg3T0xzbS01eHlVeGlDM1A3NkdIbk1yaU1wNWFRX1c1dF83MlZGNjlWWjFRQUMzU0loTDJrcXlicEhqd3RYQ0drTHRqbThIUmFhdEliV3FlOFZwajMteW5BTmgzaTRHM2t5dTVhQUg0cmVsLVI1WjYwcFA1dHdMdXJkVFFDYWpCdEVVbGRCZUFldXNzX3NyVktSU3VhUVYzTDVBczVPY01qSHJQbVJwc2xIdw?oc=5",
-      "data": "21/12 13:10"
+      "titulo": "Sob comando de Fred, Fluminense vence o Cruz Azul e conquista a Copa Xerém sub-20 - ge",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMDlmVjZnYV8yUlR3RUxHakwyQkdqVWx6eUZCZkxMckJzd2tBUldmbVVnR0s4djd0RHc4V2szZmxELTZTNEx3cmVkUHBHdVBwakNJalNsMEx3YlhoX281ZzJodVRKbi13SW4xc2xES0c2aU1xQTlCbVlmNGVXcktfX0xiVDRGcmZYZTZ0cC1PME9oc2c0UjhPSG95dWJ3SkppRV9vMy11MFQxc00tSmFzY1U4YnRmbzZGUnFnRFkySkZDVEg4MTJmcVE4OFpPMFJNQThKb1U3M1JsbmpscnpsRC04UdIB8gFBVV95cUxQREJJXzFvbllJUC1kcjVLZmpyaWZneFZPNmdxQktoUHBHWUVfb19EeGlYX3dGZ2JtVjc3emJvaEZKekZZTDNkcDFRVEdDLXc5bXdCTTVQQjB1aGZqMDRZQnExODJ3VDBUbnREb2hKTEJNSG52U1BJZ0RhUU5BenFzU0RNRXB5cno5UnpES0lCTHJKNUtuOThWaWFIOHVoWG9wUmdKOU1GY0tHeGRYN0NVNWFQRXdvOGQtbVc4Y3NpUGFTUF9SNkJ3bTNkcW1DR2k1MWZPNVFRemVaVE5ETkkwVHRmSUp6c09KRl8wNFRva2R2Zw?oc=5",
+      "data": "21/12 19:49"
     },
     {
-      "titulo": "Saiba quanto o Fluminense já reduziu da folha salarial para 2027 - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNak9Ta1RHQ3pmLWlZeVU3OEk0NlBpVnBHMldzcGVfZEFpb1o3SFhkcWhWSmVpclRLWmpkUkY0YUNLNGZjSmRyLXZPT2pVQTlIUzhSZkkxLXl5ZmlSbWdoTXZZV3Fkb1pIYUZNRU1Jc09lQUw5UGIzZGNyeXJLTHBwT2hnZHRFS1lvTXI1bFU5UDlaYU5Ia3c?oc=5",
-      "data": "21/12 13:30"
+      "titulo": "Fred leva Fluminense ao segundo título no comando do time sub-20 - iG Esportes",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUDFSMzRMU2NDXzN2WWVlYmRucFhVakgwZjJzTEIxeVFOQm5BcV9RRkJ0dDZETzBHQnlKNzhId0x5MXh2a3paR2syX0J6Y2E4UmMzNE1ObmUzQ0VuTUFmcUZEdUZnWkN2TG9tYl9rY2pMM1IwRVZnR2lQcHZBWjVnanl6OXpLYWducUNJTldHQ1BwWHZ5czlGSTVOVdIBoAFBVV95cUxNcWlod0lMeV9OcmVmUGN2dFJjVWxvWjV5ZmZ5bTQzRGRpanc3bU91TkNmc0RTZ2lCZE9UOVlsdC1jNnc0LW8wZ2pBaC1xaG5UWUVwaVpyWDBld3cxdk1Yc0cwamNPeDFHbGo4TWlOV19vcldGNmI3VFhTVDFIdTFvOVBMbXFTZmVnU0FFMXNlQWx3X0NJLWZXc1doUlVSWWEt?oc=5",
+      "data": "21/12 21:12"
     },
     {
-      "titulo": "Fluminense ultrapassa metade da meta de redução salarial prevista para 2027; veja detalhes - ge",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQR1JROXpsWTRCYTRBcVVpamM0aHFmdVVQaEUtUWRueDF3YXpoU3RaWFh3TGpQbnJteHA1Ty00ZDdyZ0tEOHFZQ2xUTm5aOWpaX1B6LWZpd1MxQ3pHeno5U1ZzTVlPdUNTTGRQNERzSGRrUENBZTdCUmZhbFFidVcwVzA5VE1kWUd1SzAtV205XzB5TUZIdDJiRkE5alU3VmpoWGlvdDU1SHNzOUpQeWhOdl9STGNaNWM3OUVVMm4tVF9WOWhHbDFncWhQUUZYWU5JZldzQWVFQWcxTFdqcEQweEMtTU1rLXlBRF9fZW9nOWFNZ9IBgAJBVV95cUxONlRsX0lNTGp2LWZ6LTJsTG9ObV9MRDhLNXgzcW5TcVB6OFM5ZC1PZkdvYWMzd0JYTEJXbFdxWXRCa3E4TURoS25VRkNSRy1LekJTeFBiQjN3c1VqbVZyQTBVdHJRY3NIOGQwMmRxUnRIREprbEpWU1RtcnI3T3VXVGd0T2NlX3pQdDB0YUdsaXAyQXd4NDE3Sm1xVy1oOFpwaTI2bVBKeEE1eXNwQXVUQkhlQTlXRG1sajNBdnczVTdONnBDUFIwMHBMdzlNSXNvUTFMMGstSGZVMWhFaUJ3QmJtcC1SeW42bGNMWXpCcnBBaHl4ZmxvMTBGMG1nWUdB?oc=5",
-      "data": "21/12 07:00"
+      "titulo": "Fluminense busca título inédito da Copa Xerém Sub-20 nesta segunda-feira - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcFpBbHhicG5HYUFvM1NxeDVGU1hSVkh4RVcyRTNWQVhBRU9EemNjR2ZnOVB4eVJCNlNqck4wR1VqYTRja2ZoTUtoNjNaRlJZejFVR25ib1lKYmJtc1BzMGQ1ZWJPb0FoNjg1V1otMWpyeEJUWFZQeDNYanhXaEMzV0lpb1pPZ080UVJoZjNLb20xTmxpNUR0Y3VnSkFNU1loUS1JUFRrY3ViVHA3aWxN?oc=5",
+      "data": "21/12 13:00"
     },
     {
-      "titulo": "Jornal espanhol chama joia do Fluminense de \"novo Marcelo\" e aponta interesse de gigantes europeus - ge",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcnNVVV9IRG83ZDBJLW5hRHBWRXg0OFQwUkctTmtVNzNCaDMzRHVWSm5GbFlaRGVxbXdsUUhEakxsUmItQjhnTTMxZXlPV3Vza042dE9vM2FLaXZWM2FmbXhBV2djUHVVX3hSUjBpSU1NQ25qMlQ0MmVvMDhxZ24zRTVsM0ZOTTI3ak91SGJKd2pISFI5UjdHSXNKVXlSRXcxWUJUVmowTG9wakxKdXZ1VHBDRHcxNFRyTFgzTTBtZ1FINk1qWW53eEdoSzlHUl9teG96ekJ4cU9HcnB5RWtweXJUd1Ytd2F3cHM1TjJRelRVWXNORGdvbDlvc9IBigJBVV95cUxNbDNoNXd2SVk5VWtDTkprWWhDT1JFTmZuVjI3STZrNnRVOWd3OTJlVjVveU5tellQSl9OSHloNXlSaEh6bDFTUGZLeFlURU1FTk5XWHdnWF90a3VlcWlUcjhyaDRUZGxGV0hHRUQ0X2VPV2czNlIzLTI0Z1d0N1hhRXY2SDFGTFJKMENPSWZSa1NHa0NSWkw5cUJZYWJTeF9FZW1WUWZJV19kZm5hOE56bnU5RnlmOVdkSm5rWE1qbnloT0h5NUwtNldFOHNrYjlSclUyaEJUbWxqSlBsMDRGdkxXb3RjZ05VT1lLazh2THJBYzl2bG83UWNtcy02QTJ6dzBiZHJVMGZ0QQ?oc=5",
-      "data": "20/12 16:41"
+      "titulo": "Fluminense segue em busca de diminuir folha salarial para 2027 - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYlMwVm5JcVotWHo2MUZvenEwblRjNVdQSWs3d054SnJCQVpoQ0N4a05kb2FFd1FqaGxEQzloTnBjbDhUbmhPeGJ6b3JZa2xTNFpYalgwMHhsMHEzcVJ6Qkk4YTBBei10OTV5M3hVZlVYM3owbWp6bms2U09lbkFnclA2am9CZ1JNN1RVNVRWeU9kSlBXOVBTZUlvLUpuQzh1Vm40TlZ4VnVEVzZhVVA2WTlfUVFCUWtuN3F5NTh0OHZRazR2NmFOWVF5dmh1eTRHVzFJM2dlamszdGJjT0U5bkkxWUZUbFFN?oc=5",
+      "data": "21/12 18:05"
     }
   ],
   "avisos": [
     "Falha ao buscar futebol na TV: Nenhum jogo de futebol encontrado no HTML (o site pode ter mudado de layout).",
-    "Futebol: mantendo dados do último sucesso.",
-    "Falha ao buscar clima de Araruama: The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing.",
-    "Falha ao buscar clima de Itaipava (Petrópolis): The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing."
+    "Futebol: mantendo dados do último sucesso."
   ]
 }
