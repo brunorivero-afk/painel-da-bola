@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "22/12/2026 10:23",
+  "atualizado_em": "22/12/2026 17:09",
   "jogos": [
     {
       "sport": "futebol",
@@ -1172,58 +1172,58 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 32.1,
-      "temp_min": 25.3,
-      "chance_chuva": 22,
+      "temp_max": 32.6,
+      "temp_min": 25.6,
+      "chance_chuva": 45,
       "condicao": "Garoa fraca"
     },
     {
       "cidade": "Araruama",
       "temp_max": 31.3,
       "temp_min": 25.2,
-      "chance_chuva": 63,
+      "chance_chuva": 82,
       "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 28.9,
-      "temp_min": 21.5,
-      "chance_chuva": 88,
+      "temp_max": 29.2,
+      "temp_min": 21.0,
+      "chance_chuva": 97,
       "condicao": "Garoa fraca"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 30.1,
-      "temp_min": 20.5,
-      "chance_chuva": 99,
-      "condicao": "Trovoada"
+      "temp_max": 30.2,
+      "temp_min": 20.3,
+      "chance_chuva": 100,
+      "condicao": "Trovoada com granizo"
     }
   ],
   "noticias": [
     {
-      "titulo": "Venda de Richarlison pode render bolada para o Fluminense; veja valores - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVEgtcXpCQVg2UHJlWk1Kbnc4UHNMbFptZU42dl9tTUNNNFZKclNRVE5iNkdsbjVManZjbkpqLTkybWoxdW1JY1pFLWE0Tm9RYWlSNGVXSjY0S1V2OVRSYno0N1pKVzRxV1JXUUYySzNDeGdzaTdZU3JRUHRMMTh3M2lteE9xLWF4WFFsWDdUdUZaYW84c0IxMUdsY042RHVMR2FGRUp3S1VVNEJZTk5tempaZVhzTk1uU1k3d1p3cE1EOHhiazBPMUIxSDZ5emxmVlFBTy1POTV6RE4yYzBGZ0VINkQ0UUQtYWE2TEpxdW1Jdw?oc=5",
-      "data": "21/12 17:28"
+      "titulo": "Fluminense abre votação para escolher ídolos que serão homenageados no museu do clube - ge",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWkpBX2J6RTRQLXozYmhnNmhRenZkNXFXSWdLLXp2SmdmbnBabnFsVzU5LUI3QmpaYXFMaXlJREl6cXNyRFppUW9FNTdBVDE2dHo4cFA0OHRKMzRMTnIyazFORGVnanRCSGhKYkVtRVlkcmdkaUdNaURNOUwxbFo4SUl4NXpCOEszQTdOZUloaTRwX0hLM184ZjhwMnRKczV2bzhSeHAzd3JwaW1RUVRNRC1qNHczUHVrZUtSS1FCbkpSdm5yNmtfNXZKOHh3WXlmdDVtc2pPajJ0OUJVSnI5MnVVQ3o0R3pFYjR0edIB-wFBVV95cUxPWG95OC1lV2lobVBEUDRNa1RoT21kcjJVakNxWEl0NlhwWFFPRl9qRzlTNjA3WUt2Um1NQ2FuWVFoRlFwaVJTWHdVRHYzQ21RVHlVeThTRkVXd3RDc3FKc0hlTVpqM2hlMFU0UzRfbTUya2E5aVJqQlRxdU5KSHhCT3Q0eDhraXk3ajlFWERSa0ExazhKX2VVb2NhdWJld1RWVUZHQ0ltUmJWSHFYT2kzaldUUzYxeko4TGtlWFBEZDZ0dDc0UTRMZkxpa2tTaGo1UlhQQnJxVXAtMDdXQXRxTmJHeGFPcml4eHI2LVFXVHJPdzR1SWxveHdvQQ?oc=5",
+      "data": "22/12 19:14"
     },
     {
-      "titulo": "Fluminense pode receber bolada por conta de Richarlison - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObTNlbjlKaXpwRzhtemxremZaNmVuSEhma25GdlNSZzl6QmF4SllFczZYVzB3N09pOTIwZjdQMW1PS1Y4WWNVbS1ad1VQQnRwOENHLUFPMTRBS29QS2stZzFuaUN1YVV0SXhwSHBxeTgtV2xhbXp6SDVNSkFISUtJemhoaXpoTmNOOXdENmREcmJIT2htNUdsM25LUDBnOVNsaGRHZlplMG5aNmwybUEtcFZTeFNDcnFvOFFaR0lhbWh6X2Z1d2ZRXzB5aTRwQnhBUTB0UkN2cjRkajl3RHJj?oc=5",
-      "data": "22/12 00:01"
+      "titulo": "Fluminense receberá parte da venda de Richarlison para clube turco; veja valores - ge",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRlBDMVJVTUVFRlNPUGVMVjlUTGR6YWFBc2tVUU5rTDgxTTNtQzUtMU5EbWt2aFZVd0lOQkZjWno0Z005TGotRnJpT1huTXNxQ2tBeVAwZnZOb1dBdm8yVWVtQ0JJZ1BfR2E1MUVJUWs2Ylp5MUFxNms4NlBPLVgzRFVIR3dHZGdEVFhJQ1Izcl82VEZQUm9CZk1QWFhYVlNRVE5FeVg2Mlcxcm5MQmVBSDhIVUc5UGZzaFJHd1c3aGZqNUFDQUR2V0VYOGFraVd2T0MzMDVWdlhqVXdsaTZ5ank5SkXSAfMBQVVfeXFMTk40R0NJX3JzN1dMMWlXbGVZMlFkN2dxNG5LZVNSaUMtSG45QnZheC1yaHRkRlA1MFNHRUFHazI5UG9STWlBREpldjdUOEhFa0xtM0YyZU95LVhrTXJBSDN1b0NYT0NQVlRyTDJYNmhpcDU5X3o5MVFwWHFiOVVLSHA1Yk4xWXZwcEFUVWllNnhsZ1FPZGtfSlU5TGFFamt5MjJWN1JobnhNUUhJazJhZXNtLVFDQkRrNU51UjR5WWZtVHNYQjJsQ2pkSmstU0Vpb1JuckRSQXpweWdpMHFIczBCNEJOOUZhMEpYSEVHTkVUaWlR?oc=5",
+      "data": "22/12 15:32"
     },
     {
-      "titulo": "Ex-Fluminense e especulado no Vasco, Richarlison escolhe novo destino em negócio milionário - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTnZzbEFiM0ZqdmlyMTBBcElNS0M4SURuQ0ttM3pDbl9mNm00QlNZQlRDTXA4Rld5bUtIUUFScVZrYkRscWcxTmp3b3o4Zlc4TVkxenRYaEVlYjNfNjRrM2lZajJ5MUdfR1FkQVhtWEVUeHp3c0JldDZURnlVcXF6N20wZ0hCWkFqWjFUX2RmcEs0WEFiVnRaUGxXc3J5SGR5MWxQR0hlYTY0NTFqRHNwNmg1U2dBSFFv?oc=5",
-      "data": "21/12 12:55"
+      "titulo": "Quanto Fluminense pode lucrar com venda de Richarlison? - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORlFYUEpPeEl0X0FLXy1yQzYtMVJZVUpLUHIyVDRaMTVrWENjZVJsTVhLUnBJcXJTTW1FTW5lb1BGUW1nVV9nMU52RkV2ZUVZQTdFdFBUOTNYaElIdnZ3aTF6bHdvM0ZrajFFUHBvUElJT3FCakJrM0NSU0pYeldlTlZqdmpUOTZkMWpLZmVKUFctdVpad1l2Z3R3?oc=5",
+      "data": "22/12 19:58"
     },
     {
-      "titulo": "Fluminense tenta blindar Martinelli do interesse do Palmeiras - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQblpJNzZNdmJGTmdFVjVHNjkzZkhYdFhsTS1jLUp1eXFiUHR0WllNUEc1YjJ6TUduOWJNajZZRldEWEFCSGNQcmNaY2JaSmlDaUFXN1ZFQjZJSDdyNi1GM3pxejNKNks4dW52NEQ3a3pXb0hjYUZOdGozRDRmWnpUbnBwbjNzLWlmUGlTUVNpeVhuenIzQ2FySWNvOE9VUFEzSXY2MXN4UDBTSmY4b0w3MWl6SV9ZdFc5SHVzcjMyYXZRM1Y5UWdubHlHVzA0QnZVc1VSNEJQMnFuaktEMEd5YmtyNVFSVjI4N2poYlVSb212QW9kM0JPMQ?oc=5",
-      "data": "22/12 12:57"
+      "titulo": "Ida de Richarlison ao Trabzonspor pode render R$ 600 mil ao Fluminense - Metrópoles",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNlRVWjN4b19FdEQzbTBmUE1kRDRXaC1iR3lINV8wRDgxQ1NycUVvbFdDYWpaV0p3WFFRSE8ya0dWT0s1WW9xNUFHOHdFV1JDdDZUdzEtWTNFVFV0cE9wSjk4cFdHWEpQT01UMU1ReEdvNFNXbEZid0E1bl9PR3dIUTg5TDFIcjV3VXdfbXZuSHluemtqYmZCMUVOYXBxTWhGOTBjd182MzE?oc=5",
+      "data": "22/12 19:33"
     },
     {
-      "titulo": "Retrô 2026: Fluminense se consolida, mas bate na trave - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaFNob2NWSjVnRUZCU09McDJpV2JhcjRWcjl3bkFzY2U5RlRCTHRMRlhaTDR4QnJtOHNWNG0xRHVQYmdQMzh1aTBtM1QyczVJZkd5bW40MV83Tl9rdDV0VUV1VGtuN3hzZlg3a0R5bk1oZTRnaDJKQ20tOVA5S21vTlFVd0IxdXNKdnZab3QzYTY0SnJBYkFJaQ?oc=5",
-      "data": "22/12 10:00"
+      "titulo": "Fluminense se une em projeto de R$ 14 milhões para CT de Xerém - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX2ZDZFQzU0xWc053akJxNFp2a0dfOGNsSmNsLVVuTW5xU3I2b0R2WHljTWtRNlduSkNGaTdjQ1Y5UkpramtiZV85THlxSVBnbmpEYk01cnY5V2VVOG5xY2NGQ1JHTlZfeU9fQTJvVGtxemxRX1VTckpZVnIzTF9BTUQzd2lPV3AxaHVxWWp3XzA4VUNyNW5teldTaWVGakUtZkc1NFQwZml3NTNMcUlqbnV4ZTkyOEFGQTY5WldnWjF6QnpHeHF0VTZaNXl3ajlMdnN4MGVYVmYzajE2bHJWak1QQmI1UQ?oc=5",
+      "data": "22/12 16:42"
     }
   ],
   "avisos": [
