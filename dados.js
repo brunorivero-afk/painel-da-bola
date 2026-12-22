@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "22/12/2026 02:20",
+  "atualizado_em": "22/12/2026 10:23",
   "jogos": [
     {
       "sport": "futebol",
@@ -1147,63 +1147,83 @@ window.PAINEL_DATA = {
       "channels": [
         "SporTV2"
       ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-22",
+      "time": "18:15",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Monte Carmelo x Goiás",
+      "channels": [
+        "SporTV2"
+      ]
+    },
+    {
+      "sport": "volei",
+      "date": "2026-12-22",
+      "time": "20:30",
+      "competition": "Vôlei (SporTV2)",
+      "match": "Minas x Praia Clube",
+      "channels": [
+        "SporTV2"
+      ]
     }
   ],
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 32.7,
-      "temp_min": 25.0,
-      "chance_chuva": 12,
-      "condicao": "Nublado"
+      "temp_max": 32.1,
+      "temp_min": 25.3,
+      "chance_chuva": 22,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 30.9,
-      "temp_min": 24.8,
-      "chance_chuva": 59,
+      "temp_max": 31.3,
+      "temp_min": 25.2,
+      "chance_chuva": 63,
       "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
       "temp_max": 28.9,
-      "temp_min": 21.7,
-      "chance_chuva": 80,
+      "temp_min": 21.5,
+      "chance_chuva": 88,
       "condicao": "Garoa fraca"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 29.7,
-      "temp_min": 20.2,
-      "chance_chuva": 96,
-      "condicao": "Garoa fraca"
+      "temp_max": 30.1,
+      "temp_min": 20.5,
+      "chance_chuva": 99,
+      "condicao": "Trovoada"
     }
   ],
   "noticias": [
-    {
-      "titulo": "Ex-Fluminense e especulado no Vasco, Richarlison escolhe novo destino em negócio milionário - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTnZzbEFiM0ZqdmlyMTBBcElNS0M4SURuQ0ttM3pDbl9mNm00QlNZQlRDTXA4Rld5bUtIUUFScVZrYkRscWcxTmp3b3o4Zlc4TVkxenRYaEVlYjNfNjRrM2lZajJ5MUdfR1FkQVhtWEVUeHp3c0JldDZURnlVcXF6N20wZ0hCWkFqWjFUX2RmcEs0WEFiVnRaUGxXc3J5SGR5MWxQR0hlYTY0NTFqRHNwNmg1U2dBSFFv?oc=5",
-      "data": "21/12 12:55"
-    },
     {
       "titulo": "Venda de Richarlison pode render bolada para o Fluminense; veja valores - Rádio Itatiaia",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVEgtcXpCQVg2UHJlWk1Kbnc4UHNMbFptZU42dl9tTUNNNFZKclNRVE5iNkdsbjVManZjbkpqLTkybWoxdW1JY1pFLWE0Tm9RYWlSNGVXSjY0S1V2OVRSYno0N1pKVzRxV1JXUUYySzNDeGdzaTdZU3JRUHRMMTh3M2lteE9xLWF4WFFsWDdUdUZaYW84c0IxMUdsY042RHVMR2FGRUp3S1VVNEJZTk5tempaZVhzTk1uU1k3d1p3cE1EOHhiazBPMUIxSDZ5emxmVlFBTy1POTV6RE4yYzBGZ0VINkQ0UUQtYWE2TEpxdW1Jdw?oc=5",
       "data": "21/12 17:28"
     },
     {
-      "titulo": "Richarlison pode custar praticamente o mesmo que Castillo custou ao Fluminense - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMHE0Z0VTRlpreXlvU3FhY3A3d05lLW9qNHBJQ1puUUFKOFdWeGJuRm1jbTktQVcxUWxPU0hLVVJKTW1GQ1JKUUV2WHJJbEZ0Q1hiZEplSWNDSUFVd0pCcVpHQWhpcVZ2c3d5VXVqUVRUUGpQUnVXUkY1Znd5RkdrLVE2R2xUYTc5RS1iSE55NDVSMlUtWjZiZGxSaGJXTlVTb05pNmRFS1h0YlNZa2dXaW9NY0Vrc1JJSWlrMWdKSmQwYU9HYkdzd1FLY0RTQzh3Y01XSjVaeDhCR0pQOWtrOGk1b0VKbGhCVEFZRVR3UVhOSUNuVU13Nm1mQklCZw?oc=5",
-      "data": "22/12 00:06"
+      "titulo": "Fluminense pode receber bolada por conta de Richarlison - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObTNlbjlKaXpwRzhtemxremZaNmVuSEhma25GdlNSZzl6QmF4SllFczZYVzB3N09pOTIwZjdQMW1PS1Y4WWNVbS1ad1VQQnRwOENHLUFPMTRBS29QS2stZzFuaUN1YVV0SXhwSHBxeTgtV2xhbXp6SDVNSkFISUtJemhoaXpoTmNOOXdENmREcmJIT2htNUdsM25LUDBnOVNsaGRHZlplMG5aNmwybUEtcFZTeFNDcnFvOFFaR0lhbWh6X2Z1d2ZRXzB5aTRwQnhBUTB0UkN2cjRkajl3RHJj?oc=5",
+      "data": "22/12 00:01"
     },
     {
-      "titulo": "O Fluminense se tornou um museu de grandes novidades - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNjA4eFozNWJZczhfUWc4eDFPM0EybGg1MmFVTURQdlFsYkpXMVlESGNkLVdIb2ViRmVXa0w2NmxpemwtSlppZFpfcFZIY1hKQkVoYnEzblpZVF9EQ0NDTXBfWDR4a1BkdnN4RGJiRkRaWGtMcVdJSmtPeXNoNkd5elFQUFhZN3ExX0hqOUtzV3F1WWtyT3pDOU1uQWFtQUMyVUp1WkphWmtCZ1V3aWRpMkU0b245cVNqR0NzR1EyeFQzbVZxZFZUdW1CRGszVDJxaGQyaDVDUkJzWjg?oc=5",
-      "data": "22/12 00:36"
+      "titulo": "Ex-Fluminense e especulado no Vasco, Richarlison escolhe novo destino em negócio milionário - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTnZzbEFiM0ZqdmlyMTBBcElNS0M4SURuQ0ttM3pDbl9mNm00QlNZQlRDTXA4Rld5bUtIUUFScVZrYkRscWcxTmp3b3o4Zlc4TVkxenRYaEVlYjNfNjRrM2lZajJ5MUdfR1FkQVhtWEVUeHp3c0JldDZURnlVcXF6N20wZ0hCWkFqWjFUX2RmcEs0WEFiVnRaUGxXc3J5SGR5MWxQR0hlYTY0NTFqRHNwNmg1U2dBSFFv?oc=5",
+      "data": "21/12 12:55"
     },
     {
-      "titulo": "Sob comando de Fred, Fluminense vence o Cruz Azul e conquista a Copa Xerém sub-20 - ge",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMDlmVjZnYV8yUlR3RUxHakwyQkdqVWx6eUZCZkxMckJzd2tBUldmbVVnR0s4djd0RHc4V2szZmxELTZTNEx3cmVkUHBHdVBwakNJalNsMEx3YlhoX281ZzJodVRKbi13SW4xc2xES0c2aU1xQTlCbVlmNGVXcktfX0xiVDRGcmZYZTZ0cC1PME9oc2c0UjhPSG95dWJ3SkppRV9vMy11MFQxc00tSmFzY1U4YnRmbzZGUnFnRFkySkZDVEg4MTJmcVE4OFpPMFJNQThKb1U3M1JsbmpscnpsRC04UdIB8gFBVV95cUxQREJJXzFvbllJUC1kcjVLZmpyaWZneFZPNmdxQktoUHBHWUVfb19EeGlYX3dGZ2JtVjc3emJvaEZKekZZTDNkcDFRVEdDLXc5bXdCTTVQQjB1aGZqMDRZQnExODJ3VDBUbnREb2hKTEJNSG52U1BJZ0RhUU5BenFzU0RNRXB5cno5UnpES0lCTHJKNUtuOThWaWFIOHVoWG9wUmdKOU1GY0tHeGRYN0NVNWFQRXdvOGQtbVc4Y3NpUGFTUF9SNkJ3bTNkcW1DR2k1MWZPNVFRemVaVE5ETkkwVHRmSUp6c09KRl8wNFRva2R2Zw?oc=5",
-      "data": "21/12 19:49"
+      "titulo": "Fluminense tenta blindar Martinelli do interesse do Palmeiras - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQblpJNzZNdmJGTmdFVjVHNjkzZkhYdFhsTS1jLUp1eXFiUHR0WllNUEc1YjJ6TUduOWJNajZZRldEWEFCSGNQcmNaY2JaSmlDaUFXN1ZFQjZJSDdyNi1GM3pxejNKNks4dW52NEQ3a3pXb0hjYUZOdGozRDRmWnpUbnBwbjNzLWlmUGlTUVNpeVhuenIzQ2FySWNvOE9VUFEzSXY2MXN4UDBTSmY4b0w3MWl6SV9ZdFc5SHVzcjMyYXZRM1Y5UWdubHlHVzA0QnZVc1VSNEJQMnFuaktEMEd5YmtyNVFSVjI4N2poYlVSb212QW9kM0JPMQ?oc=5",
+      "data": "22/12 12:57"
+    },
+    {
+      "titulo": "Retrô 2026: Fluminense se consolida, mas bate na trave - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaFNob2NWSjVnRUZCU09McDJpV2JhcjRWcjl3bkFzY2U5RlRCTHRMRlhaTDR4QnJtOHNWNG0xRHVQYmdQMzh1aTBtM1QyczVJZkd5bW40MV83Tl9rdDV0VUV1VGtuN3hzZlg3a0R5bk1oZTRnaDJKQ20tOVA5S21vTlFVd0IxdXNKdnZab3QzYTY0SnJBYkFJaQ?oc=5",
+      "data": "22/12 10:00"
     }
   ],
   "avisos": [
