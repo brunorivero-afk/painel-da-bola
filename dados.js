@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "21/12/2026 20:24",
+  "atualizado_em": "22/12/2026 02:20",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,27 +1130,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-21",
-      "time": "18:15",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Monte Carmelo x Goiás",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-21",
-      "time": "20:30",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Minas x Praia Clube",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "time": "18:10",
       "competition": "Vôlei (SporTV2)",
       "match": "Brusque x Sesi-Bauru",
@@ -1160,7 +1140,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Norde Vôlei x Minas",
@@ -1172,58 +1152,58 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 31.0,
-      "temp_min": 24.6,
-      "chance_chuva": 8,
-      "condicao": "Garoa fraca"
+      "temp_max": 32.7,
+      "temp_min": 25.0,
+      "chance_chuva": 12,
+      "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 30.0,
-      "temp_min": 24.7,
-      "chance_chuva": 51,
-      "condicao": "Neblina"
+      "temp_max": 30.9,
+      "temp_min": 24.8,
+      "chance_chuva": 59,
+      "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 28.5,
-      "temp_min": 21.5,
-      "chance_chuva": 100,
-      "condicao": "Garoa"
+      "temp_max": 28.9,
+      "temp_min": 21.7,
+      "chance_chuva": 80,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 30.8,
+      "temp_max": 29.7,
       "temp_min": 20.2,
-      "chance_chuva": 100,
-      "condicao": "Trovoada com granizo"
+      "chance_chuva": 96,
+      "condicao": "Garoa fraca"
     }
   ],
   "noticias": [
     {
-      "titulo": "Negócio milionário de Richarlison pode render bolada ao Fluminense; veja quanto - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFVaMmpqRmphOXNVTDJjNGROU2pmVjZibnQ5ZGhEYkVWbUZKdUFBUkdMQnhBa0tBVmlCdmN5SmpidW9OWXR1Ull2UkFHZG5hLVZxcjVyaWJ2X01ZeDg0NU1sWjFDMUN1aG5fUzZZNXN1UmcwMlIyd0ltU1FCNW9jZ1ExcXJ6V2lWbkVKVzZUT3BXX2lWTUpxajcxRXdFdVgxZTlmSHU3Vmg?oc=5",
-      "data": "21/12 13:53"
+      "titulo": "Ex-Fluminense e especulado no Vasco, Richarlison escolhe novo destino em negócio milionário - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTnZzbEFiM0ZqdmlyMTBBcElNS0M4SURuQ0ttM3pDbl9mNm00QlNZQlRDTXA4Rld5bUtIUUFScVZrYkRscWcxTmp3b3o4Zlc4TVkxenRYaEVlYjNfNjRrM2lZajJ5MUdfR1FkQVhtWEVUeHp3c0JldDZURnlVcXF6N20wZ0hCWkFqWjFUX2RmcEs0WEFiVnRaUGxXc3J5SGR5MWxQR0hlYTY0NTFqRHNwNmg1U2dBSFFv?oc=5",
+      "data": "21/12 12:55"
+    },
+    {
+      "titulo": "Venda de Richarlison pode render bolada para o Fluminense; veja valores - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVEgtcXpCQVg2UHJlWk1Kbnc4UHNMbFptZU42dl9tTUNNNFZKclNRVE5iNkdsbjVManZjbkpqLTkybWoxdW1JY1pFLWE0Tm9RYWlSNGVXSjY0S1V2OVRSYno0N1pKVzRxV1JXUUYySzNDeGdzaTdZU3JRUHRMMTh3M2lteE9xLWF4WFFsWDdUdUZaYW84c0IxMUdsY042RHVMR2FGRUp3S1VVNEJZTk5tempaZVhzTk1uU1k3d1p3cE1EOHhiazBPMUIxSDZ5emxmVlFBTy1POTV6RE4yYzBGZ0VINkQ0UUQtYWE2TEpxdW1Jdw?oc=5",
+      "data": "21/12 17:28"
+    },
+    {
+      "titulo": "Richarlison pode custar praticamente o mesmo que Castillo custou ao Fluminense - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMHE0Z0VTRlpreXlvU3FhY3A3d05lLW9qNHBJQ1puUUFKOFdWeGJuRm1jbTktQVcxUWxPU0hLVVJKTW1GQ1JKUUV2WHJJbEZ0Q1hiZEplSWNDSUFVd0pCcVpHQWhpcVZ2c3d5VXVqUVRUUGpQUnVXUkY1Znd5RkdrLVE2R2xUYTc5RS1iSE55NDVSMlUtWjZiZGxSaGJXTlVTb05pNmRFS1h0YlNZa2dXaW9NY0Vrc1JJSWlrMWdKSmQwYU9HYkdzd1FLY0RTQzh3Y01XSjVaeDhCR0pQOWtrOGk1b0VKbGhCVEFZRVR3UVhOSUNuVU13Nm1mQklCZw?oc=5",
+      "data": "22/12 00:06"
+    },
+    {
+      "titulo": "O Fluminense se tornou um museu de grandes novidades - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNjA4eFozNWJZczhfUWc4eDFPM0EybGg1MmFVTURQdlFsYkpXMVlESGNkLVdIb2ViRmVXa0w2NmxpemwtSlppZFpfcFZIY1hKQkVoYnEzblpZVF9EQ0NDTXBfWDR4a1BkdnN4RGJiRkRaWGtMcVdJSmtPeXNoNkd5elFQUFhZN3ExX0hqOUtzV3F1WWtyT3pDOU1uQWFtQUMyVUp1WkphWmtCZ1V3aWRpMkU0b245cVNqR0NzR1EyeFQzbVZxZFZUdW1CRGszVDJxaGQyaDVDUkJzWjg?oc=5",
+      "data": "22/12 00:36"
     },
     {
       "titulo": "Sob comando de Fred, Fluminense vence o Cruz Azul e conquista a Copa Xerém sub-20 - ge",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMDlmVjZnYV8yUlR3RUxHakwyQkdqVWx6eUZCZkxMckJzd2tBUldmbVVnR0s4djd0RHc4V2szZmxELTZTNEx3cmVkUHBHdVBwakNJalNsMEx3YlhoX281ZzJodVRKbi13SW4xc2xES0c2aU1xQTlCbVlmNGVXcktfX0xiVDRGcmZYZTZ0cC1PME9oc2c0UjhPSG95dWJ3SkppRV9vMy11MFQxc00tSmFzY1U4YnRmbzZGUnFnRFkySkZDVEg4MTJmcVE4OFpPMFJNQThKb1U3M1JsbmpscnpsRC04UdIB8gFBVV95cUxQREJJXzFvbllJUC1kcjVLZmpyaWZneFZPNmdxQktoUHBHWUVfb19EeGlYX3dGZ2JtVjc3emJvaEZKekZZTDNkcDFRVEdDLXc5bXdCTTVQQjB1aGZqMDRZQnExODJ3VDBUbnREb2hKTEJNSG52U1BJZ0RhUU5BenFzU0RNRXB5cno5UnpES0lCTHJKNUtuOThWaWFIOHVoWG9wUmdKOU1GY0tHeGRYN0NVNWFQRXdvOGQtbVc4Y3NpUGFTUF9SNkJ3bTNkcW1DR2k1MWZPNVFRemVaVE5ETkkwVHRmSUp6c09KRl8wNFRva2R2Zw?oc=5",
       "data": "21/12 19:49"
-    },
-    {
-      "titulo": "Fred leva Fluminense ao segundo título no comando do time sub-20 - iG Esportes",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUDFSMzRMU2NDXzN2WWVlYmRucFhVakgwZjJzTEIxeVFOQm5BcV9RRkJ0dDZETzBHQnlKNzhId0x5MXh2a3paR2syX0J6Y2E4UmMzNE1ObmUzQ0VuTUFmcUZEdUZnWkN2TG9tYl9rY2pMM1IwRVZnR2lQcHZBWjVnanl6OXpLYWducUNJTldHQ1BwWHZ5czlGSTVOVdIBoAFBVV95cUxNcWlod0lMeV9OcmVmUGN2dFJjVWxvWjV5ZmZ5bTQzRGRpanc3bU91TkNmc0RTZ2lCZE9UOVlsdC1jNnc0LW8wZ2pBaC1xaG5UWUVwaVpyWDBld3cxdk1Yc0cwamNPeDFHbGo4TWlOV19vcldGNmI3VFhTVDFIdTFvOVBMbXFTZmVnU0FFMXNlQWx3X0NJLWZXc1doUlVSWWEt?oc=5",
-      "data": "21/12 21:12"
-    },
-    {
-      "titulo": "Fluminense busca título inédito da Copa Xerém Sub-20 nesta segunda-feira - Fluminense Football Club",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcFpBbHhicG5HYUFvM1NxeDVGU1hSVkh4RVcyRTNWQVhBRU9EemNjR2ZnOVB4eVJCNlNqck4wR1VqYTRja2ZoTUtoNjNaRlJZejFVR25ib1lKYmJtc1BzMGQ1ZWJPb0FoNjg1V1otMWpyeEJUWFZQeDNYanhXaEMzV0lpb1pPZ080UVJoZjNLb20xTmxpNUR0Y3VnSkFNU1loUS1JUFRrY3ViVHA3aWxN?oc=5",
-      "data": "21/12 13:00"
-    },
-    {
-      "titulo": "Fluminense segue em busca de diminuir folha salarial para 2027 - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYlMwVm5JcVotWHo2MUZvenEwblRjNVdQSWs3d054SnJCQVpoQ0N4a05kb2FFd1FqaGxEQzloTnBjbDhUbmhPeGJ6b3JZa2xTNFpYalgwMHhsMHEzcVJ6Qkk4YTBBei10OTV5M3hVZlVYM3owbWp6bms2U09lbkFnclA2am9CZ1JNN1RVNVRWeU9kSlBXOVBTZUlvLUpuQzh1Vm40TlZ4VnVEVzZhVVA2WTlfUVFCUWtuN3F5NTh0OHZRazR2NmFOWVF5dmh1eTRHVzFJM2dlamszdGJjT0U5bkkxWUZUbFFN?oc=5",
-      "data": "21/12 18:05"
     }
   ],
   "avisos": [
