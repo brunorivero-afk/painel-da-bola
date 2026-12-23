@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "22/12/2026 17:09",
+  "atualizado_em": "22/12/2026 21:58",
   "jogos": [
     {
       "sport": "futebol",
@@ -1131,16 +1131,6 @@
     {
       "sport": "volei",
       "date": "2026-12-22",
-      "time": "18:10",
-      "competition": "Vôlei (SporTV2)",
-      "match": "Brusque x Sesi-Bauru",
-      "channels": [
-        "SporTV2"
-      ]
-    },
-    {
-      "sport": "volei",
-      "date": "2026-12-22",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Norde Vôlei x Minas",
@@ -1172,58 +1162,58 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 32.6,
+      "temp_max": 33.0,
       "temp_min": 25.6,
-      "chance_chuva": 45,
-      "condicao": "Garoa fraca"
+      "chance_chuva": 16,
+      "condicao": "Neblina"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 31.3,
+      "temp_max": 32.7,
       "temp_min": 25.2,
-      "chance_chuva": 82,
+      "chance_chuva": 57,
       "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 29.2,
+      "temp_max": 29.7,
       "temp_min": 21.0,
-      "chance_chuva": 97,
+      "chance_chuva": 71,
       "condicao": "Garoa fraca"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 30.2,
+      "temp_max": 29.9,
       "temp_min": 20.3,
-      "chance_chuva": 100,
-      "condicao": "Trovoada com granizo"
+      "chance_chuva": 84,
+      "condicao": "Garoa fraca"
     }
   ],
   "noticias": [
     {
-      "titulo": "Fluminense abre votação para escolher ídolos que serão homenageados no museu do clube - ge",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWkpBX2J6RTRQLXozYmhnNmhRenZkNXFXSWdLLXp2SmdmbnBabnFsVzU5LUI3QmpaYXFMaXlJREl6cXNyRFppUW9FNTdBVDE2dHo4cFA0OHRKMzRMTnIyazFORGVnanRCSGhKYkVtRVlkcmdkaUdNaURNOUwxbFo4SUl4NXpCOEszQTdOZUloaTRwX0hLM184ZjhwMnRKczV2bzhSeHAzd3JwaW1RUVRNRC1qNHczUHVrZUtSS1FCbkpSdm5yNmtfNXZKOHh3WXlmdDVtc2pPajJ0OUJVSnI5MnVVQ3o0R3pFYjR0edIB-wFBVV95cUxPWG95OC1lV2lobVBEUDRNa1RoT21kcjJVakNxWEl0NlhwWFFPRl9qRzlTNjA3WUt2Um1NQ2FuWVFoRlFwaVJTWHdVRHYzQ21RVHlVeThTRkVXd3RDc3FKc0hlTVpqM2hlMFU0UzRfbTUya2E5aVJqQlRxdU5KSHhCT3Q0eDhraXk3ajlFWERSa0ExazhKX2VVb2NhdWJld1RWVUZHQ0ltUmJWSHFYT2kzaldUUzYxeko4TGtlWFBEZDZ0dDc0UTRMZkxpa2tTaGo1UlhQQnJxVXAtMDdXQXRxTmJHeGFPcml4eHI2LVFXVHJPdzR1SWxveHdvQQ?oc=5",
-      "data": "22/12 19:14"
+      "titulo": "Fluminense utilizará recursos de parceira para reformar Xerém - O Dia",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbnhMdFlsdGtERlFGaE5ZVDlaQ0pRMzVURHZqTHlRdGxMZS1UeG93UmZMUU0xa25PNW15ajd2NjhRa3RQNG9tMWVWQi1MNklka2ZsQlllU3lrclpESElxdnp4aEx2dVc2QmxmOXhKQUVLNHZiZFZJX2R0RXZ0cEZWSHZNTG1aMnlaM1Z1azV4RGdNc0E2QmlpRG1UWUNuS2pwck50QWxfcDI3RkpXeWVIcnNBWmU2RlgxeW5KcmVQMG1UZ9IBxwFBVV95cUxQSEpzR21ZRHpsdlNNdk52NTQ0b3dPeHQ4S2tBZzBNZktMc1ZwRW5LbzRLOU52aklrUy10bHBjc1FoNFNUd2lSVGFtYTRvT0dyRGR3ZGhqcksxa1JMTzRaNkdkLS1MWFk0LUJWZHFMMDFWMC1UenR4aEE1VzB3NlpMa1VpWldKN3diYzhlYmk0WHlYZXJyLUp5ZTJkbWgyZVZDUDRUU0lfUzV3MG44NVhURzJhQkljd3VRSUFiSVMtMmJpZ3IwMHYw?oc=5",
+      "data": "22/12 22:00"
     },
     {
-      "titulo": "Fluminense receberá parte da venda de Richarlison para clube turco; veja valores - ge",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRlBDMVJVTUVFRlNPUGVMVjlUTGR6YWFBc2tVUU5rTDgxTTNtQzUtMU5EbWt2aFZVd0lOQkZjWno0Z005TGotRnJpT1huTXNxQ2tBeVAwZnZOb1dBdm8yVWVtQ0JJZ1BfR2E1MUVJUWs2Ylp5MUFxNms4NlBPLVgzRFVIR3dHZGdEVFhJQ1Izcl82VEZQUm9CZk1QWFhYVlNRVE5FeVg2Mlcxcm5MQmVBSDhIVUc5UGZzaFJHd1c3aGZqNUFDQUR2V0VYOGFraVd2T0MzMDVWdlhqVXdsaTZ5ank5SkXSAfMBQVVfeXFMTk40R0NJX3JzN1dMMWlXbGVZMlFkN2dxNG5LZVNSaUMtSG45QnZheC1yaHRkRlA1MFNHRUFHazI5UG9STWlBREpldjdUOEhFa0xtM0YyZU95LVhrTXJBSDN1b0NYT0NQVlRyTDJYNmhpcDU5X3o5MVFwWHFiOVVLSHA1Yk4xWXZwcEFUVWllNnhsZ1FPZGtfSlU5TGFFamt5MjJWN1JobnhNUUhJazJhZXNtLVFDQkRrNU51UjR5WWZtVHNYQjJsQ2pkSmstU0Vpb1JuckRSQXpweWdpMHFIczBCNEJOOUZhMEpYSEVHTkVUaWlR?oc=5",
-      "data": "22/12 15:32"
+      "titulo": "Fluminense investe R$ 14 milhões em reforma do CT de Xerém - CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTWttSlBBbkRPWEswSWg2YndzM01KeE9PN05mOXpSQ3MxTk55N3JHODNXWk85eVg2ZUVXSEdTazVHX0xQYlVnTENBVGZfbmZEQVB3cE9lWFJFU0FFYWszNjl2ZzZZRXk5UElGSjItMEQwak1uUTk2LTZYRHoxZ3pvc1VhelF2UTRZODRVWldXLXlNMHUyLU1yXy1LSzhieUFuQ1pDc25vTFh1VDJxS0wtTmVhT0xwQQ?oc=5",
+      "data": "22/12 14:22"
     },
     {
-      "titulo": "Quanto Fluminense pode lucrar com venda de Richarlison? - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORlFYUEpPeEl0X0FLXy1yQzYtMVJZVUpLUHIyVDRaMTVrWENjZVJsTVhLUnBJcXJTTW1FTW5lb1BGUW1nVV9nMU52RkV2ZUVZQTdFdFBUOTNYaElIdnZ3aTF6bHdvM0ZrajFFUHBvUElJT3FCakJrM0NSU0pYeldlTlZqdmpUOTZkMWpLZmVKUFctdVpad1l2Z3R3?oc=5",
-      "data": "22/12 19:58"
+      "titulo": "Fluminense vai reformar CT de Xerém com recursos da parceria - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVUtDWEJHdDdsN2dmRXBOWkIwNHcwdW5zVnVhZ1NOaVRkREVUTHFVQ2ktVUFFalEwQ19xZFE3azN6Z3dBY1BGYXRfM0w2UWhzWTB6RjJYcWszYndQSnRfMndmVzlMblFmRFg0dG1Ja0h5OXA0VFJSUWh0TmJ4ZWNnQy1VTll4YVQ3RXVzUXBPWTc5dFVlaEdydGNQS01RT1J0U1h3Q0dPai1jcHpfSDNvUi01OXJzTkViR1E0N2gwTDZNa0h5Z2VGMEpIQVRyS1BhWWNOZXVwQktKazdvTHJjZHB1MlBKdw?oc=5",
+      "data": "22/12 19:05"
     },
     {
-      "titulo": "Ida de Richarlison ao Trabzonspor pode render R$ 600 mil ao Fluminense - Metrópoles",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNlRVWjN4b19FdEQzbTBmUE1kRDRXaC1iR3lINV8wRDgxQ1NycUVvbFdDYWpaV0p3WFFRSE8ya0dWT0s1WW9xNUFHOHdFV1JDdDZUdzEtWTNFVFV0cE9wSjk4cFdHWEpQT01UMU1ReEdvNFNXbEZid0E1bl9PR3dIUTg5TDFIcjV3VXdfbXZuSHluemtqYmZCMUVOYXBxTWhGOTBjd182MzE?oc=5",
-      "data": "22/12 19:33"
+      "titulo": "Jornalista divulga prazo previsto para SAF do Fluminense sair do papel, caso se concretize - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSnJrNi15X3NFUG1nWFpVSmhudnJHaENTZWtwRFFudUFOSl9pTTEyU29RZjRNYnB4cHRrS0l6Nm13T2RNLWNJMlhIeFktSmttZGNNTEZrY25BTGRhSjc5VnJtR01rTTNILThZVWc5bmt0a3Y3YVRKR0NzMWR1dTkyY3VicjRuWU41WVgzUTZnUUh4WmNEb0VIX1VmMnh5a2NwRkZkQkVzem54NGxvUXVQMVpSNkFsQUE?oc=5",
+      "data": "22/12 23:02"
     },
     {
-      "titulo": "Fluminense se une em projeto de R$ 14 milhões para CT de Xerém - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX2ZDZFQzU0xWc053akJxNFp2a0dfOGNsSmNsLVVuTW5xU3I2b0R2WHljTWtRNlduSkNGaTdjQ1Y5UkpramtiZV85THlxSVBnbmpEYk01cnY5V2VVOG5xY2NGQ1JHTlZfeU9fQTJvVGtxemxRX1VTckpZVnIzTF9BTUQzd2lPV3AxaHVxWWp3XzA4VUNyNW5teldTaWVGakUtZkc1NFQwZml3NTNMcUlqbnV4ZTkyOEFGQTY5WldnWjF6QnpHeHF0VTZaNXl3ajlMdnN4MGVYVmYzajE2bHJWak1QQmI1UQ?oc=5",
-      "data": "22/12 16:42"
+      "titulo": "Em meio ao interesse do Palmeiras, Fluminense prioriza a permanência de Martinelli - ge",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQTZuUGE2dGhSWXRpLVNUSXJmR2Vvek9xaDJhMkRGSjYtMVRUaVdwa191RlB5bklrUGJDQ0lHdXpLYW5rT0dmZ1hURFJKY3dETkFCWUpaRmJDN212QWhqTHFkbEFTZEFtZTk0NGpvMEg1UmtneHAyQ1pqek9hRXRSZGgyS3VPRFEzQWVDallXcS11RndfSnd3SDBrSkI5Q2RvMGNQdWJMMFFvdDFTRkxvY1ZyRXNBUk5haDNURzdNRDRDNnRkQ3FkcGVJVy1IUFd6eFplU0NmUkVuaFQ4eUFTLWY0M1FlcTDSAfYBQVVfeXFMTWZFR2tydlFpbU5Cc1J4a0tENEZ1aFRGWmcxVWhpT0x1Y1IzdjEwMkpMQ2xNVmtrTXN5eml3MkVGQ3ZmVTR4LXowcWcyazNnVlc3bFYxa0dLOFRhejNBRS1YY1QzRktoQlBvR0oxRUJLaDl1QlhjWE5VV3hueDVUSW4xTG9md3NISTJDajZTc3Y5MktFakx6TE1IMHQ3MHZrVXNRZ0NnYzhJRzBZQjJPQzgzenpoUXhmUkQ5OTJXYXVVenV6VzhuWG1CVXNrc1NDRl9WM21tZUZVeDZfU0pqa3Z0bi1nLTBIWFZxQVJzV2VpS2NGWWhn?oc=5",
+      "data": "22/12 07:00"
     }
   ],
   "avisos": [
