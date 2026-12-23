@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "23/12/2026 03:57",
+  "atualizado_em": "23/12/2026 11:40",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,58 +1152,58 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 36.4,
-      "temp_min": 27.0,
+      "temp_max": 36.6,
+      "temp_min": 26.8,
       "chance_chuva": 12,
-      "condicao": "Garoa fraca"
-    },
-    {
-      "cidade": "Araruama",
-      "temp_max": 35.1,
-      "temp_min": 25.5,
-      "chance_chuva": 10,
       "condicao": "Nublado"
     },
     {
+      "cidade": "Araruama",
+      "temp_max": 34.3,
+      "temp_min": 25.4,
+      "chance_chuva": 8,
+      "condicao": "Neblina"
+    },
+    {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 29.5,
+      "temp_max": 30.1,
       "temp_min": 21.6,
-      "chance_chuva": 38,
+      "chance_chuva": 23,
       "condicao": "Nublado"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 31.0,
-      "temp_min": 20.9,
-      "chance_chuva": 38,
-      "condicao": "Garoa fraca"
+      "temp_max": 31.3,
+      "temp_min": 20.8,
+      "chance_chuva": 34,
+      "condicao": "Garoa"
     }
   ],
   "noticias": [
     {
-      "titulo": "Em meio ao interesse do Palmeiras, Fluminense prioriza a permanência de Martinelli - ge",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQTZuUGE2dGhSWXRpLVNUSXJmR2Vvek9xaDJhMkRGSjYtMVRUaVdwa191RlB5bklrUGJDQ0lHdXpLYW5rT0dmZ1hURFJKY3dETkFCWUpaRmJDN212QWhqTHFkbEFTZEFtZTk0NGpvMEg1UmtneHAyQ1pqek9hRXRSZGgyS3VPRFEzQWVDallXcS11RndfSnd3SDBrSkI5Q2RvMGNQdWJMMFFvdDFTRkxvY1ZyRXNBUk5haDNURzdNRDRDNnRkQ3FkcGVJVy1IUFd6eFplU0NmUkVuaFQ4eUFTLWY0M1FlcTDSAfYBQVVfeXFMTWZFR2tydlFpbU5Cc1J4a0tENEZ1aFRGWmcxVWhpT0x1Y1IzdjEwMkpMQ2xNVmtrTXN5eml3MkVGQ3ZmVTR4LXowcWcyazNnVlc3bFYxa0dLOFRhejNBRS1YY1QzRktoQlBvR0oxRUJLaDl1QlhjWE5VV3hueDVUSW4xTG9md3NISTJDajZTc3Y5MktFakx6TE1IMHQ3MHZrVXNRZ0NnYzhJRzBZQjJPQzgzenpoUXhmUkQ5OTJXYXVVenV6VzhuWG1CVXNrc1NDRl9WM21tZUZVeDZfU0pqa3Z0bi1nLTBIWFZxQVJzV2VpS2NGWWhn?oc=5",
-      "data": "22/12 07:00"
+      "titulo": "Batalhão vai enfrentar o Fluminense no mesmo estádio onde Interporto venceu time carioca há dez anos - ge",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPenp5MFZDT0RmSUVJc3lXMloyMFJCYVBteTEySm1qSjZuMjA2dlpFNWlYczFUd3JCVVFmb2xua2VGcXlmNUgxb2JvbTJEc1BsQnFRSG9BMVU3VThNTzNPMFB2NlZvcUxycy1yQzhaN3VSUGlXWmltMmhyZHF1Z25tQ1JxcDh5b3RrekxSajN4SGZ0UkRfaFhtU2NVY1JEX3ZvSS0zVl9NYjlaTDFQcHJFcXVWdmhfUDRrYkl6VHN3aXh3Rm9jdTV3dmltYldlWjhmOWt2RFRZcVRFSnNTdTZIR29JYlVISzRjSkhEVE1Sa0RpTkZNNkg4cFRCdkt3VWtUUUkxa1F2czFrSlkzN1VSMdIBnwJBVV95cUxNVmVGbm5ualNleDNtdE15ZlJvTkRlc25UZnBSb3MySl80ZHQ4dmtvUzBDSmpRNXFNZ3NuTHRQbDN1ZFVLUmt1V29lLXJSMnJvOEM3NFhLVkFTejAyLUw4eV80OEx2MThUbnRiQV9GRTZiY2ZaSERPMHZqYl9jRmNUZk1ST0tqYU1EZkczY1pqREFTNGZRRlA5MEpsT2FaMmhLU2NxVXZtdHJ6OEFvZF9HR0JVR21xemlQT0g3Q2ZIVEZScUNCLWN2dXVWREdtUEZLNDk5TzlrNVJYMl9rTUhtOEtJdHpISXF3VG02RU80aUFvMlRmTzk1UXhGdktsV3ZDQXFZcGVONnM5MG1OX3IwQk5pWHNRU1FSTlhqdEhKRQ?oc=5",
+      "data": "23/12 12:00"
     },
     {
-      "titulo": "Palmeiras vê brecha no Fluminense e monitora dupla como plano B a Danilo - UOL",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNThKRGJJSGlmdTZTYmcwbzR0dEwwX3UtS3hwREU3dFRmN2JTWllhdU56ZVhlWUQ1OHg0UVZiTmtxblp5Rmkta29sdS15QXRVb0pIbmcwTmFjUGxMU1pLM19aZHJ6RTZlcVJGcjlkMTZ0WWp1RXRYN2xMSzlkYXBRQzVlbHVHUVFqaVk4aUhhbkItY2toNW5yd3JuZDJEQlJ3dzFaSEkzenQ5NzA3MVZXaEZjdFRscEpHZGVoQklZcU52cFRmVkZ3Q0tfZ2lZRThSWkVxcmJvQ1ZsdG5m?oc=5",
-      "data": "22/12 08:30"
+      "titulo": "Marcão conta como ajudou na permanência de Thiago Silva no Fluminense - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQalZBRTN2eG5QbGwxMmRSUWNHSVh3NmpNdll6YmNoVG5YcDJMSDh1Z3FsWVp3ck9lTGlCVmJIVEVfMFBrdUdUc3pPZ2NXOXpkcHRzYmJWeE4xZGVIMHdiVHFHZ3hlOW02ODRXUlMtN2s4SnNfSEhETUo5cV9CcGtUM09yS2hHNHdwd3VQTjJWeE5TVmotOE12V2lLTTA?oc=5",
+      "data": "23/12 11:27"
     },
     {
-      "titulo": "Fluminense tenta blindar Martinelli do interesse do Palmeiras - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQblpJNzZNdmJGTmdFVjVHNjkzZkhYdFhsTS1jLUp1eXFiUHR0WllNUEc1YjJ6TUduOWJNajZZRldEWEFCSGNQcmNaY2JaSmlDaUFXN1ZFQjZJSDdyNi1GM3pxejNKNks4dW52NEQ3a3pXb0hjYUZOdGozRDRmWnpUbnBwbjNzLWlmUGlTUVNpeVhuenIzQ2FySWNvOE9VUFEzSXY2MXN4UDBTSmY4b0w3MWl6SV9ZdFc5SHVzcjMyYXZRM1Y5UWdubHlHVzA0QnZVc1VSNEJQMnFuaktEMEd5YmtyNVFSVjI4N2poYlVSb212QW9kM0JPMQ?oc=5",
-      "data": "22/12 12:57"
+      "titulo": "Thiago Silva dá declaração sincera sobre sua temporada no Fluminense - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeDkxSlVNNndjWmY2OE91UG4ybktSWkVkOEhGLUpxUk1uMnF1dl9BMVVHNnpvcVpIOENvVXdKM2pha1d2OWhyS1gzNlV0SjRGbFd3Z3R3YUR5UXhDeWdjdXdTakpFUVc5T0ZEZzRXQlgyTm15WnJyY1pQZVNZeThhVlNWeG5SX3RWOGVZM3g4MWNqYUROR1hubDhUVjV1S1djOExNNlN6ZE52LVVVWHY2QmNDbzBKNjhMRWRfY096cG1mVGNDMklrRnlPckFrUEM1MDR5MkdQa19oSzJldllxdkN2clVpclVUNnNBWEJ0YmQ?oc=5",
+      "data": "23/12 09:53"
     },
     {
-      "titulo": "Fluminense tem valor a receber em venda de Richarlison ao futebol turco - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNU3NkXzFSZVdnYW1ReVo3VGRmdlN0MXJSdmRQbXpsODBwWjkzaW9ycnZMMndEMkdIS1AwbHZXR1l5Z2hSMDZKUEF2bWhNVmFEZGR6TldnQ1E1dlBObDE0QXdiQi1ka3p4cl9YRExVcXF3QndwZkxGRU80QnVRM3lEMkNHRS1mbDFFdm9pV0ZDSlI4MXFEUmFUQ0RUb0poYllZaGhWcXJzMnFFelA3YUpnMmt5SmxvRWhmSFB4QXJndW15Skw5Y0N1RzNiT016YTlUak0waXRQemRlNXFUclM4LTAyZmVRUHU1eUUyYmFxTkhxVmtP?oc=5",
-      "data": "22/12 16:53"
+      "titulo": "Marcão revela bastidores de decisão de Thiago Silva de ficar no Fluminense - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQODZmbzVjclhTYS1yekdLWjRTVHNVS0xBRXlMYUF4QjlGREwybmJ4Si1lRXNDLTA2YXZCYW5fYzJkN0ZFUzFfenRzTmZVb2pyUVlIM2dvSXl3aXY1SXZKbmJmVzloYXZjMURyd0s2dDBzVkQtenBST3ZCNDRxS3k3R0ZKYXZRYkdjdEZDZWJtMUVjMGQ5U2ZPWG1EZDBXTHZubk1pelpDZmFSX0lhUlFaZEhQYjc4OFRpaVA2X3hJMEdKWTYtUHhMVmJmZm9XNldaQkhwb0R5LUVZM2NGY2tV?oc=5",
+      "data": "23/12 09:45"
     },
     {
-      "titulo": "Fluminense receberá parte da venda de Richarlison para clube turco; veja valores - ge",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRlBDMVJVTUVFRlNPUGVMVjlUTGR6YWFBc2tVUU5rTDgxTTNtQzUtMU5EbWt2aFZVd0lOQkZjWno0Z005TGotRnJpT1huTXNxQ2tBeVAwZnZOb1dBdm8yVWVtQ0JJZ1BfR2E1MUVJUWs2Ylp5MUFxNms4NlBPLVgzRFVIR3dHZGdEVFhJQ1Izcl82VEZQUm9CZk1QWFhYVlNRVE5FeVg2Mlcxcm5MQmVBSDhIVUc5UGZzaFJHd1c3aGZqNUFDQUR2V0VYOGFraVd2T0MzMDVWdlhqVXdsaTZ5ank5SkXSAfMBQVVfeXFMTk40R0NJX3JzN1dMMWlXbGVZMlFkN2dxNG5LZVNSaUMtSG45QnZheC1yaHRkRlA1MFNHRUFHazI5UG9STWlBREpldjdUOEhFa0xtM0YyZU95LVhrTXJBSDN1b0NYT0NQVlRyTDJYNmhpcDU5X3o5MVFwWHFiOVVLSHA1Yk4xWXZwcEFUVWllNnhsZ1FPZGtfSlU5TGFFamt5MjJWN1JobnhNUUhJazJhZXNtLVFDQkRrNU51UjR5WWZtVHNYQjJsQ2pkSmstU0Vpb1JuckRSQXpweWdpMHFIczBCNEJOOUZhMEpYSEVHTkVUaWlR?oc=5",
-      "data": "22/12 15:32"
+      "titulo": "Novorizontino contrata meia ex-Cruzeiro, Fluminense e Botafogo - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd1RjYXJRVWhrckQ2aHY2b3AxQ0l5UkdpU3ZzX3o2S0dlX3BJUXFBUEsxY0g0dEdXT0czMnhrTUh4RDAweVYyMkd3bW1QRlhFQmN6Zm40UjFLNVhuMWljazh5bDZ2N0tHWnJ4RDNqRTh5ZjNFQ2hlMUxiZlQtVTNOWDdGQ0Z1ZDRZRjVDc2ZQd1BnYTVKWWthUzJmTENrWlNWRVJrT2d1Q2hPX241?oc=5",
+      "data": "23/12 12:19"
     }
   ],
   "avisos": [
