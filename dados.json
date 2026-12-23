@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "23/12/2026 11:40",
+  "atualizado_em": "23/12/2026 17:24",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,58 +1152,58 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 36.6,
+      "temp_max": 37.8,
       "temp_min": 26.8,
-      "chance_chuva": 12,
+      "chance_chuva": 14,
       "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 34.3,
+      "temp_max": 35.7,
       "temp_min": 25.4,
-      "chance_chuva": 8,
+      "chance_chuva": 14,
       "condicao": "Neblina"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 30.1,
+      "temp_max": 29.7,
       "temp_min": 21.6,
-      "chance_chuva": 23,
+      "chance_chuva": 53,
       "condicao": "Nublado"
     },
     {
       "cidade": "Teresópolis",
       "temp_max": 31.3,
       "temp_min": 20.8,
-      "chance_chuva": 34,
-      "condicao": "Garoa"
+      "chance_chuva": 82,
+      "condicao": "Nublado"
     }
   ],
   "noticias": [
     {
-      "titulo": "Batalhão vai enfrentar o Fluminense no mesmo estádio onde Interporto venceu time carioca há dez anos - ge",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPenp5MFZDT0RmSUVJc3lXMloyMFJCYVBteTEySm1qSjZuMjA2dlpFNWlYczFUd3JCVVFmb2xua2VGcXlmNUgxb2JvbTJEc1BsQnFRSG9BMVU3VThNTzNPMFB2NlZvcUxycy1yQzhaN3VSUGlXWmltMmhyZHF1Z25tQ1JxcDh5b3RrekxSajN4SGZ0UkRfaFhtU2NVY1JEX3ZvSS0zVl9NYjlaTDFQcHJFcXVWdmhfUDRrYkl6VHN3aXh3Rm9jdTV3dmltYldlWjhmOWt2RFRZcVRFSnNTdTZIR29JYlVISzRjSkhEVE1Sa0RpTkZNNkg4cFRCdkt3VWtUUUkxa1F2czFrSlkzN1VSMdIBnwJBVV95cUxNVmVGbm5ualNleDNtdE15ZlJvTkRlc25UZnBSb3MySl80ZHQ4dmtvUzBDSmpRNXFNZ3NuTHRQbDN1ZFVLUmt1V29lLXJSMnJvOEM3NFhLVkFTejAyLUw4eV80OEx2MThUbnRiQV9GRTZiY2ZaSERPMHZqYl9jRmNUZk1ST0tqYU1EZkczY1pqREFTNGZRRlA5MEpsT2FaMmhLU2NxVXZtdHJ6OEFvZF9HR0JVR21xemlQT0g3Q2ZIVEZScUNCLWN2dXVWREdtUEZLNDk5TzlrNVJYMl9rTUhtOEtJdHpISXF3VG02RU80aUFvMlRmTzk1UXhGdktsV3ZDQXFZcGVONnM5MG1OX3IwQk5pWHNRU1FSTlhqdEhKRQ?oc=5",
-      "data": "23/12 12:00"
+      "titulo": "Fluminense tem condições para vender meias na mira do Palmeiras - UOL",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYUpwS3g3aUpXV3V6RjZYY2FrUGVjSU9MMm4wWlFpVmRWZlhKTDR1WFJIOWFBaEdnZkFnTnRiZDVmYmFSTXpZN05aYWJoNDdnZEZBQ3ZKdDN6eXRjU1VtM0o0RzFDRFZFVFlQblM5dkt3cDZJSEp2RDI1N280ZmpzZ2tvY3ljZXphZnE3WmFrR2RrN0h5N3AyVExGUHRpUXpQVmVFRHZaQk5kVHB5TDJfZUw4aXRvaTQtUjBNbG1aamliQ3pJMGxjUTZIbzh1ejhP?oc=5",
+      "data": "23/12 08:30"
     },
     {
-      "titulo": "Marcão conta como ajudou na permanência de Thiago Silva no Fluminense - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQalZBRTN2eG5QbGwxMmRSUWNHSVh3NmpNdll6YmNoVG5YcDJMSDh1Z3FsWVp3ck9lTGlCVmJIVEVfMFBrdUdUc3pPZ2NXOXpkcHRzYmJWeE4xZGVIMHdiVHFHZ3hlOW02ODRXUlMtN2s4SnNfSEhETUo5cV9CcGtUM09yS2hHNHdwd3VQTjJWeE5TVmotOE12V2lLTTA?oc=5",
-      "data": "23/12 11:27"
+      "titulo": "Clube russo entra na disputa para contratar Martinelli, do Fluminense - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPR0FtVUZsNFRsVjBPTUJlYmJuUGh5ZkdvQVprcUdXSmJWanctd3JyNGJaeDdNRXE0azRvS3Y3U093V2k1cnRualJ1a0U5aWZHQVJjRy1JeUFoT2RNRTJvdEtxcVY4dENYZ2JLbzFhNXRaY1V5YmFMSlFlbmhRWkcwVTlDRDRrT013Q05pb3dPZ2MtMG1EdU01YWlzX09fYTI1SnV4bTdMNzFtZWlfMklKY2lYWjdRZHZ5VS1Mb01na3NOWlB4TUcyb1NMTW5tT2l2QVYweDdkeGMyS2I5R0VHSUVaTU16N0trbnJnOEtNVGI?oc=5",
+      "data": "23/12 18:13"
     },
     {
-      "titulo": "Thiago Silva dá declaração sincera sobre sua temporada no Fluminense - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeDkxSlVNNndjWmY2OE91UG4ybktSWkVkOEhGLUpxUk1uMnF1dl9BMVVHNnpvcVpIOENvVXdKM2pha1d2OWhyS1gzNlV0SjRGbFd3Z3R3YUR5UXhDeWdjdXdTakpFUVc5T0ZEZzRXQlgyTm15WnJyY1pQZVNZeThhVlNWeG5SX3RWOGVZM3g4MWNqYUROR1hubDhUVjV1S1djOExNNlN6ZE52LVVVWHY2QmNDbzBKNjhMRWRfY096cG1mVGNDMklrRnlPckFrUEM1MDR5MkdQa19oSzJldllxdkN2clVpclVUNnNBWEJ0YmQ?oc=5",
-      "data": "23/12 09:53"
+      "titulo": "Fluminense define condições para vender Martinelli e Hércules - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEpyMW44RHhWdFFVTGx2WE8tMDRLVmtvZzZaM0VFNEtuWWhJM085SnBMNU5oWkpwT2JUajJzUXRvYTVrc3Z2d21oZ0NTSVNBR2xyWHVFeDRKSTFRQkwtY3c0Z2RoejdlUk1RV1FNVEVkeS01Mm1jdzJQcXBiQ2Y2Zk13T2xtNGF5UlpyZ1VSN3dTdw?oc=5",
+      "data": "23/12 15:59"
     },
     {
-      "titulo": "Marcão revela bastidores de decisão de Thiago Silva de ficar no Fluminense - O Tempo",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQODZmbzVjclhTYS1yekdLWjRTVHNVS0xBRXlMYUF4QjlGREwybmJ4Si1lRXNDLTA2YXZCYW5fYzJkN0ZFUzFfenRzTmZVb2pyUVlIM2dvSXl3aXY1SXZKbmJmVzloYXZjMURyd0s2dDBzVkQtenBST3ZCNDRxS3k3R0ZKYXZRYkdjdEZDZWJtMUVjMGQ5U2ZPWG1EZDBXTHZubk1pelpDZmFSX0lhUlFaZEhQYjc4OFRpaVA2X3hJMEdKWTYtUHhMVmJmZm9XNldaQkhwb0R5LUVZM2NGY2tV?oc=5",
-      "data": "23/12 09:45"
+      "titulo": "Fluminense realiza amistoso contra Sub-20 e técnico destaca integração entre equipes - CidadeVerde.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0xpbDNSOXhqSnNmOGg0MDdXZmtTZzNrSG9IejJBSWNlYzZPS1dlRFZhVUx5bDdLeERpSTdobTBpRFdVSHRWWk5YRWtoakZtbjVwUGdmbmx5Q0FQNEJxT1ZiaXB1VWxLX3pZVmxlcHVmalZUSDFaZno5ZWJXX0FWRVBIUVA1M3FVV1NfaHVSWGJmWkhZdnFzVU9uUTJoeGNXa3JUOFlaalNpaVYyeGptYkNpRUdYaEdzNEVXM3dvTEs?oc=5",
+      "data": "23/12 17:30"
     },
     {
-      "titulo": "Novorizontino contrata meia ex-Cruzeiro, Fluminense e Botafogo - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd1RjYXJRVWhrckQ2aHY2b3AxQ0l5UkdpU3ZzX3o2S0dlX3BJUXFBUEsxY0g0dEdXT0czMnhrTUh4RDAweVYyMkd3bW1QRlhFQmN6Zm40UjFLNVhuMWljazh5bDZ2N0tHWnJ4RDNqRTh5ZjNFQ2hlMUxiZlQtVTNOWDdGQ0Z1ZDRZRjVDc2ZQd1BnYTVKWWthUzJmTENrWlNWRVJrT2d1Q2hPX241?oc=5",
-      "data": "23/12 12:19"
+      "titulo": "Sob comando de Fred, Fluminense vence o Cruz Azul e conquista a Copa Xerém sub-20 - ge",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMDlmVjZnYV8yUlR3RUxHakwyQkdqVWx6eUZCZkxMckJzd2tBUldmbVVnR0s4djd0RHc4V2szZmxELTZTNEx3cmVkUHBHdVBwakNJalNsMEx3YlhoX281ZzJodVRKbi13SW4xc2xES0c2aU1xQTlCbVlmNGVXcktfX0xiVDRGcmZYZTZ0cC1PME9oc2c0UjhPSG95dWJ3SkppRV9vMy11MFQxc00tSmFzY1U4YnRmbzZGUnFnRFkySkZDVEg4MTJmcVE4OFpPMFJNQThKb1U3M1JsbmpscnpsRC04UdIB8gFBVV95cUxQREJJXzFvbllJUC1kcjVLZmpyaWZneFZPNmdxQktoUHBHWUVfb19EeGlYX3dGZ2JtVjc3emJvaEZKekZZTDNkcDFRVEdDLXc5bXdCTTVQQjB1aGZqMDRZQnExODJ3VDBUbnREb2hKTEJNSG52U1BJZ0RhUU5BenFzU0RNRXB5cno5UnpES0lCTHJKNUtuOThWaWFIOHVoWG9wUmdKOU1GY0tHeGRYN0NVNWFQRXdvOGQtbVc4Y3NpUGFTUF9SNkJ3bTNkcW1DR2k1MWZPNVFRemVaVE5ETkkwVHRmSUp6c09KRl8wNFRva2R2Zw?oc=5",
+      "data": "21/12 19:49"
     }
   ],
   "avisos": [
