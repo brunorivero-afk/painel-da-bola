@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "23/12/2026 17:24",
+  "atualizado_em": "23/12/2026 22:05",
   "jogos": [
     {
       "sport": "futebol",
@@ -1154,28 +1154,28 @@ window.PAINEL_DATA = {
       "cidade": "Rio de Janeiro",
       "temp_max": 37.8,
       "temp_min": 26.8,
-      "chance_chuva": 14,
+      "chance_chuva": 12,
       "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
       "temp_max": 35.7,
       "temp_min": 25.4,
-      "chance_chuva": 14,
+      "chance_chuva": 4,
       "condicao": "Neblina"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 29.7,
+      "temp_max": 30.2,
       "temp_min": 21.6,
-      "chance_chuva": 53,
+      "chance_chuva": 21,
       "condicao": "Nublado"
     },
     {
       "cidade": "Teresópolis",
       "temp_max": 31.3,
       "temp_min": 20.8,
-      "chance_chuva": 82,
+      "chance_chuva": 23,
       "condicao": "Nublado"
     }
   ],
@@ -1186,24 +1186,24 @@ window.PAINEL_DATA = {
       "data": "23/12 08:30"
     },
     {
-      "titulo": "Clube russo entra na disputa para contratar Martinelli, do Fluminense - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPR0FtVUZsNFRsVjBPTUJlYmJuUGh5ZkdvQVprcUdXSmJWanctd3JyNGJaeDdNRXE0azRvS3Y3U093V2k1cnRualJ1a0U5aWZHQVJjRy1JeUFoT2RNRTJvdEtxcVY4dENYZ2JLbzFhNXRaY1V5YmFMSlFlbmhRWkcwVTlDRDRrT013Q05pb3dPZ2MtMG1EdU01YWlzX09fYTI1SnV4bTdMNzFtZWlfMklKY2lYWjdRZHZ5VS1Mb01na3NOWlB4TUcyb1NMTW5tT2l2QVYweDdkeGMyS2I5R0VHSUVaTU16N0trbnJnOEtNVGI?oc=5",
-      "data": "23/12 18:13"
+      "titulo": "Em meio ao interesse do Palmeiras, Fluminense prioriza a permanência de Martinelli - ge",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQTZuUGE2dGhSWXRpLVNUSXJmR2Vvek9xaDJhMkRGSjYtMVRUaVdwa191RlB5bklrUGJDQ0lHdXpLYW5rT0dmZ1hURFJKY3dETkFCWUpaRmJDN212QWhqTHFkbEFTZEFtZTk0NGpvMEg1UmtneHAyQ1pqek9hRXRSZGgyS3VPRFEzQWVDallXcS11RndfSnd3SDBrSkI5Q2RvMGNQdWJMMFFvdDFTRkxvY1ZyRXNBUk5haDNURzdNRDRDNnRkQ3FkcGVJVy1IUFd6eFplU0NmUkVuaFQ4eUFTLWY0M1FlcTDSAfYBQVVfeXFMTWZFR2tydlFpbU5Cc1J4a0tENEZ1aFRGWmcxVWhpT0x1Y1IzdjEwMkpMQ2xNVmtrTXN5eml3MkVGQ3ZmVTR4LXowcWcyazNnVlc3bFYxa0dLOFRhejNBRS1YY1QzRktoQlBvR0oxRUJLaDl1QlhjWE5VV3hueDVUSW4xTG9md3NISTJDajZTc3Y5MktFakx6TE1IMHQ3MHZrVXNRZ0NnYzhJRzBZQjJPQzgzenpoUXhmUkQ5OTJXYXVVenV6VzhuWG1CVXNrc1NDRl9WM21tZUZVeDZfU0pqa3Z0bi1nLTBIWFZxQVJzV2VpS2NGWWhn?oc=5",
+      "data": "22/12 07:00"
     },
     {
-      "titulo": "Fluminense define condições para vender Martinelli e Hércules - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEpyMW44RHhWdFFVTGx2WE8tMDRLVmtvZzZaM0VFNEtuWWhJM085SnBMNU5oWkpwT2JUajJzUXRvYTVrc3Z2d21oZ0NTSVNBR2xyWHVFeDRKSTFRQkwtY3c0Z2RoejdlUk1RV1FNVEVkeS01Mm1jdzJQcXBiQ2Y2Zk13T2xtNGF5UlpyZ1VSN3dTdw?oc=5",
-      "data": "23/12 15:59"
+      "titulo": "Palmeiras tem dupla de clube carioca como plano B a Danilo | Diário do Grande ABC - Notícias e informações - Diário do Grande ABC",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRy1OcGVxLWVueWNmSFZSNDBzc3N6eXFucHo5NzJqOXdJZnlSeG1wQ0tEX3ZTd0dDS24wRTFWaXdBSUluc2hEd2xPRDlBc1Z4VUFuMElPbDdQQ1RXOEFUeVBKYTdLRGZrODBldUZzYVd1eGlNSW5LVTVyNjZ2M1hiSm54VkFscHE4elVKMzhpOHNGNVVBSnNLWWNGcGdQQmV2?oc=5",
+      "data": "22/12 22:00"
     },
     {
-      "titulo": "Fluminense realiza amistoso contra Sub-20 e técnico destaca integração entre equipes - CidadeVerde.com",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0xpbDNSOXhqSnNmOGg0MDdXZmtTZzNrSG9IejJBSWNlYzZPS1dlRFZhVUx5bDdLeERpSTdobTBpRFdVSHRWWk5YRWtoakZtbjVwUGdmbmx5Q0FQNEJxT1ZiaXB1VWxLX3pZVmxlcHVmalZUSDFaZno5ZWJXX0FWRVBIUVA1M3FVV1NfaHVSWGJmWkhZdnFzVU9uUTJoeGNXa3JUOFlaalNpaVYyeGptYkNpRUdYaEdzNEVXM3dvTEs?oc=5",
-      "data": "23/12 17:30"
+      "titulo": "Fluminense estreia no Carioca dia 13 de janeiro; confira a tabela detalhada - Fluminense Football Club",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVU2VTcxdmNMekN5WFNyaVhJQXdwUm92SW44b21PTEg2MlBnM2pxc3M2OF90eEl3eGp0R1pPRHJIdEc5dThqZFktRjBpcXY0TWttaDFFS3o2R2xJMHVzOVp2OVUtR184UDdIS3F4NjRUcE9sbkQyOGt3R1pZZmVlSGg1YjJhM0lrR2hvOEtFY2ZsSnRSc0FBNFJpRWlKdTNnQ01JMDFlMG1XcllLR2Zmc3V3?oc=5",
+      "data": "23/12 21:43"
     },
     {
-      "titulo": "Sob comando de Fred, Fluminense vence o Cruz Azul e conquista a Copa Xerém sub-20 - ge",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMDlmVjZnYV8yUlR3RUxHakwyQkdqVWx6eUZCZkxMckJzd2tBUldmbVVnR0s4djd0RHc4V2szZmxELTZTNEx3cmVkUHBHdVBwakNJalNsMEx3YlhoX281ZzJodVRKbi13SW4xc2xES0c2aU1xQTlCbVlmNGVXcktfX0xiVDRGcmZYZTZ0cC1PME9oc2c0UjhPSG95dWJ3SkppRV9vMy11MFQxc00tSmFzY1U4YnRmbzZGUnFnRFkySkZDVEg4MTJmcVE4OFpPMFJNQThKb1U3M1JsbmpscnpsRC04UdIB8gFBVV95cUxQREJJXzFvbllJUC1kcjVLZmpyaWZneFZPNmdxQktoUHBHWUVfb19EeGlYX3dGZ2JtVjc3emJvaEZKekZZTDNkcDFRVEdDLXc5bXdCTTVQQjB1aGZqMDRZQnExODJ3VDBUbnREb2hKTEJNSG52U1BJZ0RhUU5BenFzU0RNRXB5cno5UnpES0lCTHJKNUtuOThWaWFIOHVoWG9wUmdKOU1GY0tHeGRYN0NVNWFQRXdvOGQtbVc4Y3NpUGFTUF9SNkJ3bTNkcW1DR2k1MWZPNVFRemVaVE5ETkkwVHRmSUp6c09KRl8wNFRva2R2Zw?oc=5",
-      "data": "21/12 19:49"
+      "titulo": "Destaque no tetra em 2012, Wellington Nem não esconde amor pelo Fluminense: “Meu clube do coração” - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU0l1OTUybEF5dTBnSTAxUXB3cDFjcExNci1uRjNwTmQ5RURWZzdPQ1Boa000Znl2cmwyMTF4LWc0a3ZJSjBvcUFqS1YyNFpodGhNOElkZmVXcE5uU2hVUUI3ZzVmM01RekdwMHFWSkd5ckE5RWozaG5MZnctTmhoZXRKSTcwQkVUVDY0ZWxmN3puSm4yNWZnRm1vWWFRRGF0VlNoR3ZUM1ZuZ0NXSGZSQ1BhRjhQZjc3VGhQVW1R?oc=5",
+      "data": "23/12 21:09"
     }
   ],
   "avisos": [
