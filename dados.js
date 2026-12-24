@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "24/12/2026 13:05",
+  "atualizado_em": "24/12/2026 18:47",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,66 +1152,62 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 36.5,
-      "temp_min": 28.8,
-      "chance_chuva": 0,
+      "temp_max": 36.6,
+      "temp_min": 28.7,
+      "chance_chuva": 20,
       "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 34.5,
-      "temp_min": 25.8,
-      "chance_chuva": 4,
+      "temp_max": 35.3,
+      "temp_min": 25.6,
+      "chance_chuva": 8,
       "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 29.9,
+      "temp_max": 30.1,
       "temp_min": 21.8,
-      "chance_chuva": 24,
+      "chance_chuva": 45,
       "condicao": "Nublado"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 31.4,
-      "temp_min": 21.1,
-      "chance_chuva": 13,
+      "temp_max": 31.1,
+      "temp_min": 21.0,
+      "chance_chuva": 39,
       "condicao": "Garoa fraca"
     }
   ],
   "noticias": [
     {
+      "titulo": "Futebol na véspera de Natal? Botafogo e Fluminense protagonizaram ceia no ano de inauguração do Maracanã - ge",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTFMzc04zWm1ndml0YU5VVXVrMnFYN3dadmJqLTgyMFlEVkNocTV6cjlSRmlDeFFUM0lxRndKTU9lOFFqdXBoc1hmamZyVVozaU9kWGFVT1hoTTRVbC15M1hMZ05aSWJwODlZQUZzRV9XWnZZSHpyVjRvekxSUnl5eU1lMWx3Nmg4X1lXVTNvSTZPYXZhYVZQeGMtemlkbm40M0FmTGNINzcxNEpUanoyY3lWOTF2NXZ5RGFMUnROcC1JVEFBZ2w4dzY2MUJPR1dwUnkzby1aYXQ2NURWalpnZFYxcFVwSXlTWGs4MGhRVFc2R2lCUXg0RkNiVUJUcGtEREHSAZACQVVfeXFMUFBGbUdkc01TNmMxTElZMlJFWnM1Rjh6NjdfQW9UT0kxTTdFc0ZVZlRQdFFhR2lpb21PQl9MX2ZpNzhNUTEwYjhfcXJMcTh5T2Q2Tll4QXpnZGV2ZF81cjZrWnlzbE02RXVXLXRMREg5Uk1OMXplTllhdzJxZGtvWUkyUEdQNVVfeFV5bkxsN3huU1lTWEpDcEhDVVl5bV8tMTcxdkNwUVp6OWZ3b1kyY2l4bHMtUjkwUUdXemRkNS1yZ0dQVkhHNm9uOE84WWNybWtDbGpSQTBQMXZKdWk3TThuRGg1eVd2U2dRczFhcTRlVWdiOUEzZndUd1hPU3ZPTWh3MUxybVNxcTRYQm9HVzk?oc=5",
+      "data": "24/12 17:27"
+    },
+    {
+      "titulo": "Samuel Xavier pede para sair do Fluminense; Botafogo avança - CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLWUwcGIyTklsQVZCbFpYVC0wQmZWZ05QaXVOVi00MHBjdjQ1S0pjNGtaaFVPSVB5S1N0N0RGS29oQXhoNHBURGUweUlfX05oLXd3WEFuUjgwZjBJdFNjNGk2dlJ2TjJ3WDFSRTRJR2h1UWtleDNPRzU5d0RfeG9zUW5pbThLOTVKTzZHRGJqSGdHOUdZcnZ1c1Jva3RrM05Ua3NJV2p6ZDlUWW5mWDJrZnhaLXZOdXc?oc=5",
+      "data": "24/12 17:10"
+    },
+    {
+      "titulo": "Gerson, João Pedro, Evanílson, Alexsander e Isaac: como ex-jogadores renderam milhões ao Fluminense em 2026 - Terra",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNNmlfc3plOF9VV2pvVHVyU19aa0lJblp0N2xoaUh6b04wa0EzWDVuU1QwQkZ3elVDblo1QWRpM0J4SHhqWEJwSDUxd1BsSU9Pb1ZobGNmQlJ5b0dmbXRxbld1VFVBNFlNekZnSU14cGw0Wm9VOVNxQ055ZzdEOGVMMHdKemNsWGhJQVRhUGRzVi1tOU5OTUFaWjhfSkM2ZHFMcXhpZGF1dVZKbndzWjBBZW1SczRFVVZJVm5iVURmVUNGLXdSZlZoVWlxaUpMakY2VHNkVWhTcmM3ZzhaeXRaT3dNaGVFVjViSUFiSU82Q2RHWEk2T1pXWFliZFRLVXIwYzg1TDQ2eTJxSm5jbWlVUXpQX1hRbDUtallnQ3BTWQ?oc=5",
+      "data": "24/12 19:51"
+    },
+    {
+      "titulo": "América-MG contrata ex-Corinthians, Fluminense e Cruzeiro para Série C - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQmNsZmhma0N1NUZ5MDJCU0VrZlFkWV9rRUtFZWFkM2MyLWh3dFZYaGFvQkgza01LeWdWSXVtbXFGUjBxUEtrT0w3cTJBRGJ2XzJSWWtOTF9xYTZVV0tjQzFjai03bVlGV0FiVDhUb1gtN3Z0cHFpcjh0dzZrN0Y3YWk4UG9QQU9QUnhITDRvWG5mYzVCWW5RcVVZYU45dHVyamQyRW8tTGhpcnBFWDBTNEZPdXJqQQ?oc=5",
+      "data": "24/12 12:42"
+    },
+    {
       "titulo": "Fluminense tem condições para vender meias na mira do Palmeiras - UOL",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYUpwS3g3aUpXV3V6RjZYY2FrUGVjSU9MMm4wWlFpVmRWZlhKTDR1WFJIOWFBaEdnZkFnTnRiZDVmYmFSTXpZN05aYWJoNDdnZEZBQ3ZKdDN6eXRjU1VtM0o0RzFDRFZFVFlQblM5dkt3cDZJSEp2RDI1N280ZmpzZ2tvY3ljZXphZnE3WmFrR2RrN0h5N3AyVExGUHRpUXpQVmVFRHZaQk5kVHB5TDJfZUw4aXRvaTQtUjBNbG1aamliQ3pJMGxjUTZIbzh1ejhP?oc=5",
-      "data": "23/12 08:30"
-    },
-    {
-      "titulo": "Jornalista revela clube europeu interessado em Martinelli, do Fluminense - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemxkc29WNmVZYlRSQjFXY3pxSC0tNGtNNU1Oc3NISnNqMVl0a1dBVHpnQkJTczNjX3psVk5PVlJuOEQ4MFNfdEwtNmZITGdQbnFXMWtLRTFHS3g5ZjE1YTc0SUVOZjlTVWI1NWY2d3JKcl9kOWRpaTNTcnJ6TG9UZEZCdS0zcU1meGVYRmNTSXNBSG1kc1pULWRRV1I1NWs?oc=5",
-      "data": "23/12 16:49"
-    },
-    {
-      "titulo": "Impasse com Botafogo aproxima Palmeiras de dupla do Fluminense - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPT05NSFBiVnRhb3hyNlc2TFhiWnB1N3hUYXdlN2R3ZjluMnZ1RFRlSWN0a1d0R1BPRFAtYlB0cl83a0p3TkFISWk3S09PdVJkUkp3aHJGSXVlZTFUaG1iWEQzcnZIU01vZGliWEhodXNCSHJwMXA1RWRwams3dnJDYTJpb1I5dmFRMldzMmZsVExOSzZDMS1Jc2d4VUpRQlZkS2ZIZ1V6Q0EySGlldkpJQ0Q1Smdjb0UtQWNSSXJ3aEZYYVdoVDVVbUEwMW90aE05Y3BXMC12SVhnYVVoZUdBQjFuN0oxdm1BTGJYQjFkcENfWnBWd1dpNTJB?oc=5",
-      "data": "23/12 19:30"
-    },
-    {
-      "titulo": "Lateral-direito pede para deixar o Fluminense e se aproxima de acerto com o Vitória para 2027 - Bnews",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGxOMmVBRWZyVVlDSmtWQmx6RGxRSkk1cFk3c0Z2enVYYWQybG1WMkpIem85M3ZoVVVRSC04NlN6T0h1aGI2WWFPLUlkblAtR0JDa3hDUUlXaEd0U0gwY0pMa1gycktCeVNVNGg4ZFk5YmRMUmVtZFhUZnNFcEFIelFYOFh2S0FxbEIxbXpaMk1FXzhXcTV6OUdBYWNxdnl1bno0SDFzNENxLVI5NDlMQUJWSGhBWjZ0YW1GVU9HY2NWeGZxb0FrNFNncTFhRDZBMzJneUhLY9IB3AFBVV95cUxONDBWSDVUN0QzWHppODlkSmlqay1nWm4yaDFJcm83TVd5TmhsMHJZYXpRU0ZwNzRHcmhsRTJqNXNZR0ZfRHVlMnltSUlPQlFEVXpiS2k1ZUQ5a051b2FIR3VLUm9iOFlybklMX0x6Sy1RbGtCeGtZM3hHdWcxRkRObzVPV2xpVmwwR2xESC1pR0J4UHQ0YmpnQVVKWlBodjZ5aWhTVFpzR0RkYTFTNThSMTdGWVp5M1RUN0gtSTZQbWgwNm5oNVlYeEN5d29La2JPOWt6OVBqQ1V6RF83?oc=5",
-      "data": "24/12 14:30"
-    },
-    {
-      "titulo": "Castillo, Canobbio, Soteldo, Santi Moreno, Lezcano, Hércules, Julián Millán, Savarino, Lucho Acosta, Jemmes, Guilherme Arana, Freytes, Facundo Bernal e Thiago Neves: 14 compras que entraram para a história do Fluminense - Terra",
-      "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQeFcyaGtaZENaZk1qVzRxNEhLOG9kcXR6bXcxWDQxZG5rY1BjX1o4N3hkckFqZGg1TjlKTWJ1X1RnckVhcWhReU02NlJ6bE1tb0lTN0F4b1RqSVRaOTVIWmdLdEIxZE1KZkpMQzRfLV80YzY5VkJ2N2llZWJBN3dOdF9NUzI2YV9LYnUwY09VSzJhWmNrLUgwekJCMTFCR2hRb3Jqa1lKWnQyWENjbEhvdkM4VGt1bW5wLTFzWnZTS2txSDA0cExaQXl6S2RaenJFOEZTS3dGSjBTOVZXeDNSUkg4cldFMlctMVl1SGtqRnRXVm5XNlJaREtiWXpXQTVIZDRiY1NWT01aZHJlMzZNcVF2YlFxT1l6NnktY2VLdnJLRHF0VXNoYThCZm5IZ3Uta0hKUVgwOF9MS3dVRThJa1l2MDdMZnhWdGtzTWZMaE5uNHJFMC1kTFJyMlF2V0c2cktLREVnVUhCVWtMUWZxQzMwYjJGM0plVXRLM1BsaEpLaDZHaWxaTHpEZFBVWEpsWHk1ZDlvUGFOYnpIemhLcEJoYkhWY3Jo?oc=5",
-      "data": "24/12 11:31"
+      "data": "23/12 13:30"
     }
   ],
   "avisos": [
     "Falha ao buscar futebol na TV: Nenhum jogo de futebol encontrado no HTML (o site pode ter mudado de layout).",
-    "Futebol: mantendo dados do último sucesso.",
-    "Falha ao buscar clima de Rio de Janeiro: Response status code does not indicate success: 429 (Too Many Requests).",
-    "Falha ao buscar clima de Araruama: Response status code does not indicate success: 429 (Too Many Requests).",
-    "Falha ao buscar clima de Itaipava (Petrópolis): Response status code does not indicate success: 429 (Too Many Requests).",
-    "Falha ao buscar clima de Teresópolis: Response status code does not indicate success: 429 (Too Many Requests)."
+    "Futebol: mantendo dados do último sucesso."
   ]
 };
