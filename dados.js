@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "23/12/2026 22:05",
+  "atualizado_em": "24/12/2026 05:13",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,7 +1130,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "time": "18:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Monte Carmelo x Goiás",
@@ -1140,7 +1140,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Minas x Praia Clube",
@@ -1152,31 +1152,31 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 37.8,
-      "temp_min": 26.8,
-      "chance_chuva": 12,
+      "temp_max": 36.5,
+      "temp_min": 28.8,
+      "chance_chuva": 0,
       "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 35.7,
-      "temp_min": 25.4,
+      "temp_max": 34.5,
+      "temp_min": 25.8,
       "chance_chuva": 4,
-      "condicao": "Neblina"
+      "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 30.2,
-      "temp_min": 21.6,
-      "chance_chuva": 21,
+      "temp_max": 29.9,
+      "temp_min": 21.8,
+      "chance_chuva": 24,
       "condicao": "Nublado"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 31.3,
-      "temp_min": 20.8,
-      "chance_chuva": 23,
-      "condicao": "Nublado"
+      "temp_max": 31.4,
+      "temp_min": 21.1,
+      "chance_chuva": 13,
+      "condicao": "Garoa fraca"
     }
   ],
   "noticias": [
@@ -1208,6 +1208,7 @@ window.PAINEL_DATA = {
   ],
   "avisos": [
     "Falha ao buscar futebol na TV: Nenhum jogo de futebol encontrado no HTML (o site pode ter mudado de layout).",
-    "Futebol: mantendo dados do último sucesso."
+    "Futebol: mantendo dados do último sucesso.",
+    "Falha ao buscar notícias do Fluminense: Response status code does not indicate success: 429 (Too Many Requests)."
   ]
 };
