@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "24/12/2026 18:47",
+  "atualizado_em": "24/12/2026 23:06",
   "jogos": [
     {
       "sport": "futebol",
@@ -1161,49 +1161,49 @@
       "cidade": "Araruama",
       "temp_max": 35.3,
       "temp_min": 25.6,
-      "chance_chuva": 8,
+      "chance_chuva": 12,
       "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 30.1,
+      "temp_max": 30.5,
       "temp_min": 21.8,
-      "chance_chuva": 45,
+      "chance_chuva": 17,
       "condicao": "Nublado"
     },
     {
       "cidade": "Teresópolis",
       "temp_max": 31.1,
       "temp_min": 21.0,
-      "chance_chuva": 39,
+      "chance_chuva": 31,
       "condicao": "Garoa fraca"
     }
   ],
   "noticias": [
+    {
+      "titulo": "Botafogo entra na disputa por lateral-direito do Fluminense - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQeFpCZXVsOU9nNWhfekZNeU9MdENIcThoVV80c2M5TnRhR0N5V2J4X3F4bTItaUExbGdycE1BSXE4MjgxZjF0c08zbnBqcXdEVXVGQmNhV292U1JENzNGelVQajRtc0djNGFWOUlpWDJtVk1veElvQjFKVnFrS05ObUlHZ21WWmJWWUYzSGt5dTJ3QlpiS1Q1T1FRVDNGTW5CTHlUY18wVW5iSE1lUTFkb01uS0ljQl9TVUROT2w0Q09iQ3Y3ek53MXlqSElJWUc1M200aGxZN2RENVRNZUZJT19tcE5JTmRWNFJreTN2SVFrOGQ3MWc?oc=5",
+      "data": "24/12 21:30"
+    },
+    {
+      "titulo": "Resumo do Dia: Samuel Xavier pede para sair, Lima fica e Lezcano perto do Libertad no Fluminense (24/12) - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSTY0dEJlN3pKSUd1NGlIczJ6dVNyb2YtV1ZsSkwxdG10a1lGTmMyX21yb0hFbHIzYTdORDhpdjJya2NFSkU4VGUtRzRzeFJtNXN3SzNpeG5qSTNvZFc5b2VadFVsMFdLMUlNamtCbkNmR1RrRFhoSGZ5MnljeWNYQWxhTmNselU3U0RzMS1QUng1NEs1TVdOVEdtQmkwNXJLdmQyT1hhMW9MclBaMThlOG9QR1BuVnFSUk5pMXkwTnMwWWE3Sy1CRjI3dDVCQVRReGc?oc=5",
+      "data": "25/12 01:16"
+    },
+    {
+      "titulo": "O maior presente de Natal da história do Flamengo completa 115 anos - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcC1vbk5UdU16cHk3S0tnV3NBTVpTMkRud2dMMUU3ckRobkJiQ2VKcVFfQ3BUN1p3LTRHMG1KckhVWElZNndpb1oyOERETWNndW9MN3BGaHZodXgxeTNFWDU3bjhHbjh2UnhBUlU3YzRDNW1iazVWN1piLUozbTAxX2hKWUwzNEd5WFZfSlppNEx3Zm5LblhGM1lIb01TTHpERUU5NVlua2dUZw?oc=5",
+      "data": "24/12 21:15"
+    },
     {
       "titulo": "Futebol na véspera de Natal? Botafogo e Fluminense protagonizaram ceia no ano de inauguração do Maracanã - ge",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTFMzc04zWm1ndml0YU5VVXVrMnFYN3dadmJqLTgyMFlEVkNocTV6cjlSRmlDeFFUM0lxRndKTU9lOFFqdXBoc1hmamZyVVozaU9kWGFVT1hoTTRVbC15M1hMZ05aSWJwODlZQUZzRV9XWnZZSHpyVjRvekxSUnl5eU1lMWx3Nmg4X1lXVTNvSTZPYXZhYVZQeGMtemlkbm40M0FmTGNINzcxNEpUanoyY3lWOTF2NXZ5RGFMUnROcC1JVEFBZ2w4dzY2MUJPR1dwUnkzby1aYXQ2NURWalpnZFYxcFVwSXlTWGs4MGhRVFc2R2lCUXg0RkNiVUJUcGtEREHSAZACQVVfeXFMUFBGbUdkc01TNmMxTElZMlJFWnM1Rjh6NjdfQW9UT0kxTTdFc0ZVZlRQdFFhR2lpb21PQl9MX2ZpNzhNUTEwYjhfcXJMcTh5T2Q2Tll4QXpnZGV2ZF81cjZrWnlzbE02RXVXLXRMREg5Uk1OMXplTllhdzJxZGtvWUkyUEdQNVVfeFV5bkxsN3huU1lTWEpDcEhDVVl5bV8tMTcxdkNwUVp6OWZ3b1kyY2l4bHMtUjkwUUdXemRkNS1yZ0dQVkhHNm9uOE84WWNybWtDbGpSQTBQMXZKdWk3TThuRGg1eVd2U2dRczFhcTRlVWdiOUEzZndUd1hPU3ZPTWh3MUxybVNxcTRYQm9HVzk?oc=5",
       "data": "24/12 17:27"
     },
     {
-      "titulo": "Samuel Xavier pede para sair do Fluminense; Botafogo avança - CNN Brasil",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLWUwcGIyTklsQVZCbFpYVC0wQmZWZ05QaXVOVi00MHBjdjQ1S0pjNGtaaFVPSVB5S1N0N0RGS29oQXhoNHBURGUweUlfX05oLXd3WEFuUjgwZjBJdFNjNGk2dlJ2TjJ3WDFSRTRJR2h1UWtleDNPRzU5d0RfeG9zUW5pbThLOTVKTzZHRGJqSGdHOUdZcnZ1c1Jva3RrM05Ua3NJV2p6ZDlUWW5mWDJrZnhaLXZOdXc?oc=5",
-      "data": "24/12 17:10"
-    },
-    {
-      "titulo": "Gerson, João Pedro, Evanílson, Alexsander e Isaac: como ex-jogadores renderam milhões ao Fluminense em 2026 - Terra",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNNmlfc3plOF9VV2pvVHVyU19aa0lJblp0N2xoaUh6b04wa0EzWDVuU1QwQkZ3elVDblo1QWRpM0J4SHhqWEJwSDUxd1BsSU9Pb1ZobGNmQlJ5b0dmbXRxbld1VFVBNFlNekZnSU14cGw0Wm9VOVNxQ055ZzdEOGVMMHdKemNsWGhJQVRhUGRzVi1tOU5OTUFaWjhfSkM2ZHFMcXhpZGF1dVZKbndzWjBBZW1SczRFVVZJVm5iVURmVUNGLXdSZlZoVWlxaUpMakY2VHNkVWhTcmM3ZzhaeXRaT3dNaGVFVjViSUFiSU82Q2RHWEk2T1pXWFliZFRLVXIwYzg1TDQ2eTJxSm5jbWlVUXpQX1hRbDUtallnQ3BTWQ?oc=5",
-      "data": "24/12 19:51"
-    },
-    {
-      "titulo": "América-MG contrata ex-Corinthians, Fluminense e Cruzeiro para Série C - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQmNsZmhma0N1NUZ5MDJCU0VrZlFkWV9rRUtFZWFkM2MyLWh3dFZYaGFvQkgza01LeWdWSXVtbXFGUjBxUEtrT0w3cTJBRGJ2XzJSWWtOTF9xYTZVV0tjQzFjai03bVlGV0FiVDhUb1gtN3Z0cHFpcjh0dzZrN0Y3YWk4UG9QQU9QUnhITDRvWG5mYzVCWW5RcVVZYU45dHVyamQyRW8tTGhpcnBFWDBTNEZPdXJqQQ?oc=5",
-      "data": "24/12 12:42"
-    },
-    {
-      "titulo": "Fluminense tem condições para vender meias na mira do Palmeiras - UOL",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYUpwS3g3aUpXV3V6RjZYY2FrUGVjSU9MMm4wWlFpVmRWZlhKTDR1WFJIOWFBaEdnZkFnTnRiZDVmYmFSTXpZN05aYWJoNDdnZEZBQ3ZKdDN6eXRjU1VtM0o0RzFDRFZFVFlQblM5dkt3cDZJSEp2RDI1N280ZmpzZ2tvY3ljZXphZnE3WmFrR2RrN0h5N3AyVExGUHRpUXpQVmVFRHZaQk5kVHB5TDJfZUw4aXRvaTQtUjBNbG1aamliQ3pJMGxjUTZIbzh1ejhP?oc=5",
-      "data": "23/12 13:30"
+      "titulo": "Contratações do Fluminense: quem chega, quem sai e atualizações sobre o mercado para 2027 - ESPN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMXNSTTM2V29oSHp6WmJOYkhqUUVqVEFfRF9UeXRkaWYtMGl6TXUzY2FPYXlLLVZwU2FYejRIam1JaU1KTFlPZ1RvNENVRmRmY2tRd2tpdk5zWnFmMkxrRFRHczM4UFlKeldNX1FPMFF0YUU5YXhHV2o1T1M3MTlpQjZTeXU2Qjc3U2hTWjFiMnpGaUpaazJabk1DM0xkWDNaQW1XaVRlS1ZSTUVmMzNGTnNGYUFPLU9ZSEJoQ0w1TXZ0NXJ2OVItaEF0WXE3by12bTdvODFB?oc=5",
+      "data": "24/12 21:34"
     }
   ],
   "avisos": [
