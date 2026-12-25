@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "24/12/2026 23:06",
+  "atualizado_em": "25/12/2026 06:49",
   "jogos": [
     {
       "sport": "futebol",
@@ -1130,7 +1130,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "18:15",
       "competition": "Vôlei (SporTV2)",
       "match": "Monte Carmelo x Goiás",
@@ -1140,7 +1140,7 @@ window.PAINEL_DATA = {
     },
     {
       "sport": "volei",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "20:30",
       "competition": "Vôlei (SporTV2)",
       "match": "Minas x Praia Clube",
@@ -1152,58 +1152,58 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 36.6,
-      "temp_min": 28.7,
-      "chance_chuva": 20,
+      "temp_max": 35.8,
+      "temp_min": 27.2,
+      "chance_chuva": 0,
       "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 35.3,
-      "temp_min": 25.6,
-      "chance_chuva": 12,
+      "temp_max": 35.0,
+      "temp_min": 25.5,
+      "chance_chuva": 0,
       "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 30.5,
-      "temp_min": 21.8,
-      "chance_chuva": 17,
-      "condicao": "Nublado"
+      "temp_max": 30.3,
+      "temp_min": 21.5,
+      "chance_chuva": 55,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 31.1,
-      "temp_min": 21.0,
-      "chance_chuva": 31,
+      "temp_max": 32.2,
+      "temp_min": 20.8,
+      "chance_chuva": 30,
       "condicao": "Garoa fraca"
     }
   ],
   "noticias": [
     {
-      "titulo": "Botafogo entra na disputa por lateral-direito do Fluminense - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQeFpCZXVsOU9nNWhfekZNeU9MdENIcThoVV80c2M5TnRhR0N5V2J4X3F4bTItaUExbGdycE1BSXE4MjgxZjF0c08zbnBqcXdEVXVGQmNhV292U1JENzNGelVQajRtc0djNGFWOUlpWDJtVk1veElvQjFKVnFrS05ObUlHZ21WWmJWWUYzSGt5dTJ3QlpiS1Q1T1FRVDNGTW5CTHlUY18wVW5iSE1lUTFkb01uS0ljQl9TVUROT2w0Q09iQ3Y3ek53MXlqSElJWUc1M200aGxZN2RENVRNZUZJT19tcE5JTmRWNFJreTN2SVFrOGQ3MWc?oc=5",
-      "data": "24/12 21:30"
+      "titulo": "Lembra deles? Veja jogadores do Fluminense que foram \"presentes de Natal\" para a torcida nos últimos anos - ge",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNd0E0S3Q2QTBkMmxyU2ZydloxbkFqdVRVcnZtV2xrUEhBeVVEdXBEcTA5VGtVUUhYaXVlRXU5WUZ2QnZoNFFrSHZPT3hPdl9lVlRsQXJvWGpyWm1NR3NkdHJtWWFuUDFodDRjOURQTnh0cnBRWnB5Ti1GYWJtVTJ5dzJlaF9kWXdBb0doOUttNTFybFhDYXpIb1ZHREpFcVo5WkUyREZrSkx4Rnl5T1pFV2I5Y18zaVotMWZnbTRGQWp0aXBTYnpITEtON2YxWVpONWt0bHcxak1YNDJZX3JOQnV1Q2FCRVZ1YkpXTGRhNGRTQWRWX1JsYlJrcTlieDNiYk1n0gGSAkFVX3lxTE1fS3AtdVVld1hPRTRCTkpiNGp0TV9EeUNOV0RoVVc5dzlhejRJazM1ZnlBd3I2Z3M2NHpYQ3pHMThQWVM0OGhJMjdlUUtxbTNZVWszeVNjQVFqWU5ySGhSVXZ1Y3VaaklLLUhoVUg3bGtqdXJRLW5RLUFjbE5BZ3JHeWg1WFAwUklvWE9JU2xaWE5ndHVlVzMxYlhTNTE4M1o5Z2c4cDl2SDMwYlRFcW9NMmVTQjZxYTc4ZHlIUzQ4alpTRW94dWNBUC1XT3V1Z0lxc3dOM2dKQzV2WjNrZ2ZEVkhlSXc4QnExLTJNTXU5bUhpWVl0d0taUGFQTEdpS1Jrbzgxenl5eGg4dG9XZ2ZzeFE?oc=5",
+      "data": "25/12 07:00"
     },
     {
-      "titulo": "Resumo do Dia: Samuel Xavier pede para sair, Lima fica e Lezcano perto do Libertad no Fluminense (24/12) - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSTY0dEJlN3pKSUd1NGlIczJ6dVNyb2YtV1ZsSkwxdG10a1lGTmMyX21yb0hFbHIzYTdORDhpdjJya2NFSkU4VGUtRzRzeFJtNXN3SzNpeG5qSTNvZFc5b2VadFVsMFdLMUlNamtCbkNmR1RrRFhoSGZ5MnljeWNYQWxhTmNselU3U0RzMS1QUng1NEs1TVdOVEdtQmkwNXJLdmQyT1hhMW9MclBaMThlOG9QR1BuVnFSUk5pMXkwTnMwWWE3Sy1CRjI3dDVCQVRReGc?oc=5",
-      "data": "25/12 01:16"
-    },
-    {
-      "titulo": "O maior presente de Natal da história do Flamengo completa 115 anos - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcC1vbk5UdU16cHk3S0tnV3NBTVpTMkRud2dMMUU3ckRobkJiQ2VKcVFfQ3BUN1p3LTRHMG1KckhVWElZNndpb1oyOERETWNndW9MN3BGaHZodXgxeTNFWDU3bjhHbjh2UnhBUlU3YzRDNW1iazVWN1piLUozbTAxX2hKWUwzNEd5WFZfSlppNEx3Zm5LblhGM1lIb01TTHpERUU5NVlua2dUZw?oc=5",
-      "data": "24/12 21:15"
-    },
-    {
-      "titulo": "Futebol na véspera de Natal? Botafogo e Fluminense protagonizaram ceia no ano de inauguração do Maracanã - ge",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTFMzc04zWm1ndml0YU5VVXVrMnFYN3dadmJqLTgyMFlEVkNocTV6cjlSRmlDeFFUM0lxRndKTU9lOFFqdXBoc1hmamZyVVozaU9kWGFVT1hoTTRVbC15M1hMZ05aSWJwODlZQUZzRV9XWnZZSHpyVjRvekxSUnl5eU1lMWx3Nmg4X1lXVTNvSTZPYXZhYVZQeGMtemlkbm40M0FmTGNINzcxNEpUanoyY3lWOTF2NXZ5RGFMUnROcC1JVEFBZ2w4dzY2MUJPR1dwUnkzby1aYXQ2NURWalpnZFYxcFVwSXlTWGs4MGhRVFc2R2lCUXg0RkNiVUJUcGtEREHSAZACQVVfeXFMUFBGbUdkc01TNmMxTElZMlJFWnM1Rjh6NjdfQW9UT0kxTTdFc0ZVZlRQdFFhR2lpb21PQl9MX2ZpNzhNUTEwYjhfcXJMcTh5T2Q2Tll4QXpnZGV2ZF81cjZrWnlzbE02RXVXLXRMREg5Uk1OMXplTllhdzJxZGtvWUkyUEdQNVVfeFV5bkxsN3huU1lTWEpDcEhDVVl5bV8tMTcxdkNwUVp6OWZ3b1kyY2l4bHMtUjkwUUdXemRkNS1yZ0dQVkhHNm9uOE84WWNybWtDbGpSQTBQMXZKdWk3TThuRGg1eVd2U2dRczFhcTRlVWdiOUEzZndUd1hPU3ZPTWh3MUxybVNxcTRYQm9HVzk?oc=5",
-      "data": "24/12 17:27"
+      "titulo": "Fábio aumenta média de defesas pelo Fluminense em 2026 e mantém a de gols sofridos - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcTdyelA3R1NwbVV1dE9XNU5hY0p0WmdtSmZPaHBmYjVwSjQyWi1KMUhvMEhOZGViZWJIV1VXUzlHTHlzX21ZZlRaN2phMkJYLV9BSUhaLXcyQTNjQVdwSExpNDNTdHdHNTY4cDVHTzlMSnFLY2hzbmlZRWtLRl84Si1YOUhyRzlHQXQ1S1psMUR1QlpSeU84LUhncm9YenowM0xsOHRYTi00UGdmVFJJN2dTNVVkYklFamFIZ1FlVXA?oc=5",
+      "data": "25/12 09:30"
     },
     {
       "titulo": "Contratações do Fluminense: quem chega, quem sai e atualizações sobre o mercado para 2027 - ESPN Brasil",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMXNSTTM2V29oSHp6WmJOYkhqUUVqVEFfRF9UeXRkaWYtMGl6TXUzY2FPYXlLLVZwU2FYejRIam1JaU1KTFlPZ1RvNENVRmRmY2tRd2tpdk5zWnFmMkxrRFRHczM4UFlKeldNX1FPMFF0YUU5YXhHV2o1T1M3MTlpQjZTeXU2Qjc3U2hTWjFiMnpGaUpaazJabk1DM0xkWDNaQW1XaVRlS1ZSTUVmMzNGTnNGYUFPLU9ZSEJoQ0w1TXZ0NXJ2OVItaEF0WXE3by12bTdvODFB?oc=5",
       "data": "24/12 21:34"
+    },
+    {
+      "titulo": "Samuel Xavier pede para sair do Fluminense; Botafogo avança - CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLWUwcGIyTklsQVZCbFpYVC0wQmZWZ05QaXVOVi00MHBjdjQ1S0pjNGtaaFVPSVB5S1N0N0RGS29oQXhoNHBURGUweUlfX05oLXd3WEFuUjgwZjBJdFNjNGk2dlJ2TjJ3WDFSRTRJR2h1UWtleDNPRzU5d0RfeG9zUW5pbThLOTVKTzZHRGJqSGdHOUdZcnZ1c1Jva3RrM05Ua3NJV2p6ZDlUWW5mWDJrZnhaLXZOdXc?oc=5",
+      "data": "24/12 17:10"
+    },
+    {
+      "titulo": "Fluminense pode lucrar valor considerável com venda de Richarlison - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ3dpWDNhdTUzbFFEcnZfVlQ4UGdxOVNPTzhBd3JrVzVwVWhIblI2NFVud1dHbVhqX0FhMFBqNjIzTHhjVEFwRUdwLWJEU1JiaE9PTUhnZWVZdVZsSVNETWR0NU5fTjF0QjVwRlF1NFZkakhxUGNJTmhUMjVCNUQ2MHQ0djBOdGNnb1BfdE1ISHZOYnFOSVcyRVJLMk5uSk8zT2NWS1I3RjhveXp5RVgzZmhqb19zRUE0RWFVUlpySWx3RGpadWJMc2pnNVBYWGFIWk9XNERldW5NZGJXTS1ZRXlYWVp3SldsSjVjVjZB?oc=5",
+      "data": "24/12 16:02"
     }
   ],
   "avisos": [
