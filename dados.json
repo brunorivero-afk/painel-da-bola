@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "25/12/2026 14:00",
+  "atualizado_em": "25/12/2026 18:54",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,28 +1152,28 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 35.5,
-      "temp_min": 26.9,
+      "temp_max": 35.7,
+      "temp_min": 27.3,
       "chance_chuva": 0,
       "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 34.5,
+      "temp_max": 35.4,
       "temp_min": 25.1,
       "chance_chuva": 2,
       "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 30.1,
+      "temp_max": 30.5,
       "temp_min": 21.5,
       "chance_chuva": 71,
-      "condicao": "Garoa fraca"
+      "condicao": "Nublado"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 32.2,
+      "temp_max": 32.4,
       "temp_min": 20.5,
       "chance_chuva": 37,
       "condicao": "Garoa fraca"
@@ -1181,9 +1181,19 @@
   ],
   "noticias": [
     {
-      "titulo": "Ex- jogador do Fluminense é anunciado por equipe da Série C - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0dJN1lhZlNKOGpCVUU0a1ZyS1kyZmtJNy1EN3JIbFlraF9Yb0R3U25rMDdlaHhCNkF0UGkxdnRiZ1Rjbnk1VktMeGRjUjB3NjNYNkc1eUc5SmdVMlNQUFpZenNMVUVFakp5eUdsS2NWYmJUdjRJSWx1VFJMbTR2aTVqQ0piUlA2WVpmZXZfNkF2Qjk4VkFZMWdrWFhZQllzc0RURFMyS3NEUHdUc05yQUJxSzZnMXpWaVR6TWh30gHDAUFVX3lxTE13eTFCS1dQdjhmM2xMSHZRZTM2ZUlEMEhDSGZtLTF0RERjQ1BVMjJwZFQ0azBSdzhlNE1zY08tRGQ1UmYxTW03MGNFcjJTaGM5VDk1dURVLUdvZmEwV2VYTmwwY2gtZlJraWU3OG1jVTNsNE5NWTBTQ0VELVQ2YlhGakg4UnJuc2Fkdnp3RU9Xd0FOTnRLZ1lJV3ZfOXI0THBjLXVNQkpEVUVXT2RJNlMwLU9GSmdfLXFJaTVKdjgzZUY1Yw?oc=5",
-      "data": "25/12 16:30"
+      "titulo": "Fred faz preleção à la Diniz em título do Fluminense sub-20: \"Coragem para jogar\" - ge",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZVY0cm9lZ2pOa00xNlQyMlZrclN5QUZDUC0xOG5Lb1hNNjRJai10aXFNMXZHN3o0ZVVoODNBSmdHdmpIR1Y2dGdoYk9KNEpVVklxSEtLRlk1N1pxdVhveFljZk5PaWdZazVuQzcxSXkxZXRZYnFlLTVQWjB2bmhweUZxVlVaMm5WOGNqQ0tUMzlTQkM1RFBOUmpMVWJoMnRBaVJuRDd4SjBnNUpTRXZ4dEhuMW95MHEzWVltbHRYZ0MtQmoxbzhLeE9MUmVsazNSWFZTOHhQQ1VVaEs0TU9RaDEyZ9IB8gFBVV95cUxNWDZnekc2TXg2R2dmaEJhcFpFaW5uTUNGbGdBZlpnVHM2Z1BiZFM2cHBWVlBxTHQ0a2thbU1uYzlqaFB2N0tLWjhYdGpPVlZDNWhNUjItRXNWT1RnMGtFMFBxb1ROTEZmMk11TlAxZUQyUUZZYlFXLWtCbkswNFNFY0UxZ01IeE5JYk9hMC1QaEY0ejhHajVqMEk2eGdrMmNoMG9oa2JlWUdIYXYtc1lxQnBpNUdZMVgyYTBaVmVrd3cyWVcybEVMOU0zUjJMRUQ0WWxHcm8zZXZtSnNZX0R0Uld1OEZCazVDVjVxOFpncUp5Zw?oc=5",
+      "data": "25/12 19:06"
+    },
+    {
+      "titulo": "Especulado no Botafogo, Samuel Xavier deve fechar com clube da Série A - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdEluc0lMV1RtckRtRDJ5NlM2eEgxMGttVVV0TjY1Q0xhbDZiLXJLZFUwa3hwVVhFUXVqaE9CdmFEeEdvN2h6N180MjlBRW8wZGgxUUNZWkhNQVdETVFoZEp2R3F3bjN4UThPSGpXY2FMNnQwa0JoV0NBNkxhOU5iRC1HQ2VjaUtmOF9pTmx6RXhWOE9kN09qSkJnMzlTVlVKV2tXdU1LQkpIblNkVlAxZDdCNUh3OVk?oc=5",
+      "data": "25/12 20:21"
+    },
+    {
+      "titulo": "Propostas não agradam, e Fluminense mantém Lima para 2027 - O Dia",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUFlLbWVyLTczbWszamdNYTNjcVppVTd0WFNqYnlDZ1l2OG0xS2Eza0h1aElfTXliUzNzVGw2bHkyMGNyZjVQdS1oellRTVlXSlZwX2pTb3R5aElnMW90aC1HbEFqZW5kVkVUZ1JNSjNNQ2NfYmtoTTRNNmowcVB1YUNoa3Ywc0FLQjFpQVdnczloSFJKVjNqOC0tbENYVjhnX0ZTRzdMVkExU0tvSDlOQTFlVk9sajZrbHBv0gHAAUFVX3lxTE9mVFZPeEY4d3lSTkZtRFlCQUFoNG5rTUJ3VXpZVHE2RTNycTdKV1RpdFVaaEI0R08tMC1nTlVvdHFKYlVrX3lLWGQ4bHI2cEltdUlaZFptVm9LdUtGeUI5Sy01VUdlRFA2T0pDWWdlQmRsaFRzWF93VjNCUmVUTjBVbENaUUdSLUFmYVVOOGdNREZXcHY0ZURHRTEyRjctU3FkcE1HZHlLVnA5TFpRUEVVbi1nYVE4dTFscmFuQlFQdA?oc=5",
+      "data": "25/12 18:00"
     },
     {
       "titulo": "Ex-Fluminense, Walter é anunciado por novo clube e forma física chama atenção em foto; veja - NETFLU",
@@ -1191,19 +1201,9 @@
       "data": "25/12 15:01"
     },
     {
-      "titulo": "Ex-Fluminense, Walter é anunciado por novo clube e chega à 30ª equipe na carreira - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTXU4bHJ6Q1R6TGljc19mX2lULUVITWFWanljSUswSUVNbzdIVFJmYVB5VHJoemRXV09rWDBjNUY5TkJCU1FHa0kzbjdTMldGbWFiLTIyZm5UY3ZIeE1RRlNsRWFyeHFQR3F5N3RzVDlyekVtRGpJUGR2Z0I3d0xuenRBUUNQTG1xd0Z0SnpfUTYxVlljRmVsYjcydml1NmZoRE9jcWl0MFFNRXlJY2loa2UweHppRjVSSTNuYnFlNXdwTjVROFE?oc=5",
-      "data": "25/12 12:23"
-    },
-    {
       "titulo": "Time que foi o lanterna da 5ª divisão de SP anuncia atacante Walter, ex-Fluminense e Inter - ge",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPU1FVOFVYUVRreDFsTTc4QnRLczBZNU5LRkxoejhxQkVqNzd4bkJkY21SNzRMLU9sMzBwNHhod0Z5YlZGQTN0S0FDOXdXVXI4TjNsdHV4WnpiSzBsdlFId3Q1QlFxUFNMZmtKYjNnOHB6UUFQanhuRjl4RHA2U1VyVllqdklxWVNMZ2FzMzFlWlMtMGpLd29iY0J4bnkzRzRwMGdrdWw2SjVEb2pRdkJDWjNRRWNPV1VQZW1SQmlWTXJ6bHN6Vk5TaTdrbGo2T3Y5Q19KZDV5QkhfMGZKZXI5SGRYcUtBN1g2c01yUEZOeHpzUWdUZTR1MTBEMnNRd3VPTmc3NTFVYlnSAZcCQVVfeXFMTm9LVDQ4OVJMSU12N2FaRktrOU5mWHRURm9vM1d6ZzRpTlh4X2J5THBIR2RLeDM1SUc1OWo4cHI5S0tRNmdlMXV3eFprd3pOSFJ1akQ2MVg3cEMzVDg4ck40TE1nbTYxSkFGN0hIcE1kY2NqM1B2RE1ydXIwaERGa2E4LWNQVWNXODNrVGRlaWh5aFIzVHRfcWVsTnQtOUN2djlLX3JnN18wLThmUEtwbEpwME9SOFE1SDNVNzBMQ08tZVlmcVBIckViOFg4SmU2WmN6X29sQy14VTBrdGlQdDRzWHcxZ1dSbUxqOUMyLUtGQXZVbHlpM0IyT00yQ1VWZUZwY0h3U19rZ2FYT3ZWSm9rMGtRWWc0?oc=5",
       "data": "25/12 04:25"
-    },
-    {
-      "titulo": "Fluminense levará sócio para acompanhar delegação na Copinha - O Fluminense",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaWRZX190RjZuUTg1VTl1RW00bkNIc3VtSGFnZHc4MjlMd282SXlDX240REU2U3h0dmVYeHpPMk5laTJZeTJLc2VyMWZFOGV4MW41MUpidzJVMnJxNDFkdHdLelZxSnVuRjVyWXVMclVjN3E1WjNSSEFFQzFFMUFPTjNEalR2NVdoSXhxLUhPMzR4WjdmMXlv?oc=5",
-      "data": "25/12 14:06"
     }
   ],
   "avisos": [
