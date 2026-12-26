@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "26/12/2026 05:29",
+  "atualizado_em": "26/12/2026 12:29",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,58 +1152,58 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 36.1,
-      "temp_min": 27.4,
+      "temp_max": 35.8,
+      "temp_min": 27.2,
       "chance_chuva": 0,
       "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 37.5,
-      "temp_min": 25.7,
-      "chance_chuva": 4,
-      "condicao": "Poucas nuvens"
+      "temp_max": 37.3,
+      "temp_min": 25.2,
+      "chance_chuva": 0,
+      "condicao": "Parcialmente nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 29.7,
-      "temp_min": 21.6,
+      "temp_max": 29.5,
+      "temp_min": 21.5,
       "chance_chuva": 0,
       "condicao": "Nublado"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 30.6,
-      "temp_min": 20.7,
+      "temp_max": 30.4,
+      "temp_min": 20.5,
       "chance_chuva": 0,
       "condicao": "Nublado"
     }
   ],
   "noticias": [
     {
-      "titulo": "Provável saída de Samuel Xavier abre espaço para Júlio Fidelis no Fluminense - ge",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOWl6NFRXdkpUalpDSFd6TjJRWk9SY3VBbmRETjRzc2c3RkNaaVdGbE56ZW1HbWMteDZTUVVXWmVSN3R3V1RxZXdNdWpWbGZPSTRqNl9SNnZESjVNZmtRMDlUQVhBZ0lVN1U3UmVQN3JybGJhZmxBaFRldG9BQk5TWDhyeDJEYU80cUVSR2tFZGt1dnZyWVNpcXhjem0xSFRUSXlSdjBzYmhpUm03SkFSOFVPZk12c2huT1ZwREwybDRJRUlvckRQWUxJd2RMNFZKbGxaOHMtZTNhYU1CQVJvUtIB7wFBVV95cUxOZXlwZ0ZDdVEzTUlxdWt6UnljcDhEMzEtZjlmY0VERVItTzNzczJUalVYdjIxYU50UFRmRWdJYlhjMXA2Sk1pYVNnRkVkNVdCTmtpWURSSGtydXVxTWtTVkJlSTd2a3l6NEZIeXhiRnRYeFpjOExkMzlrc3k3OXdybUtFN2VqczNqSjhzZDRnLXZkUk5vMzhnSGNvdlNlU05WdlFTODRzcHFzSTU3d1FOM2VOUlBMa1JmUnB6blo3YjVXWlRyWmc0ZjNBUDEzNWtMNi1kemhZUTk0aU9wTEZFRnU5NHpnXzlWa0t5V18zVQ?oc=5",
-      "data": "26/12 07:00"
-    },
-    {
       "titulo": "Ex- jogador do Fluminense é anunciado por equipe da Série C - O Dia",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0dJN1lhZlNKOGpCVUU0a1ZyS1kyZmtJNy1EN3JIbFlraF9Yb0R3U25rMDdlaHhCNkF0UGkxdnRiZ1Rjbnk1VktMeGRjUjB3NjNYNkc1eUc5SmdVMlNQUFpZenNMVUVFakp5eUdsS2NWYmJUdjRJSWx1VFJMbTR2aTVqQ0piUlA2WVpmZXZfNkF2Qjk4VkFZMWdrWFhZQllzc0RURFMyS3NEUHdUc05yQUJxSzZnMXpWaVR6TWh30gHDAUFVX3lxTE13eTFCS1dQdjhmM2xMSHZRZTM2ZUlEMEhDSGZtLTF0RERjQ1BVMjJwZFQ0azBSdzhlNE1zY08tRGQ1UmYxTW03MGNFcjJTaGM5VDk1dURVLUdvZmEwV2VYTmwwY2gtZlJraWU3OG1jVTNsNE5NWTBTQ0VELVQ2YlhGakg4UnJuc2Fkdnp3RU9Xd0FOTnRLZ1lJV3ZfOXI0THBjLXVNQkpEVUVXT2RJNlMwLU9GSmdfLXFJaTVKdjgzZUY1Yw?oc=5",
       "data": "25/12 16:30"
     },
     {
-      "titulo": "Ex-atacante de Fluminense, Cruzeiro e Internacional, é anunciado por clube da quinta divisão paulista - Jornal Correio",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWGxEZFJjbG0tU1dRUFVHOVIteXg0XzMzMFhUaC0wV3l3cl9rb1hvMHpJNXo5X0xndVVKVkNsUzlobzlBTHVLV0U0b1ZXU3dRYTJITk0yS2ZxbHRqSHpCOU1nYk1hVjNpU1RNWDliZjVnNWRFN1ZfLWtTWk81OGpadlZicVktaUxERmlZVDE2RG0tb3hvR05NWEN0ZHhMVncxazBiN2RFa0hQd2ZCTnJ6QVR4dUMxZmo0M0NqT2k0VTN5LWRFOFp6cDFyTWxNT2M4OEw4YXlDMWVIeVNBNV9Xaw?oc=5",
-      "data": "25/12 12:38"
+      "titulo": "Wesley Natã encerra temporada no Fluminense em alta e é a jóia do clube - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3JpWjRzRVBvM2VkNnRDYVBROFVBTkpBc1Vmdk1uUDJrS04tOTFVWWZlaXZTRktsNWIxSTc0dWotT2hVelhhTTJuZF9vX3FqSW9JS2R3YjRVang3VHhQSktESTFBc25ibWllNFBTSDgyU3VUaTRhMGZxcTN1REtxYzdYd2JlNnZWVnhaQ3oxakJySm94eU9SOTlteEw3Z3pxV0tzLXpxUzlLai1MVVJXc0EtbHRacDZ2ZVE?oc=5",
+      "data": "26/12 15:00"
     },
     {
-      "titulo": "Time que foi o lanterna da 5ª divisão de SP anuncia atacante Walter, ex-Fluminense e Inter - ge",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPU1FVOFVYUVRreDFsTTc4QnRLczBZNU5LRkxoejhxQkVqNzd4bkJkY21SNzRMLU9sMzBwNHhod0Z5YlZGQTN0S0FDOXdXVXI4TjNsdHV4WnpiSzBsdlFId3Q1QlFxUFNMZmtKYjNnOHB6UUFQanhuRjl4RHA2U1VyVllqdklxWVNMZ2FzMzFlWlMtMGpLd29iY0J4bnkzRzRwMGdrdWw2SjVEb2pRdkJDWjNRRWNPV1VQZW1SQmlWTXJ6bHN6Vk5TaTdrbGo2T3Y5Q19KZDV5QkhfMGZKZXI5SGRYcUtBN1g2c01yUEZOeHpzUWdUZTR1MTBEMnNRd3VPTmc3NTFVYlnSAZcCQVVfeXFMTm9LVDQ4OVJMSU12N2FaRktrOU5mWHRURm9vM1d6ZzRpTlh4X2J5THBIR2RLeDM1SUc1OWo4cHI5S0tRNmdlMXV3eFprd3pOSFJ1akQ2MVg3cEMzVDg4ck40TE1nbTYxSkFGN0hIcE1kY2NqM1B2RE1ydXIwaERGa2E4LWNQVWNXODNrVGRlaWh5aFIzVHRfcWVsTnQtOUN2djlLX3JnN18wLThmUEtwbEpwME9SOFE1SDNVNzBMQ08tZVlmcVBIckViOFg4SmU2WmN6X29sQy14VTBrdGlQdDRzWHcxZ1dSbUxqOUMyLUtGQXZVbHlpM0IyT00yQ1VWZUZwY0h3U19rZ2FYT3ZWSm9rMGtRWWc0?oc=5",
-      "data": "25/12 04:25"
+      "titulo": "Quanto vale o Fluminense? Levantamento revela números bilionários e posição no ranking nacional - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMkIyeFE2QmtLUllJdUNUMFZid0xlTlRBVFF0R21zWkVSUmNUZGJkbEV6aGdpNGNVRWozZTF4NXRrZ0ItZ0tPZjVfSVNKLXE4QVRVMEZHcWVIOURXMVkyQjhzaXlqd3doUVFXeEpCU2pjVUtIUzBzY0VrVFQ0bWMzZ0xOWVFzNl8zUmpITkdqajF4M0o3WmdCeXVSY190b1kzdDdFX1RuZElEX1c0djJHaVUtbTJKb1lFM2Z5TWt3?oc=5",
+      "data": "26/12 11:46"
     },
     {
-      "titulo": "Ex-Fluminense, Walter é anunciado por novo clube e chega à 30ª equipe na carreira - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTXU4bHJ6Q1R6TGljc19mX2lULUVITWFWanljSUswSUVNbzdIVFJmYVB5VHJoemRXV09rWDBjNUY5TkJCU1FHa0kzbjdTMldGbWFiLTIyZm5UY3ZIeE1RRlNsRWFyeHFQR3F5N3RzVDlyekVtRGpJUGR2Z0I3d0xuenRBUUNQTG1xd0Z0SnpfUTYxVlljRmVsYjcydml1NmZoRE9jcWl0MFFNRXlJY2loa2UweHppRjVSSTNuYnFlNXdwTjVROFE?oc=5",
-      "data": "25/12 12:23"
+      "titulo": "Fluminense aposta em ex-Botafogo para substituir Ganso após meia deixar o clube - NSC Total",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaXp0VzdCVkFXekZZSzhpTjlDTXJLNUdGRUFFc1hIaTJKSUZub3Q5WkFnU1FJRWI0VVJPWFlHeUtpeTQzc25ZaGpwNU9RV0N2czFPU3VBVDY4RlV2VGExM2hyN19ZdjMxOXhPdXpqZ2FibmlpQXVmZ0kyNEtzQkhRd0dMMWdYcU5hUldnejJkdnp3TXpjNFM3b0lOVHNfV2lYWVZmM1I2eXBHdHFTYS1XbVpKZlpScDQ?oc=5",
+      "data": "26/12 11:00"
+    },
+    {
+      "titulo": "Resumo do Dia do Fluminense: Samuel Xavier recusa rival e acerta com o Vitória, Freytes na mira do exterior e reforço nas Guerreiras (25/12) - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMm8zV3F4MzVrdjU5Yll1RjRHTkhxY1FVamN5OVY4NU41c25yQ0l3Rk9PdDNGUktidkl4Y3RYTm5FdWZqeEtVSDFqd0prSzc3SDZlcXd2UkpXcnNRWGx4RGl4cktPUkhoak5GaUVraW5aUzVfUEcxSld5VVFJVjVEY1lWNDRqVE41N2xvMlZMOHZfeHAtZHBuZFJ3aVBZZ0ZTOFN2SHZsNFUtQ0xrTHVXd1FtRW1ubWV2Y2E3Rl80R0QwTmZXeTRlLXptVGt0S2U4ZlNhTDlQLTd1eldmNkRCblBPQlNta2cyUHdJSE1IQk5JMHFLdnc?oc=5",
+      "data": "26/12 01:04"
     }
   ],
   "avisos": [
