@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "26/12/2026 16:53",
+  "atualizado_em": "26/12/2026 20:20",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,28 +1152,28 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 35.8,
+      "temp_max": 36.4,
       "temp_min": 27.2,
       "chance_chuva": 0,
       "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 37.3,
+      "temp_max": 37.7,
       "temp_min": 25.2,
       "chance_chuva": 0,
-      "condicao": "Parcialmente nublado"
+      "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 29.5,
+      "temp_max": 29.7,
       "temp_min": 21.5,
       "chance_chuva": 0,
       "condicao": "Nublado"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 30.4,
+      "temp_max": 30.8,
       "temp_min": 20.5,
       "chance_chuva": 0,
       "condicao": "Nublado"
@@ -1209,6 +1209,7 @@
   "avisos": [
     "Falha ao buscar futebol na TV: Nenhum jogo de futebol encontrado no HTML (o site pode ter mudado de layout).",
     "Futebol: mantendo dados do último sucesso.",
-    "Falha ao buscar vôlei na TV: Nenhum jogo de vôlei ao vivo encontrado na grade (pode não ter vôlei programado hoje, ou o site mudou de layout)."
+    "Falha ao buscar vôlei na TV: Nenhum jogo de vôlei ao vivo encontrado na grade (pode não ter vôlei programado hoje, ou o site mudou de layout).",
+    "Falha ao buscar notícias do Fluminense: Response status code does not indicate success: 429 (Too Many Requests)."
   ]
 }
