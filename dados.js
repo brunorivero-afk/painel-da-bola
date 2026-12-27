@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "27/12/2026 01:00",
+  "atualizado_em": "27/12/2026 08:33",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,31 +1152,31 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 37.9,
-      "temp_min": 28.0,
-      "chance_chuva": 47,
+      "temp_max": 34.3,
+      "temp_min": 27.5,
+      "chance_chuva": 41,
       "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 35.5,
-      "temp_min": 24.5,
-      "chance_chuva": 22,
+      "temp_max": 33.2,
+      "temp_min": 24.0,
+      "chance_chuva": 6,
       "condicao": "Parcialmente nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 31.7,
-      "temp_min": 21.8,
-      "chance_chuva": 96,
-      "condicao": "Garoa"
+      "temp_max": 31.9,
+      "temp_min": 21.4,
+      "chance_chuva": 100,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 33.2,
-      "temp_min": 21.6,
+      "temp_max": 32.7,
+      "temp_min": 21.7,
       "chance_chuva": 100,
-      "condicao": "Garoa"
+      "condicao": "Trovoada"
     }
   ],
   "noticias": [
@@ -1191,19 +1191,19 @@ window.PAINEL_DATA = {
       "data": "25/12 16:30"
     },
     {
-      "titulo": "Flamengo abre mão de campeonato e deixa caminho livre para o Fluminense - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZWtvb3FzczBVV3hfbjBDZ3FaNUY5b0llcG1pTnNqVVdsZWlGOUpiaEJvSkN1M0g3M2tPdWtqdWpSRE0taGk1bWI3MHVDZC1ScVgwVU5KZ1RsM3JGU3E2X0dIUjA0SDZ2QVhNUjRPRzdJcnNlYVJZVGZWY2NoMzd2VUNEaEtWZ2M4SnZ4bXhGRmdnVmpoQ3NNZ01tTWc5R0F6MlJQVWZsZ0lDOTJKaW5QQ0JJSktEcFVBaFBlay1QY1Y3MmhHcVNvNFMxdmVXMzlwWVFpNFA3UWZrTFRjckVYTjVvb2hPcW1oZjctME9haEszUQ?oc=5",
-      "data": "26/12 23:55"
+      "titulo": "E as contratações? Fluminense pode virar 2026 sem reforços e viver cenário inédito nos últimos 10 anos - ge",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMVNYUEpxRENtc0pkbVlrYWZUSi1NZEJ2TFRITmxDdXBqT3F6QkVFR29HbzM2VUw0U1pJQ3R2ZnVldkc2Wl8zc0toWHBLV1g3SDhNVXhEMUhrYzc5ZTBvc2tXRzJKeGFLSmlOWXFuY2RwTHdYcG5SSGsyeDN0S29HZG96ZUNnNGZUc0J2OWpnM05BWlpkQ0NVM1Y2aHVwS3M1cW4tdVlJdm8wY0FSYXhsOGJORXd4WVpSWFE4d2FTQnlyUlJNXzJOS2RBYWVfRU9CM2NiOWg0RTFUX2FPSW9MQ0JkS2N4X0FmSFJ6dUNpOFpHZ0tDQVFBUnl1RVZ3QVdyMkHSAZACQVVfeXFMT3duVUwtM2ktdGxNcGJ3a0xjVlR4ZmtrbWxBcmdDMklQZFJJX3h4V01WUG80U2tyRXloeVctNmhTREV1d0JPRnlSLW1UX0xVTzFnZjFEaG9OUmFNbUdaeWFRQlZjaTdESjN5U3p4RWhfRVpBNWZjLVdQc2FhUkZORTJwUHkzMEN2R2R1T3R6T1BqamNkSTBwYW95NjFkYjNkc2pvMGZCZ3lpTFBDa3lmOTdERW0tbGJjamF5MnNzajJtZ1UwVDZfTHF1Vjd6cWppY0dybmZvWVI1Y1ZHcnBkMjBxZVdsQnhrbXAyeHNXTUJ4QXhaU0NGM19Dc3Iydk1zczhYTXZsRUNRcTdvRHdLWjY?oc=5",
+      "data": "27/12 07:00"
     },
     {
-      "titulo": "Cria do Fluminense entra na mira de clube do Brasileirão - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMGd6b0RuZ0tHMmpTa2RJak02QU9aUll5TnhucU1lXzdwY3NNMFpFaFVIY1QyeEliWk0xbGZ5enZkQlpQUV9xN1NmYjBCUnpqUjU0cXNyeDhRSERpNkZvU1N0SFotZk85Tk56R1J3bXM1WG9aR1hsRmdOb2JXTGV2em16NDBrSnd3Z1M4?oc=5",
-      "data": "27/12 00:55"
+      "titulo": "Flamengo contrata goleiro de 16 anos revelado pelo Fluminense - Notícias ao Minuto Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNTA1WlRlTmRfRnExeHJQNUN3cS1wWEJIbTVOVkxuUXNSN19SN3RVaEkzUUpRMU9lYVMxUGxod2FYU0Nqem9IUlRIWlk0UVJ6UGlSXzA5dXZ2aExkamctcWt1Q1ZTQy1OWDdVUHNIN1VkLTNvcEgxNk5yYWtVcDJkVDlTelZDQTkyS3k4WFBOUjh3czdMX0ItNDFtYmtmUGZnLXdPSGdyR3JwWnFDRWdMLUJyYw?oc=5",
+      "data": "27/12 11:22"
     },
     {
-      "titulo": "Volantes do Fluminense podem sair do radar do Palmeiras; entenda - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHVDMDVQREZ5TjRFNzdHS0RERUgyTUJLSWQwVHVGRURKeEF2NUlrVTFNMEUwY0Ytd0RwcFVCY0RiTnBhX041RmQ2MUdURnVPc3RYaF82VEYwMm1IbXN4T3ByV3VLSmRRU1Fpb3JPWllwOWFTV0luNjVOQW9rbHE2dVhZYmx6LXo3ajJ1em10R1RKQzZu?oc=5",
-      "data": "27/12 00:03"
+      "titulo": "São Paulo tem interesse em Jemmes, do Fluminense, mas modelo de negócio esfria conversas - ge",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWlU4Uk14ZUJ4TGt6R1plZ2N2UHdFc2FTaGNOU2Npelp5MDNVSjhBTHJZdWVYbTZsems0QUtoNDNxZk9nOHQyR0piZkR1S3ltdENLT2I0MVI2OUl2UkZ6MmE2Rlk0eGxVeEx0X1A4VC00alN5UENkTmZ0MUJRU3FFMV8xaU5PTDJaZmhpbzNfYU5zRXF2R19VWHdLWU02Tmoxb2VETnRjVFVtOC1RTUlZTjg4SENUTU5PUWlOS2ZVT3NRTWpTNnNLRy1MdzF0RUJvUG9WSWd6Q0FlZWJVWC15WFBMdm9RSFFnOGZTcFpR0gH8AUFVX3lxTE16X1ZPMFlhenZBY2pqZWpxT2xHWndPcFR2dU5UUmRIWXNscVcwUlk3d1kxQ1FpRGMxWTRNSGgwMzA4N0szRmxDZDZZLVVBWVlwdWd5YmVjZWZXMGhCZ2d5QmdndmgwWUhwYlpBSXN4cjZ2X3FYLWFDcFRVOFh3M2s5a3pDLW8xYWhCREFQLW1KMGx1MXNJazRLdmMxWGJRMTF4SHNrZXRuaklDc09fNDZyRkI1QkoxYm1ibGF1R1FBbDNQam43ajgzc2pITi1ZYW9Ncnpldms2YU1JblBNNThEcTZ5ZFN3S2kxMlBMd0RQU3NqQ0E1ZEYwd3UxMw?oc=5",
+      "data": "26/12 16:04"
     }
   ],
   "avisos": [
