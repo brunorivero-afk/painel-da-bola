@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "27/12/2026 08:33",
+  "atualizado_em": "27/12/2026 14:44",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,29 +1152,29 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 34.3,
-      "temp_min": 27.5,
-      "chance_chuva": 41,
+      "temp_max": 35.1,
+      "temp_min": 27.6,
+      "chance_chuva": 55,
       "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 33.2,
-      "temp_min": 24.0,
+      "temp_max": 32.9,
+      "temp_min": 23.8,
       "chance_chuva": 6,
       "condicao": "Parcialmente nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 31.9,
-      "temp_min": 21.4,
+      "temp_max": 31.8,
+      "temp_min": 21.6,
       "chance_chuva": 100,
-      "condicao": "Garoa fraca"
+      "condicao": "Garoa"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 32.7,
-      "temp_min": 21.7,
+      "temp_max": 33.1,
+      "temp_min": 21.1,
       "chance_chuva": 100,
       "condicao": "Trovoada"
     }
@@ -1191,19 +1191,19 @@ window.PAINEL_DATA = {
       "data": "25/12 16:30"
     },
     {
-      "titulo": "E as contratações? Fluminense pode virar 2026 sem reforços e viver cenário inédito nos últimos 10 anos - ge",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMVNYUEpxRENtc0pkbVlrYWZUSi1NZEJ2TFRITmxDdXBqT3F6QkVFR29HbzM2VUw0U1pJQ3R2ZnVldkc2Wl8zc0toWHBLV1g3SDhNVXhEMUhrYzc5ZTBvc2tXRzJKeGFLSmlOWXFuY2RwTHdYcG5SSGsyeDN0S29HZG96ZUNnNGZUc0J2OWpnM05BWlpkQ0NVM1Y2aHVwS3M1cW4tdVlJdm8wY0FSYXhsOGJORXd4WVpSWFE4d2FTQnlyUlJNXzJOS2RBYWVfRU9CM2NiOWg0RTFUX2FPSW9MQ0JkS2N4X0FmSFJ6dUNpOFpHZ0tDQVFBUnl1RVZ3QVdyMkHSAZACQVVfeXFMT3duVUwtM2ktdGxNcGJ3a0xjVlR4ZmtrbWxBcmdDMklQZFJJX3h4V01WUG80U2tyRXloeVctNmhTREV1d0JPRnlSLW1UX0xVTzFnZjFEaG9OUmFNbUdaeWFRQlZjaTdESjN5U3p4RWhfRVpBNWZjLVdQc2FhUkZORTJwUHkzMEN2R2R1T3R6T1BqamNkSTBwYW95NjFkYjNkc2pvMGZCZ3lpTFBDa3lmOTdERW0tbGJjamF5MnNzajJtZ1UwVDZfTHF1Vjd6cWppY0dybmZvWVI1Y1ZHcnBkMjBxZVdsQnhrbXAyeHNXTUJ4QXhaU0NGM19Dc3Iydk1zczhYTXZsRUNRcTdvRHdLWjY?oc=5",
-      "data": "27/12 07:00"
+      "titulo": "Joia 2027: Riquelmy, o zagueiro que virou atacante e tem John Kennedy, do Fluminense, como ídolo - ge",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV2xwSnZjTXRBc1h4blNXWGdFbkZGVnUtWjMwR052ZmN4SC1XY3hqV2xfVVlLNWt0Y2VaUXVGTC1ndmZMWWpFV3JkZ0hDZFlFWTZhY3RNZndFREZJY3VqaTRVRWd0UEk3TVUzdmdJdGkzR01XaXpYa0NxYzhaeHNFdGNjVTNpT0YxLVVHNEpHUjAxWmhfdC1yRXFjRWpjRi1kNEFvaVI3NEUzTkFDSzNIVEdQMlFfZW1CU1NYYkZNR0NDN3lBX2RleDVrVkc4NWxRc01wQmhwQ1lrRWhkMVNlalBEWi1HNEpVSW9FQnVYZ2F4c2x4aWc?oc=5",
+      "data": "27/12 14:06"
     },
     {
-      "titulo": "Flamengo contrata goleiro de 16 anos revelado pelo Fluminense - Notícias ao Minuto Brasil",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNTA1WlRlTmRfRnExeHJQNUN3cS1wWEJIbTVOVkxuUXNSN19SN3RVaEkzUUpRMU9lYVMxUGxod2FYU0Nqem9IUlRIWlk0UVJ6UGlSXzA5dXZ2aExkamctcWt1Q1ZTQy1OWDdVUHNIN1VkLTNvcEgxNk5yYWtVcDJkVDlTelZDQTkyS3k4WFBOUjh3czdMX0ItNDFtYmtmUGZnLXdPSGdyR3JwWnFDRWdMLUJyYw?oc=5",
-      "data": "27/12 11:22"
+      "titulo": "Resumo do Dia do Fluminense: Interesse do Bragantino em Riquelme, desejo de rival por Lavega e lista de negociáveis (26/12) - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU21BWU1OZEU3dkItVHFkMTZfOFBmc0d0WThUMFplUGJVRmhoUmU3RW5ndGVmN2c2Vm5vNnhNOC1PMENVaW1mbVB2OW13TXlhU245amtXa1RqcWpHUzhvMVdlejlGeVZKMGx3NEJEQjBNMVNoNG5zOURDZnZva0xaWnI5cGpscnRqcGhSa19NSmZuaXRKaHVGQ1owLUNpZXNsQXRNYU1PekQ1NmRDclV2Z0tQTnZ2endtbXJPMlFRWjJ1U3lKRUstQkh3b3pHMmpmMnkzU18wemNrVlBONFln?oc=5",
+      "data": "27/12 02:40"
     },
     {
-      "titulo": "São Paulo tem interesse em Jemmes, do Fluminense, mas modelo de negócio esfria conversas - ge",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWlU4Uk14ZUJ4TGt6R1plZ2N2UHdFc2FTaGNOU2Npelp5MDNVSjhBTHJZdWVYbTZsems0QUtoNDNxZk9nOHQyR0piZkR1S3ltdENLT2I0MVI2OUl2UkZ6MmE2Rlk0eGxVeEx0X1A4VC00alN5UENkTmZ0MUJRU3FFMV8xaU5PTDJaZmhpbzNfYU5zRXF2R19VWHdLWU02Tmoxb2VETnRjVFVtOC1RTUlZTjg4SENUTU5PUWlOS2ZVT3NRTWpTNnNLRy1MdzF0RUJvUG9WSWd6Q0FlZWJVWC15WFBMdm9RSFFnOGZTcFpR0gH8AUFVX3lxTE16X1ZPMFlhenZBY2pqZWpxT2xHWndPcFR2dU5UUmRIWXNscVcwUlk3d1kxQ1FpRGMxWTRNSGgwMzA4N0szRmxDZDZZLVVBWVlwdWd5YmVjZWZXMGhCZ2d5QmdndmgwWUhwYlpBSXN4cjZ2X3FYLWFDcFRVOFh3M2s5a3pDLW8xYWhCREFQLW1KMGx1MXNJazRLdmMxWGJRMTF4SHNrZXRuaklDc09fNDZyRkI1QkoxYm1ibGF1R1FBbDNQam43ajgzc2pITi1ZYW9Ncnpldms2YU1JblBNNThEcTZ5ZFN3S2kxMlBMd0RQU3NqQ0E1ZEYwd3UxMw?oc=5",
-      "data": "26/12 16:04"
+      "titulo": "Joaquín Lavega: Fluminense define valor para negociar o jogador com o Botafogo - Terra",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYkY5cUxNOE91T0tDX1VPQkowYkRoRERiVEhZLXhTSU9XSUdMdFNQYVZ5Ql8zZl9vYnR4RWZMZ0Q4QXJ5RTVBYm9hbXUxQUNOLWlONVZXQm11QVNPRUhlTXdSMktWVkpqRzNNMV9BSXhkSXltQkdsUk5XQzVkdVpYRDlDYjloRUlrLW8zMTV2bm5neGx1T1p2SVZRUlpsSTBpbkphazd1SHZHNVdGVDB0YVQ5dlo2cW1jVE5hUkpOZEJFeHBZeEVTdXJmN1lFaTloSmxJNTdHd2RMV3lLZUE5eW1sWXBBaXhuR1pUZUloWm9CUlBYejdLOVdhdFhEQ2tUMmVIT0pFRFhscURSSUE?oc=5",
+      "data": "27/12 14:53"
     }
   ],
   "avisos": [
