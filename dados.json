@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "26/12/2026 20:20",
+  "atualizado_em": "27/12/2026 01:00",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,64 +1152,63 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 36.4,
-      "temp_min": 27.2,
-      "chance_chuva": 0,
+      "temp_max": 37.9,
+      "temp_min": 28.0,
+      "chance_chuva": 47,
       "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 37.7,
-      "temp_min": 25.2,
-      "chance_chuva": 0,
-      "condicao": "Nublado"
+      "temp_max": 35.5,
+      "temp_min": 24.5,
+      "chance_chuva": 22,
+      "condicao": "Parcialmente nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 29.7,
-      "temp_min": 21.5,
-      "chance_chuva": 0,
-      "condicao": "Nublado"
+      "temp_max": 31.7,
+      "temp_min": 21.8,
+      "chance_chuva": 96,
+      "condicao": "Garoa"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 30.8,
-      "temp_min": 20.5,
-      "chance_chuva": 0,
-      "condicao": "Nublado"
+      "temp_max": 33.2,
+      "temp_min": 21.6,
+      "chance_chuva": 100,
+      "condicao": "Garoa"
     }
   ],
   "noticias": [
+    {
+      "titulo": "Novo Marcelo? Richard Wendel é a grande joia do Fluminense para 2027 - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYm1KOFk1WVB0dVYyNUpOUVBFclhRLUQ5YXhsRXJhakhRVWJia0Q0bWxISDNkcXRXS0RYZVNQVUQwdzZiOXI4Sm8yVFZ0dV9hWGZOZ29IaVNGZ3U4YkUxYndqU3BydnFBS0w0QUtCdGIzdzF6aTdDRldJZHltdzM5dFZzMmtLLW9DR0wzcUlYd3U1NEw1czlrMHh5RTFEdmpScVlZdTN6N2dfV2xX?oc=5",
+      "data": "26/12 15:00"
+    },
     {
       "titulo": "Ex- jogador do Fluminense é anunciado por equipe da Série C - O Dia",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0dJN1lhZlNKOGpCVUU0a1ZyS1kyZmtJNy1EN3JIbFlraF9Yb0R3U25rMDdlaHhCNkF0UGkxdnRiZ1Rjbnk1VktMeGRjUjB3NjNYNkc1eUc5SmdVMlNQUFpZenNMVUVFakp5eUdsS2NWYmJUdjRJSWx1VFJMbTR2aTVqQ0piUlA2WVpmZXZfNkF2Qjk4VkFZMWdrWFhZQllzc0RURFMyS3NEUHdUc05yQUJxSzZnMXpWaVR6TWh30gHDAUFVX3lxTE13eTFCS1dQdjhmM2xMSHZRZTM2ZUlEMEhDSGZtLTF0RERjQ1BVMjJwZFQ0azBSdzhlNE1zY08tRGQ1UmYxTW03MGNFcjJTaGM5VDk1dURVLUdvZmEwV2VYTmwwY2gtZlJraWU3OG1jVTNsNE5NWTBTQ0VELVQ2YlhGakg4UnJuc2Fkdnp3RU9Xd0FOTnRLZ1lJV3ZfOXI0THBjLXVNQkpEVUVXT2RJNlMwLU9GSmdfLXFJaTVKdjgzZUY1Yw?oc=5",
       "data": "25/12 16:30"
     },
     {
-      "titulo": "São Paulo tem interesse em Jemmes, do Fluminense, mas modelo de negócio esfria conversas - ge",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWlU4Uk14ZUJ4TGt6R1plZ2N2UHdFc2FTaGNOU2Npelp5MDNVSjhBTHJZdWVYbTZsems0QUtoNDNxZk9nOHQyR0piZkR1S3ltdENLT2I0MVI2OUl2UkZ6MmE2Rlk0eGxVeEx0X1A4VC00alN5UENkTmZ0MUJRU3FFMV8xaU5PTDJaZmhpbzNfYU5zRXF2R19VWHdLWU02Tmoxb2VETnRjVFVtOC1RTUlZTjg4SENUTU5PUWlOS2ZVT3NRTWpTNnNLRy1MdzF0RUJvUG9WSWd6Q0FlZWJVWC15WFBMdm9RSFFnOGZTcFpR0gH8AUFVX3lxTE16X1ZPMFlhenZBY2pqZWpxT2xHWndPcFR2dU5UUmRIWXNscVcwUlk3d1kxQ1FpRGMxWTRNSGgwMzA4N0szRmxDZDZZLVVBWVlwdWd5YmVjZWZXMGhCZ2d5QmdndmgwWUhwYlpBSXN4cjZ2X3FYLWFDcFRVOFh3M2s5a3pDLW8xYWhCREFQLW1KMGx1MXNJazRLdmMxWGJRMTF4SHNrZXRuaklDc09fNDZyRkI1QkoxYm1ibGF1R1FBbDNQam43ajgzc2pITi1ZYW9Ncnpldms2YU1JblBNNThEcTZ5ZFN3S2kxMlBMd0RQU3NqQ0E1ZEYwd3UxMw?oc=5",
-      "data": "26/12 16:04"
+      "titulo": "Flamengo abre mão de campeonato e deixa caminho livre para o Fluminense - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZWtvb3FzczBVV3hfbjBDZ3FaNUY5b0llcG1pTnNqVVdsZWlGOUpiaEJvSkN1M0g3M2tPdWtqdWpSRE0taGk1bWI3MHVDZC1ScVgwVU5KZ1RsM3JGU3E2X0dIUjA0SDZ2QVhNUjRPRzdJcnNlYVJZVGZWY2NoMzd2VUNEaEtWZ2M4SnZ4bXhGRmdnVmpoQ3NNZ01tTWc5R0F6MlJQVWZsZ0lDOTJKaW5QQ0JJSktEcFVBaFBlay1QY1Y3MmhHcVNvNFMxdmVXMzlwWVFpNFA3UWZrTFRjckVYTjVvb2hPcW1oZjctME9haEszUQ?oc=5",
+      "data": "26/12 23:55"
     },
     {
-      "titulo": "Rafael Guanaes pede, e São Paulo tenta contratação de zagueiro do Fluminense - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLXpZYUlkcHVoQmpjcVJPWGR1XzA5cldQTTRXYjFGUUFMZERUZ0hleHBtamU3OE4wMmFhYmduZzZWYnBfakg2Z3BFaEF3aGRpcENxZnBMbS1sM2t5VHRlNW1tMXRIcWJUeWtvNlFRbEVISEFmb2F2T19IVkVCUXAwTTFPY056N2d4ZVFHM1FtOVd1WGwxRUFNUXFjRF8zUUxtdDhZU3dTR0VYby1mZnctVVdQaEVScUtFOVdETXU4aw?oc=5",
-      "data": "26/12 17:01"
+      "titulo": "Cria do Fluminense entra na mira de clube do Brasileirão - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMGd6b0RuZ0tHMmpTa2RJak02QU9aUll5TnhucU1lXzdwY3NNMFpFaFVIY1QyeEliWk0xbGZ5enZkQlpQUV9xN1NmYjBCUnpqUjU0cXNyeDhRSERpNkZvU1N0SFotZk85Tk56R1J3bXM1WG9aR1hsRmdOb2JXTGV2em16NDBrSnd3Z1M4?oc=5",
+      "data": "27/12 00:55"
     },
     {
-      "titulo": "Investimento de US$ 5 milhões vira problema para o Fluminense - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcWJLMGh0Rm1GcGU2S3c1V3IzVzd2cjhXeGtINjNoUE9GWGJPdEpIZ2dRMy05WEpJVDFuSmE3djVTZEJVdzhKRFRqN2M4Vk9Cb0piWnk5LWt0MjNqVndkVWlVVjZxYlVvWjFROWVrcy1rZGlQLTlJVEI5b1pZdG1VNm5lbElGN0U3WkdfN0tsSXFXVmRaOTk5dDZKYkJPdWpBdHlFVnNGNVFZRDctd0pNUFFlR3NheWJDMGxQTXBSNW9mYVBWcFQzREZsZWJqdVhUQjVYeTRNUnI0NHQ5bkdKRkxrTWRYQQ?oc=5",
-      "data": "26/12 16:48"
-    },
-    {
-      "titulo": "Fim do Roupa Nova: todos os integrantes da banda torcem para o mesmo clube brasileiro - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNU05UM0tHLUpkc3o3d3QySzJ5eGc5RjNCdHozTFlqYWJyazhRLXVOU3NOZTFCWERIUzFBdlBVQU9acFcybE8xUXpQR1Z6MjktZHBWNC1QVHJJcGFXYmJyTFlRejdPS2Z6eU90aUlDQzlRMnV6WDVkbmVVeG41cC1Gb2xabUJ5NE9qX1hsN1hiZkNxcVh3b3pkVzZ2U0ZnRWZQNUFiZ3lERERSVnVlOEpMV2tjd041Qkl4cWFwNjc0NnRXTXFqc2dQaWVhVDd2U0lJNjF0TS1Ud0IwYVNhWEgwVXBPN01EamNweUQyS3NlQWpsNzJWamZLYnBFbjNENkxxaE1UMQ?oc=5",
-      "data": "26/12 13:19"
+      "titulo": "Volantes do Fluminense podem sair do radar do Palmeiras; entenda - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHVDMDVQREZ5TjRFNzdHS0RERUgyTUJLSWQwVHVGRURKeEF2NUlrVTFNMEUwY0Ytd0RwcFVCY0RiTnBhX041RmQ2MUdURnVPc3RYaF82VEYwMm1IbXN4T3ByV3VLSmRRU1Fpb3JPWllwOWFTV0luNjVOQW9rbHE2dVhZYmx6LXo3ajJ1em10R1RKQzZu?oc=5",
+      "data": "27/12 00:03"
     }
   ],
   "avisos": [
     "Falha ao buscar futebol na TV: Nenhum jogo de futebol encontrado no HTML (o site pode ter mudado de layout).",
     "Futebol: mantendo dados do último sucesso.",
-    "Falha ao buscar vôlei na TV: Nenhum jogo de vôlei ao vivo encontrado na grade (pode não ter vôlei programado hoje, ou o site mudou de layout).",
-    "Falha ao buscar notícias do Fluminense: Response status code does not indicate success: 429 (Too Many Requests)."
+    "Falha ao buscar vôlei na TV: Nenhum jogo de vôlei ao vivo encontrado na grade (pode não ter vôlei programado hoje, ou o site mudou de layout)."
   ]
 }
