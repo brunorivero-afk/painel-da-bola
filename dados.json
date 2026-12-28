@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "28/12/2026 06:16",
+  "atualizado_em": "28/12/2026 17:34",
   "jogos": [
     {
       "sport": "futebol",
@@ -1181,34 +1181,38 @@
   ],
   "noticias": [
     {
+      "titulo": "Botafogo quer atacante do Fluminense para 2027 e propõe abater dívida por Savarino - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNamlacFh3VDMwRjVkcWtRQUtEZEZ1TDFEb2N0R18zaVBFSk9VZmZ1akVrLW5DeVZHb191RVRyMl9JS1UxYUJnTlFfTUpjeGkyS01EVTBnVVV6RmFpRzRRdHhva3pxMmVyel9SOTViMEhzQW42Qmo2d1NYQkRNRUtabjh6cFRRWXNvdHNoZ05NUGt5dTNmazlUeXhsRl9UQllPZUpWclUyNW1oV19GdURHc1R4cnBWbTZIYlp6ekx4UmNya3d6VEJtUA?oc=5",
+      "data": "28/12 14:33"
+    },
+    {
+      "titulo": "Fluminense ofereceu Lavega, Lima e Soteldo a clube da Série A; entenda - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTFIZXdZMlFPcVd5RVpaYjhqeFgwdy1GX0syNk1Wa1hiZktyMlkxT3JjYnlFVjVRUEdtV3lHRWZCU0FLczd3U2RveVpiM3MtSFNXNW1nOW8zTUJmNkpiX0ptWlotN2hpdG5xdEFqT0paWFpjQWRuQWZjZjNZZ29XanFsSERoQktUeEhYUlVhRU5fZDRlTEh3M1VfQQ?oc=5",
+      "data": "28/12 19:31"
+    },
+    {
+      "titulo": "Fluminense estipula preço e dificulta investida do Botafogo - iG Esportes",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSDI5eDItM0EzR3RiRENPZ0xuTFlMY0s5TEtuQ1lYR2V3bHUxU2g4WTdnUjFDX1RZZ1hzTTRmYkVrMjhKU1V2YkVCOUxRWmxYWVZFQnh1STI0aUcwSHI4N2VUY29MMkljTk8yVnVvT2ZtSklvVk5Wd0F0eTNmMXZkU1VmckdtTGt2VWI5STFiNHA4cERlWWgzYVR1WGJQV1VEZGR3MVhWTzFHWFJwSmF2U09GREtmVGR1ZlpBZVhR0gHDAUFVX3lxTE9zTHR5MzVYNk1uUWxpS3hyQU1wdHRfemRWaldPSkdBY09wRmFXRkQwRzFFMUVuSEVNdVh1SENpUXFoMTgyTVRZcmVoc2xJLVBYckJ0WHVFWjZLd3QtUnItei1hME9FR3doWnF4MC1Tdnp6X1lYUy1EVjhrbnpJaVRFeXVLTTRCbXg1ZWpnUmQ5QjZGREttTTJkTWljaUhMNFhvdjNDNW5GMVM4bUxmQ3dBZllqZlNyTTlud2ZKTkpVckxMQQ?oc=5",
+      "data": "28/12 10:00"
+    },
+    {
       "titulo": "Novo Marcelo? Richard Wendel é a grande joia do Fluminense para 2027 - LANCE!",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYm1KOFk1WVB0dVYyNUpOUVBFclhRLUQ5YXhsRXJhakhRVWJia0Q0bWxISDNkcXRXS0RYZVNQVUQwdzZiOXI4Sm8yVFZ0dV9hWGZOZ29IaVNGZ3U4YkUxYndqU3BydnFBS0w0QUtCdGIzdzF6aTdDRldJZHltdzM5dFZzMmtLLW9DR0wzcUlYd3U1NEw1czlrMHh5RTFEdmpScVlZdTN6N2dfV2xX?oc=5",
       "data": "26/12 15:00"
     },
     {
-      "titulo": "Ex- jogador do Fluminense é anunciado por equipe da Série C - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0dJN1lhZlNKOGpCVUU0a1ZyS1kyZmtJNy1EN3JIbFlraF9Yb0R3U25rMDdlaHhCNkF0UGkxdnRiZ1Rjbnk1VktMeGRjUjB3NjNYNkc1eUc5SmdVMlNQUFpZenNMVUVFakp5eUdsS2NWYmJUdjRJSWx1VFJMbTR2aTVqQ0piUlA2WVpmZXZfNkF2Qjk4VkFZMWdrWFhZQllzc0RURFMyS3NEUHdUc05yQUJxSzZnMXpWaVR6TWh30gHDAUFVX3lxTE13eTFCS1dQdjhmM2xMSHZRZTM2ZUlEMEhDSGZtLTF0RERjQ1BVMjJwZFQ0azBSdzhlNE1zY08tRGQ1UmYxTW03MGNFcjJTaGM5VDk1dURVLUdvZmEwV2VYTmwwY2gtZlJraWU3OG1jVTNsNE5NWTBTQ0VELVQ2YlhGakg4UnJuc2Fkdnp3RU9Xd0FOTnRLZ1lJV3ZfOXI0THBjLXVNQkpEVUVXT2RJNlMwLU9GSmdfLXFJaTVKdjgzZUY1Yw?oc=5",
-      "data": "25/12 16:30"
-    },
-    {
-      "titulo": "Retrospectiva 2026: Fluminense bate na trave no Carioca e na Libertadores e fecha mais um ano sem títulos - ge",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQQ0ZCVHF5NzRVUFl3MTMzamJ2WTJPdUM1WDdxSzR6c0V5MHc4ZWRCOXVic2R1ZXQ3eWV0RWp5QmFXTVRiX1FQY19fMHd5dGFDQmFNcTUyNlhtTmdoRkszMHBrZWJEa1ZXdXJxQm9ZeTdhcjVJUmRVZVJJZVJCZ3JOcWoxaWViSG5BOWhYWW5GRHJqalloQ05jeWEwcUd4eENrd2s0RHlxODFMV3Q0UVVUUkhmZ2lKSDRka3l6aWJlT0VUUEQza3R1eHNHa0NUZTBZNy1VcnFGM2ZwMTdPczR3a09JUFcxTVJzaFlJTGZMbTk5TXh1TVpXSlAwZmh1RXY1VUZhV1FR0gGUAkFVX3lxTFA2ZlhfX1Y4RmhEVHBlc3dONmhNSEZIVkphWG9sNEIxQ0hnMlNodU41OVFadHptMW04NmFtdlpJb01vYWtRdmdQUE1IU2JlV0RkZHYyMFE4Skc5dlJYR2x6dTJGU3h2RW9heTZUVC16NzFQdlU5YTJIWVhpcWtORTBRTHhUYlJYY0hMVTQzYzgtUV9COXRzaWpvc0dIdnJuNG0tS3pYYV9NSW9SVnBWOG51YkJ4eHFsd0dsU2ctd2N6aEVzajVlMmM0QjdYZjJsSThMWjhCM19ZTzBiMGhUUlhfVEtiMVQybkx1RWpIRlE0eFZER2xKUzI2WlMtVEx1MHFXaTRZV0NBTjJoZVI5bU1aZDZCaA?oc=5",
-      "data": "28/12 07:00"
-    },
-    {
-      "titulo": "Mauro Cezar Pereira: Fluminense se esforçou para ser competitivo, agora vê um 2027 de restrições - UOL",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRkNNNFk4SEROMlRzNXNHajJGdlg3T3RSYmc1R3ljaWp3R3F3UmFLelNyTGhIdFNqa0dWQmxwZDYwTXNyaEU5MHA2NlBCcTB1MnhFOFUwd1laMGlzOEhPVTFjY1p0UXJEUEJPMU9RNFpybFU2YnFPd3JJN2tnb294b3ZKSVBkSF80NlVfTDdYcEw0UVFMVFFEUHZFYVlBb09zMFhHWGpWc3h4bVpRYXhlS2hFamluVlE5dFpoM2lON2tzaXJQMlhodEZoTjBueWwySFBZLUR5RFpLM3hYd3FQODlpSi02UEhuNWU5Sw?oc=5",
-      "data": "28/12 08:30"
-    },
-    {
-      "titulo": "Retrospectiva 2026: Fluminense termina ano com lições e desafios para 2027 - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVVA3QmgyRkVxUkFFY0xFYS15bW8tbURtdXZQWS1keVhRVXpyQmxZTXRIX1JnVmt5Nkg2WnVKa2tTdmZtcnBHSzFyVzdoWFh2cnhid1ZSOUlWQ0V4TU01VkdtUlBJb1owYzFDQnJPNU55eTlRMDZTbDYzNFZyZ3hJQ2V1cDNOcHl2clRrbVl0RlZ5bDkyVEFqZURpeDdtYXBETUcxNnl5NTBDSXFsN1NWaThqZm5jdFpiamJ6WnJQa2l3dVNKTzRmWDlKbjRLU1AyaURwa0U3YUJlN1RRYmN2OXVqd1FOLUVWQUtZb0RkeXhlR3Z4RHBj?oc=5",
-      "data": "27/12 10:02"
+      "titulo": "Fluminense reencontra adversário da Copinha 2022 e terá dois rivais inéditos na edição de 2027 - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNN1lEbVJiZ2hrbzlCMll5OTNQR2NraFB5UU9pMTJtc0gwSGtSVDdOQTRDN1ZqMndKdW9KZC1taGx4ck95V28xcjVNVWVkM2tqWG53Skp3UlMzb2VUMl9sOFJwR0NrdUpRNW16bmZRbkJtakE5ZW5Pck5aOXVhc1pHM1VzX2w5MTQ5clVISHFqcmd6SnEzU0wyWUY3azhMWjl4MHlidFZ6Ti1MQzFNRk11S1JDYjZtQ3FHR011bEpsTE1LWVFTaFpnWVhYLU1xSjZvS3U0T0ZfSVA5bUNiS3ZSYXNVU2F0RkhTQW9OZjNJSzJRVnVnNFpYOVV3?oc=5",
+      "data": "28/12 19:15"
     }
   ],
   "avisos": [
     "Falha ao buscar futebol na TV: Nenhum jogo de futebol encontrado no HTML (o site pode ter mudado de layout).",
     "Futebol: mantendo dados do último sucesso.",
-    "Falha ao buscar vôlei na TV: Nenhum jogo de vôlei ao vivo encontrado na grade (pode não ter vôlei programado hoje, ou o site mudou de layout)."
+    "Falha ao buscar vôlei na TV: Nenhum jogo de vôlei ao vivo encontrado na grade (pode não ter vôlei programado hoje, ou o site mudou de layout).",
+    "Falha ao buscar clima de Rio de Janeiro: The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing.",
+    "Falha ao buscar clima de Araruama: Response status code does not indicate success: 503 (Service Unavailable).",
+    "Falha ao buscar clima de Itaipava (Petrópolis): Response status code does not indicate success: 503 (Service Unavailable).",
+    "Falha ao buscar clima de Teresópolis: Response status code does not indicate success: 503 (Service Unavailable)."
   ]
 }
