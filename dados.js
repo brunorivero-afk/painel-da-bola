@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "27/12/2026 18:50",
+  "atualizado_em": "27/12/2026 22:55",
   "jogos": [
     {
       "sport": "futebol",
@@ -1154,14 +1154,14 @@ window.PAINEL_DATA = {
       "cidade": "Rio de Janeiro",
       "temp_max": 34.5,
       "temp_min": 27.8,
-      "chance_chuva": 55,
+      "chance_chuva": 40,
       "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
       "temp_max": 34.1,
       "temp_min": 23.8,
-      "chance_chuva": 6,
+      "chance_chuva": 4,
       "condicao": "Parcialmente nublado"
     },
     {
@@ -1175,7 +1175,7 @@ window.PAINEL_DATA = {
       "cidade": "Teresópolis",
       "temp_max": 32.4,
       "temp_min": 21.1,
-      "chance_chuva": 100,
+      "chance_chuva": 98,
       "condicao": "Trovoada"
     }
   ],
@@ -1191,19 +1191,19 @@ window.PAINEL_DATA = {
       "data": "25/12 16:30"
     },
     {
-      "titulo": "Fluminense e Mirassol são os clubes que mais contratam jogadores experientes na América do Sul; veja ranking - Terra",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNUHJOWklMVjl3amtLekt2UUMzM29LU1p3RmktRmlNUGVid3h3VC15czVLajNOWEpaS1pnZURFbFg0UWNyM1JoT0tBNlAtc0Y4bWpxRTg5S25QU2xXYXdZelY5bVAxOEFVMkxJR0NsNDJHQ3FUa29NeUJabWgxZXlnTk1IdHk0WVk4cjVUU052ZTNmaXFYRWVIcWUtTFQxcXpRRFY4N3pBaUE2NmhlWTlVRmgteGwtUnJycy1jSkJYQVQxMk1lMGNRZUpQV1FBRlhLLUZmREkycWx2bTl5Q3dLRFlaNEZaTnFJUTlXeHNYZW5kWW5xNUlnMFB5NlNzbmgwRWttZnZsOVNqVXg1U2huTnJVQzJKLVZTVlpoT1VxQUg?oc=5",
-      "data": "27/12 19:35"
+      "titulo": "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense - ESPN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdzJ1dHFoeC1ZMXZLekpTWDYzeGJ2Q3RjX1dxX2N1SkNTQ1NSYllFNUp3dzZjdnVYbzU4TlF0a1BrOXN6bGhkV2dNOFNGTXVMU3BnMW03dGNDaWpqQmVvd0toaFlrUlZ1NHZBYXd6aVI4b09KN1V5U1huY09PQnYzMlQ3NjJSUE1fUm5aWUc1WUZkWG9aUzQ5MFE3VEdPQ0FPNEF3LUUtZ25nQnVraEo2dk1PU2htQTYwdGtyT3RpUEs5RDZWWmc?oc=5",
+      "data": "26/12 14:33"
     },
     {
-      "titulo": "Torcida do Fluminense escolhe permanência de Martinelli como melhor \"presente de Natal\" para 2027 - ge",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOM3ZtajAyS1FqS2ZSYUxuMlRiT0xvZzNBUlVJYXYwOC1KdVU0Wl9vczh4aS0zc1hKSVhpaW1lNUpVMDhqYkZlTHhuRHpsQUppanEzdjFDR3E2VDVIY09meHRwbHRNREEzRWs5WFBtNzBfd1JDOUlxNkVXTDFCa3loa2NRZDNsa0RYN1N6cWJieHhpZUFITU9zYWFkRUN3b09Rc280c1psWHBEUTI5Yi1iamxHdlZPV0szdlIxeDdOcXJoUFdpT18zaUNzOHVhbkRFRExFajhjbWFNbHNCeGdCUnk1emZOMi1TaTdCVmZSdVQ1ZDNWSlRjeTBB0gGIAkFVX3lxTE9fUl9RU2JFZjcxSjVQX2JCRGJpeXZwX2pxWlh5RDFZRjV3TUZWZmdzMjR6ckZmYUdsVWh5Y09JZ0hFOXFmZVVkbWlNNzdTdmdRS0xXYzlCU1hRQ3psQW9GT2lnX2pMNGZEYzdPUEt3Wi1rR195cTNEUWJxajA2SXZfYTFZR1J6VFRXX08tcUJrY0N4eTlETkJMUFVIT2ZQd2Ntall3WnNkdFRMMnp2OTR4WExKUkViUWZTOWtzbnl2VFV4LVVqak9zdF9Wc2xROXdyLWNGZHN0b0JsQWRFUm5BRXBJT0FWcFlQUkNrZHJSa0dsa2NIMzdwV0hLaGp3dXo1R3VTbm5ORg?oc=5",
-      "data": "27/12 17:56"
+      "titulo": "Samuel Xavier faz postagem antes de deixar o Fluminense - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeG14MGozbjNvYll6X1ItYmdfeDQzWGFNdXVBYXExYTZpd05xQ08wRzBnMHVLWUV5MW9ST3oteFNLbUZjOXdjUnpZNkhnejVlWUpwMnktbWxkQ09qU2JBY1hOeFNjMW1ScTUtX0tPUGpSYVdkSmVJQ1AxamZ4QmplcDF1a0xNbzRWQlM1eDJCbjJMdEJ1YXlPMXpYbw?oc=5",
+      "data": "27/12 22:01"
     },
     {
-      "titulo": "Fred faz preleção à la Diniz em título do Fluminense sub-20: \"Coragem para jogar\" - ge",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZVY0cm9lZ2pOa00xNlQyMlZrclN5QUZDUC0xOG5Lb1hNNjRJai10aXFNMXZHN3o0ZVVoODNBSmdHdmpIR1Y2dGdoYk9KNEpVVklxSEtLRlk1N1pxdVhveFljZk5PaWdZazVuQzcxSXkxZXRZYnFlLTVQWjB2bmhweUZxVlVaMm5WOGNqQ0tUMzlTQkM1RFBOUmpMVWJoMnRBaVJuRDd4SjBnNUpTRXZ4dEhuMW95MHEzWVltbHRYZ0MtQmoxbzhLeE9MUmVsazNSWFZTOHhQQ1VVaEs0TU9RaDEyZ9IB8gFBVV95cUxNWDZnekc2TXg2R2dmaEJhcFpFaW5uTUNGbGdBZlpnVHM2Z1BiZFM2cHBWVlBxTHQ0a2thbU1uYzlqaFB2N0tLWjhYdGpPVlZDNWhNUjItRXNWT1RnMGtFMFBxb1ROTEZmMk11TlAxZUQyUUZZYlFXLWtCbkswNFNFY0UxZ01IeE5JYk9hMC1QaEY0ejhHajVqMEk2eGdrMmNoMG9oa2JlWUdIYXYtc1lxQnBpNUdZMVgyYTBaVmVrd3cyWVcybEVMOU0zUjJMRUQ0WWxHcm8zZXZtSnNZX0R0Uld1OEZCazVDVjVxOFpncUp5Zw?oc=5",
-      "data": "25/12 19:06"
+      "titulo": "Vitória encaminha contratação de Samuel Xavier, do Fluminense - O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVJUSHFtSkY4VXU5S1ZscmF3Yjk5ZE10TjMxMTIxMk1YOE9GcmhaTm1RNVQ5ZGF0bW5URXFmVzA3eWlpWTROLUhNclpjWl9WX0Nia0g1MWgtTUhtUzktNEdKN3ZoZkRfMkZVejBhQktjNkZFUXhkNWU1X242bFRYWFFkVlBHbFZDWFAxUXVPbXB1dG5aaVhpZjVmUzdCN1NoQTRDWVM5eHhpY2xZYTEyMHo4TzA3dXR4VWNlSUZXX2ZRTlozNk40elczN0E1OHlPaUVBeNIB4wFBVV95cUxPek9SeVk3a1ctZXotVmc2ZERBTzh6NnRrWDgzdy0xd2ktT0djXzlqZmw4N21ZTmhocGVYS1hMZWg4MDlLVE9zdjNGOGx1d1ZyZnVxdlo0cXZ6cUthUjRscTY2TWVBU3RxbmtKa1NOWW1vUXA5WnpMOGJQN2Q2bk5lSHRaQmMwSUdvVE1nTl81RkhKZFZpakZJdFo0OVBLVUQ2U2d2a0VSTERTN1draTEtalg0UG0xOEhJUjRZbWJjMlprZFotLTA2eTFUQXdrenoxV1BRc281T2RNWXQydTJuTVNkdw?oc=5",
+      "data": "26/12 16:07"
     }
   ],
   "avisos": [
