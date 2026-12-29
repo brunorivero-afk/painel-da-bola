@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "29/12/2026 08:57",
+  "atualizado_em": "29/12/2026 16:42",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,30 +1152,30 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 33.2,
-      "temp_min": 26.0,
+      "temp_max": 33.0,
+      "temp_min": 26.2,
       "chance_chuva": 16,
       "condicao": "Céu limpo"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 34.2,
+      "temp_max": 34.9,
       "temp_min": 24.9,
       "chance_chuva": 0,
       "condicao": "Céu limpo"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 28.5,
-      "temp_min": 20.5,
+      "temp_max": 28.4,
+      "temp_min": 20.8,
       "chance_chuva": 25,
-      "condicao": "Neblina"
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 30.7,
+      "temp_max": 30.3,
       "temp_min": 19.9,
-      "chance_chuva": 57,
+      "chance_chuva": 55,
       "condicao": "Neblina"
     }
   ],
@@ -1186,24 +1186,24 @@
       "data": "28/12 21:29"
     },
     {
-      "titulo": "Fluminense acerta com novo patrocinador para a temporada de 2027 - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWHdsSTJDcXZPMjdncGtadGp0MWF6WGVveWg1bnZINVVBbS1pTGJOM1NVNzR1bkV3YzBWdUZEZWFkQnNkNzRod1RuMi1qX29EZzk1dWZYak5fa0NDV2tBT0lUUUVEOVBRR1MtZk8xTzd3ZjA4TERrbkg0bXhSZk5NOTdYb3Q4WlBhazFfdFE4eWRGLWd6ODdvRHktdXV1WFlIblFzcy1CS2RNNnN1NTVsZ2pHWjVfRzRRZXVZTGw4djAyZ19HQkktWkFvaTM3czhvYmQxa2x3V2lSbFI0OWxJNkx0aU5yOFpJWmc?oc=5",
-      "data": "29/12 00:23"
+      "titulo": "Fluminense acerta retorno de patrocinador após quatro anos; veja detalhes - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUUh4bUF0V21kTXRYYlh0eXJ1WUhRUXdOWlpxNFdlclRFTlI5V0xBdDA0ZDJKNVFyVFlZWEx6OFgwRGh6WnZBZkNIOEJ1b3h4eXRkZW5neHFnVXowc19RcWhuaGVnZ3BqTXVhSkloSkJET3U1RXF5LTVob1ptaDk5amI4bGViQlU0OFplWW1sRjhWWU9rNUxpa3hsemRQS1NlQVo0a05YN1JPN2RibmdVcUJMNA?oc=5",
+      "data": "28/12 22:05"
     },
     {
-      "titulo": "Fluminense anuncia patrocínio da Gazin até 2028 - O Fluminense",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82bVkyQlJ0T242TVdtNnpZUHp0ejFqcWhkSTNYRnJrczBRQVB4SFR0MGJXUXU0YzlvU1ZSMVZpeFk0NmtXUU9iQmZmblZ2cWNWbl9wWktDbW5ydXJxczIta3dqS0JVeTlEOXZCQmRnYjlDUFJwallWRFhfSQ?oc=5",
-      "data": "29/12 10:06"
+      "titulo": "Fluminense fecha acordo com Grupo Gazin e anuncia novo patrocínio para 2027 - Gazeta Esportiva",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONzZ0SVY2Y3pqVi1iQjJiRWNFdXhFREdfQlB2TkdXMHhoNWNpOXhrRW9OeVJONXhmTm9RSFJmWHNSdFdnd1c0UVJjUVhtRWJ6LXRFMGYtdmQ2UzlzMzhlakdUZkk5bWh1dF9URk1VdTN0SzNWUG5HWlQ1bWI0V0E5VklMc0w1YjFmVDAwblNJSXNVWFA0Wm1RSkhYLUJ6WGRRWVZ4TWw4ME1qVVBGZ2F2NnM3SW1mTjJHQ3kw0gHAAUFVX3lxTE5JMXV3UFJTS05mOFZJQk5VZDcxNzNEYm4wN0tMbmx0Zm5FYzFSV0JrdDk5dmdQc2FsUWU2SDA3MUNuYmpjM3dDc1dpY0hlQmRabC1EdW5kRVBIamNkLV8xR2RxR3lXdmszNzJtZnZFX09TTHY3Rm5IV1ZWME50WUxTMWJkaG9jUnkwck5jNUJRUnNxb3NnNy1TYm15Y2dMVVBBdmZKSkRYU1JoMWtFSG1YV3VHME5hSGcyX2o4ZDcyWg?oc=5",
+      "data": "28/12 22:58"
     },
     {
-      "titulo": "Botafogo quer atacante do Fluminense para 2027 e propõe abater dívida por Savarino - O Tempo",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcjl0MktKTHFEWVp3b3pwQzM0Z2JLV2llcW5wUTJ0RUttR0ZiX3VhTnE2YUY3V2JTSVhjOXk2Yk1kZC1oNHdMcG9CWUZpME9EdDE0X0VVRzJiNkptTENZZU15Y3lVTm15cTRiSkx0TkdONGxHckVmMTJDTF9yVjB4ZVh3b1NrYVZVY3lPSWNkNGhGZE1qQm5nTHdFN1A3WjFaSFZ3T3NKOVlOc29HSU81REFzNXNfaHN6SzFrTmg3OExVVkpoUnVzclplT1I0My1UbDNpR3ZZeW1VTXc?oc=5",
-      "data": "28/12 14:44"
+      "titulo": "Coritiba encaminha contratação de João Loiola, zagueiro do Fluminense - Terra",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNcFIyMmRBbUt5MDNjMkJXWmhBYkFOQ09TVm1DSHlBbjVtOVdLVHVubl9wemMtS1BIMlpNaDFWTVk5elUtbGZEamdFUy1iX3RaYlFjTnpOQ3h4M2cwSFROM1NmcDNUeXh4VTQ2ZTZyelYwenlnNGVLWHpibE1oeGtSelpYYWI3QUdXNG80eUxJUkJycVFvYmZwdDJXckI3UTRickNPRGNQV19Kc1h2dEZ1Nko0RlFkY2R1aEUyYmRpM0F0ekI5UDhJUFc1eUJKa3daMnBRaUZISDc3TGhBdGtrQ3gyVzgyN3lYVnplUWtKbzl2Q1hobVNISnR1T0VLM3Z3dnc?oc=5",
+      "data": "29/12 15:44"
     },
     {
-      "titulo": "Fluminense ofereceu Lavega, Lima e Soteldo a clube da Série A; entenda - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTFIZXdZMlFPcVd5RVpaYjhqeFgwdy1GX0syNk1Wa1hiZktyMlkxT3JjYnlFVjVRUEdtV3lHRWZCU0FLczd3U2RveVpiM3MtSFNXNW1nOW8zTUJmNkpiX0ptWlotN2hpdG5xdEFqT0paWFpjQWRuQWZjZjNZZ29XanFsSERoQktUeEhYUlVhRU5fZDRlTEh3M1VfQQ?oc=5",
-      "data": "28/12 20:32"
+      "titulo": "Pela primeira vez, Fluminense conta com dupla de estrangeiros na Copinha - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZzRUZHdPTm5BYXVUdzE0R0VpTURCd1VrZlRBNjk0bjJ4T2RsaWc1WnYzVURWWE9BRDNIWVlkeG9oSUE4VXNQUE9oQ2tHMjF5MGRfMnFZVDZ4bUhOUTQyZmFqTkRidjlyNHdjOGlkczg0Q3lpdUJyTm5hakk0MXdZSmZUc09IekN4NE1ZVnFxSkg0OTV1Zm9uaVMzcF9qRXM?oc=5",
+      "data": "29/12 15:46"
     }
   ],
   "avisos": [
