@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "29/12/2026 00:26",
+  "atualizado_em": "29/12/2026 08:57",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,30 +1152,30 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 32.6,
-      "temp_min": 25.9,
-      "chance_chuva": 0,
-      "condicao": "Poucas nuvens"
+      "temp_max": 33.2,
+      "temp_min": 26.0,
+      "chance_chuva": 16,
+      "condicao": "Céu limpo"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 34.6,
-      "temp_min": 24.8,
+      "temp_max": 34.2,
+      "temp_min": 24.9,
       "chance_chuva": 0,
       "condicao": "Céu limpo"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
       "temp_max": 28.5,
-      "temp_min": 20.4,
-      "chance_chuva": 22,
-      "condicao": "Garoa fraca"
+      "temp_min": 20.5,
+      "chance_chuva": 25,
+      "condicao": "Neblina"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 30.6,
-      "temp_min": 19.3,
-      "chance_chuva": 48,
+      "temp_max": 30.7,
+      "temp_min": 19.9,
+      "chance_chuva": 57,
       "condicao": "Neblina"
     }
   ],
@@ -1191,14 +1191,14 @@
       "data": "29/12 00:23"
     },
     {
-      "titulo": "Fluminense acerta retorno de antiga patrocinadora após cinco anos - O Tempo",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYkdRSWdFcGJ3X2htYVN0V0JNNkpla0xQYzQ3Q25oQTZfMWxJb3pmTlB2MW5jMVNNWVRVZzJMRVlzTnRiaXdyeTVqOEI4ZUN6MUREZlpVdEs5bEVEV05nSmNxbGZ0UUxqMExwQ0pJSkozanRNSmlsUVdWWm00NHpwWTJZZkdRemtvdTE0bHBoZVlicmh1VzFvSEdpLWJIcUhxNlFsNDJKM0hEQzhuQlJPXzQ0UmhoM0JiNXd1N0diM1RWVWtqeUNvNzFaeFp0RC01bzlB?oc=5",
-      "data": "29/12 00:00"
+      "titulo": "Fluminense anuncia patrocínio da Gazin até 2028 - O Fluminense",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82bVkyQlJ0T242TVdtNnpZUHp0ejFqcWhkSTNYRnJrczBRQVB4SFR0MGJXUXU0YzlvU1ZSMVZpeFk0NmtXUU9iQmZmblZ2cWNWbl9wWktDbW5ydXJxczIta3dqS0JVeTlEOXZCQmRnYjlDUFJwallWRFhfSQ?oc=5",
+      "data": "29/12 10:06"
     },
     {
-      "titulo": "Botafogo quer atacante do Fluminense para 2027 e propõe abater dívida por Savarino - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNamlacFh3VDMwRjVkcWtRQUtEZEZ1TDFEb2N0R18zaVBFSk9VZmZ1akVrLW5DeVZHb191RVRyMl9JS1UxYUJnTlFfTUpjeGkyS01EVTBnVVV6RmFpRzRRdHhva3pxMmVyel9SOTViMEhzQW42Qmo2d1NYQkRNRUtabjh6cFRRWXNvdHNoZ05NUGt5dTNmazlUeXhsRl9UQllPZUpWclUyNW1oV19GdURHc1R4cnBWbTZIYlp6ekx4UmNya3d6VEJtUA?oc=5",
-      "data": "28/12 14:33"
+      "titulo": "Botafogo quer atacante do Fluminense para 2027 e propõe abater dívida por Savarino - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcjl0MktKTHFEWVp3b3pwQzM0Z2JLV2llcW5wUTJ0RUttR0ZiX3VhTnE2YUY3V2JTSVhjOXk2Yk1kZC1oNHdMcG9CWUZpME9EdDE0X0VVRzJiNkptTENZZU15Y3lVTm15cTRiSkx0TkdONGxHckVmMTJDTF9yVjB4ZVh3b1NrYVZVY3lPSWNkNGhGZE1qQm5nTHdFN1A3WjFaSFZ3T3NKOVlOc29HSU81REFzNXNfaHN6SzFrTmg3OExVVkpoUnVzclplT1I0My1UbDNpR3ZZeW1VTXc?oc=5",
+      "data": "28/12 14:44"
     },
     {
       "titulo": "Fluminense ofereceu Lavega, Lima e Soteldo a clube da Série A; entenda - NETFLU",
