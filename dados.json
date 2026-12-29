@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "28/12/2026 17:34",
+  "atualizado_em": "29/12/2026 00:26",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,34 +1152,49 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 29.8,
-      "temp_min": 26.3,
-      "chance_chuva": 48,
-      "condicao": "Garoa"
+      "temp_max": 32.6,
+      "temp_min": 25.9,
+      "chance_chuva": 0,
+      "condicao": "Poucas nuvens"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 30.0,
-      "temp_min": 25.1,
-      "chance_chuva": 63,
-      "condicao": "Garoa fraca"
+      "temp_max": 34.6,
+      "temp_min": 24.8,
+      "chance_chuva": 0,
+      "condicao": "Céu limpo"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 29.4,
-      "temp_min": 20.8,
-      "chance_chuva": 100,
-      "condicao": "Trovoada"
+      "temp_max": 28.5,
+      "temp_min": 20.4,
+      "chance_chuva": 22,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 27.1,
-      "temp_min": 20.1,
-      "chance_chuva": 100,
-      "condicao": "Trovoada"
+      "temp_max": 30.6,
+      "temp_min": 19.3,
+      "chance_chuva": 48,
+      "condicao": "Neblina"
     }
   ],
   "noticias": [
+    {
+      "titulo": "Fluminense assina contrato com novo patrocinador para o uniforme - ge",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV2JldmVEeDFhT0lkYVg4a29hazVWenkyN0VWS3RwTzFINlc3c3RScHZEeVBjRzNtcF9KMFJOTF9sd1lNN0gxV0VTYnAxMzlWeEtDR0E4bDdUcXRMcG5XT1E5amQ4a2JDcGhheFVKZ242c3FtRXpLN0xqMGFDa2lNN0hTQmpDSTBZQW5HWm1Pd2pGMWtPazA5RWlwNVZKX1U3OHZKb0pyRkJ6eHRTUDRyTXRSMXBXekM3WnpBQ1dmaTA5UEZNWldZMHVldzMzeUVQ0gHfAUFVX3lxTE9tZXhaSW9xVmFEZm1HcUdnX2hVV2VRZmZ5RnpVdHRGQzFZYnJyaVlVTThzY3lLdnZ4azdXSjJPTDR3SktVa1lEUWpVQzhJeHg4eldNd2ZCTGZBUzBJYUNhWi1URzJwVll0YjlHSVcxRzA4ampsZlZTNU9CRlREYnFoelZ0aVRqbHFYV1ZJUHprb0FXU2JnSXI1WXhsS3RSVnFHUV84LTZIT3M2STNFdkZVSk02SmhMSlY0ZlVIUlVESTBuVXNGelVIcXdOT3BaMks2ZVRaS3lQTFllR0FoMnc?oc=5",
+      "data": "28/12 21:29"
+    },
+    {
+      "titulo": "Fluminense acerta com novo patrocinador para a temporada de 2027 - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWHdsSTJDcXZPMjdncGtadGp0MWF6WGVveWg1bnZINVVBbS1pTGJOM1NVNzR1bkV3YzBWdUZEZWFkQnNkNzRod1RuMi1qX29EZzk1dWZYak5fa0NDV2tBT0lUUUVEOVBRR1MtZk8xTzd3ZjA4TERrbkg0bXhSZk5NOTdYb3Q4WlBhazFfdFE4eWRGLWd6ODdvRHktdXV1WFlIblFzcy1CS2RNNnN1NTVsZ2pHWjVfRzRRZXVZTGw4djAyZ19HQkktWkFvaTM3czhvYmQxa2x3V2lSbFI0OWxJNkx0aU5yOFpJWmc?oc=5",
+      "data": "29/12 00:23"
+    },
+    {
+      "titulo": "Fluminense acerta retorno de antiga patrocinadora após cinco anos - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYkdRSWdFcGJ3X2htYVN0V0JNNkpla0xQYzQ3Q25oQTZfMWxJb3pmTlB2MW5jMVNNWVRVZzJMRVlzTnRiaXdyeTVqOEI4ZUN6MUREZlpVdEs5bEVEV05nSmNxbGZ0UUxqMExwQ0pJSkozanRNSmlsUVdWWm00NHpwWTJZZkdRemtvdTE0bHBoZVlicmh1VzFvSEdpLWJIcUhxNlFsNDJKM0hEQzhuQlJPXzQ0UmhoM0JiNXd1N0diM1RWVWtqeUNvNzFaeFp0RC01bzlB?oc=5",
+      "data": "29/12 00:00"
+    },
     {
       "titulo": "Botafogo quer atacante do Fluminense para 2027 e propõe abater dívida por Savarino - LANCE!",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNamlacFh3VDMwRjVkcWtRQUtEZEZ1TDFEb2N0R18zaVBFSk9VZmZ1akVrLW5DeVZHb191RVRyMl9JS1UxYUJnTlFfTUpjeGkyS01EVTBnVVV6RmFpRzRRdHhva3pxMmVyel9SOTViMEhzQW42Qmo2d1NYQkRNRUtabjh6cFRRWXNvdHNoZ05NUGt5dTNmazlUeXhsRl9UQllPZUpWclUyNW1oV19GdURHc1R4cnBWbTZIYlp6ekx4UmNya3d6VEJtUA?oc=5",
@@ -1188,31 +1203,12 @@
     {
       "titulo": "Fluminense ofereceu Lavega, Lima e Soteldo a clube da Série A; entenda - NETFLU",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTFIZXdZMlFPcVd5RVpaYjhqeFgwdy1GX0syNk1Wa1hiZktyMlkxT3JjYnlFVjVRUEdtV3lHRWZCU0FLczd3U2RveVpiM3MtSFNXNW1nOW8zTUJmNkpiX0ptWlotN2hpdG5xdEFqT0paWFpjQWRuQWZjZjNZZ29XanFsSERoQktUeEhYUlVhRU5fZDRlTEh3M1VfQQ?oc=5",
-      "data": "28/12 19:31"
-    },
-    {
-      "titulo": "Fluminense estipula preço e dificulta investida do Botafogo - iG Esportes",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSDI5eDItM0EzR3RiRENPZ0xuTFlMY0s5TEtuQ1lYR2V3bHUxU2g4WTdnUjFDX1RZZ1hzTTRmYkVrMjhKU1V2YkVCOUxRWmxYWVZFQnh1STI0aUcwSHI4N2VUY29MMkljTk8yVnVvT2ZtSklvVk5Wd0F0eTNmMXZkU1VmckdtTGt2VWI5STFiNHA4cERlWWgzYVR1WGJQV1VEZGR3MVhWTzFHWFJwSmF2U09GREtmVGR1ZlpBZVhR0gHDAUFVX3lxTE9zTHR5MzVYNk1uUWxpS3hyQU1wdHRfemRWaldPSkdBY09wRmFXRkQwRzFFMUVuSEVNdVh1SENpUXFoMTgyTVRZcmVoc2xJLVBYckJ0WHVFWjZLd3QtUnItei1hME9FR3doWnF4MC1Tdnp6X1lYUy1EVjhrbnpJaVRFeXVLTTRCbXg1ZWpnUmQ5QjZGREttTTJkTWljaUhMNFhvdjNDNW5GMVM4bUxmQ3dBZllqZlNyTTlud2ZKTkpVckxMQQ?oc=5",
-      "data": "28/12 10:00"
-    },
-    {
-      "titulo": "Novo Marcelo? Richard Wendel é a grande joia do Fluminense para 2027 - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYm1KOFk1WVB0dVYyNUpOUVBFclhRLUQ5YXhsRXJhakhRVWJia0Q0bWxISDNkcXRXS0RYZVNQVUQwdzZiOXI4Sm8yVFZ0dV9hWGZOZ29IaVNGZ3U4YkUxYndqU3BydnFBS0w0QUtCdGIzdzF6aTdDRldJZHltdzM5dFZzMmtLLW9DR0wzcUlYd3U1NEw1czlrMHh5RTFEdmpScVlZdTN6N2dfV2xX?oc=5",
-      "data": "26/12 15:00"
-    },
-    {
-      "titulo": "Fluminense reencontra adversário da Copinha 2022 e terá dois rivais inéditos na edição de 2027 - O Tempo",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNN1lEbVJiZ2hrbzlCMll5OTNQR2NraFB5UU9pMTJtc0gwSGtSVDdOQTRDN1ZqMndKdW9KZC1taGx4ck95V28xcjVNVWVkM2tqWG53Skp3UlMzb2VUMl9sOFJwR0NrdUpRNW16bmZRbkJtakE5ZW5Pck5aOXVhc1pHM1VzX2w5MTQ5clVISHFqcmd6SnEzU0wyWUY3azhMWjl4MHlidFZ6Ti1MQzFNRk11S1JDYjZtQ3FHR011bEpsTE1LWVFTaFpnWVhYLU1xSjZvS3U0T0ZfSVA5bUNiS3ZSYXNVU2F0RkhTQW9OZjNJSzJRVnVnNFpYOVV3?oc=5",
-      "data": "28/12 19:15"
+      "data": "28/12 20:32"
     }
   ],
   "avisos": [
     "Falha ao buscar futebol na TV: Nenhum jogo de futebol encontrado no HTML (o site pode ter mudado de layout).",
     "Futebol: mantendo dados do último sucesso.",
-    "Falha ao buscar vôlei na TV: Nenhum jogo de vôlei ao vivo encontrado na grade (pode não ter vôlei programado hoje, ou o site mudou de layout).",
-    "Falha ao buscar clima de Rio de Janeiro: The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing.",
-    "Falha ao buscar clima de Araruama: Response status code does not indicate success: 503 (Service Unavailable).",
-    "Falha ao buscar clima de Itaipava (Petrópolis): Response status code does not indicate success: 503 (Service Unavailable).",
-    "Falha ao buscar clima de Teresópolis: Response status code does not indicate success: 503 (Service Unavailable)."
+    "Falha ao buscar vôlei na TV: Nenhum jogo de vôlei ao vivo encontrado na grade (pode não ter vôlei programado hoje, ou o site mudou de layout)."
   ]
 }
