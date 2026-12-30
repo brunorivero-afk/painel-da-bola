@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "29/12/2026 16:42",
+  "atualizado_em": "29/12/2026 22:08",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,7 +1152,7 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 33.0,
+      "temp_max": 33.6,
       "temp_min": 26.2,
       "chance_chuva": 16,
       "condicao": "Céu limpo"
@@ -1166,16 +1166,16 @@ window.PAINEL_DATA = {
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 28.4,
+      "temp_max": 28.5,
       "temp_min": 20.8,
-      "chance_chuva": 25,
+      "chance_chuva": 4,
       "condicao": "Garoa fraca"
     },
     {
       "cidade": "Teresópolis",
       "temp_max": 30.3,
       "temp_min": 19.9,
-      "chance_chuva": 55,
+      "chance_chuva": 50,
       "condicao": "Neblina"
     }
   ],
@@ -1196,14 +1196,14 @@ window.PAINEL_DATA = {
       "data": "28/12 22:58"
     },
     {
-      "titulo": "Coritiba encaminha contratação de João Loiola, zagueiro do Fluminense - Terra",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNcFIyMmRBbUt5MDNjMkJXWmhBYkFOQ09TVm1DSHlBbjVtOVdLVHVubl9wemMtS1BIMlpNaDFWTVk5elUtbGZEamdFUy1iX3RaYlFjTnpOQ3h4M2cwSFROM1NmcDNUeXh4VTQ2ZTZyelYwenlnNGVLWHpibE1oeGtSelpYYWI3QUdXNG80eUxJUkJycVFvYmZwdDJXckI3UTRickNPRGNQV19Kc1h2dEZ1Nko0RlFkY2R1aEUyYmRpM0F0ekI5UDhJUFc1eUJKa3daMnBRaUZISDc3TGhBdGtrQ3gyVzgyN3lYVnplUWtKbzl2Q1hobVNISnR1T0VLM3Z3dnc?oc=5",
-      "data": "29/12 15:44"
+      "titulo": "Empresário de Kevin Serna se pronuncia sobre futuro do atacante no Fluminense - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNGo5NkQ1blVnWlBtS3BIWElfM3RPSmpXUmVFWmZMamhzay1FZ3hFR0V0NW5QeGIzTEpzeFBtckxqS3lDakt3MVhEMTVZTklmR2RtdEJ0QUJRZ2JEWmpuRG5jZFdNX3JfRjhaZ2h0Z1Q3b2xDUHRWU3BOYVpJbDRSbVBDOGNycXVGZ0ZtbHJUZ1EtTURIRkJ2SmdxV2RYSkxpVnFQV2pGeVJDazhIa3RCaGJTUndVNUlKaEVHcHhtWk9BcWg4d1JtTzBZSW5icWZWaDhlV0RXSTJDN2RRYjAwY1cxWFNzXzVpSlZPV2pFN0ZxSklFd2VDV2M5ZzI?oc=5",
+      "data": "30/12 00:31"
     },
     {
-      "titulo": "Pela primeira vez, Fluminense conta com dupla de estrangeiros na Copinha - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZzRUZHdPTm5BYXVUdzE0R0VpTURCd1VrZlRBNjk0bjJ4T2RsaWc1WnYzVURWWE9BRDNIWVlkeG9oSUE4VXNQUE9oQ2tHMjF5MGRfMnFZVDZ4bUhOUTQyZmFqTkRidjlyNHdjOGlkczg0Q3lpdUJyTm5hakk0MXdZSmZUc09IekN4NE1ZVnFxSkg0OTV1Zm9uaVMzcF9qRXM?oc=5",
-      "data": "29/12 15:46"
+      "titulo": "Clube peruano esbarra em valores, e Serna deverá seguir no Brasil - O Dia",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWTl2c1RnRTJJSDVadGJIczkzcmRUY0Vza2VUSEZMZGJXQ0RxOEk0ZWJCcEYxMzFJb3JoSm5wX0FKUTc3SEt6QWotakhjZUpCcDFBRDJRZnpUYnhrdW9CcDN0bVpOX29aVnRGdmJhc25vQlpwMlNkY2FEaWdDa2tJVlJMLTRfdzdiYTY3LXNXTkw0THoxUUl3SFUxUDZaTDNHZUxZd1l0RTl1UWJYUzNvNWJOcXE0WUZ6OVJ3bjBGSXJUc1NjaGfSAcsBQVVfeXFMUHVIWlJ2WEJseURsaTEyeTB1bTVmRngxVHNpYXJpNVZhQ2lzMWVRR0ZYajZUcmNULVdLRTdGeDVaZTk4VWpaV25oajNOU1FwZnBmZUFhMHhHaF9RNWYzZEktY29Mb25UbkxwRkFEV2lubGJUWEFBTjFSekhwVHlGYzZMMzZ0MFFkRUEtUGgtZjRoMlYwUmxyQlNndnoxRjBISE9reW1jQ1lZWVo3MjZfNDMxRVBPTWN6Z2tnT2NnNk44cGgtLUw2ODhvT1U?oc=5",
+      "data": "28/12 15:30"
     }
   ],
   "avisos": [
