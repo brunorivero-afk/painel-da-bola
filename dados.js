@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "29/12/2026 22:08",
+  "atualizado_em": "30/12/2026 05:56",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,31 +1152,31 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 33.6,
+      "temp_max": 35.4,
       "temp_min": 26.2,
-      "chance_chuva": 16,
+      "chance_chuva": 0,
       "condicao": "Céu limpo"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 34.9,
-      "temp_min": 24.9,
+      "temp_max": 36.7,
+      "temp_min": 25.7,
       "chance_chuva": 0,
       "condicao": "Céu limpo"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 28.5,
-      "temp_min": 20.8,
-      "chance_chuva": 4,
-      "condicao": "Garoa fraca"
+      "temp_max": 28.4,
+      "temp_min": 19.7,
+      "chance_chuva": 0,
+      "condicao": "Parcialmente nublado"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 30.3,
-      "temp_min": 19.9,
-      "chance_chuva": 50,
-      "condicao": "Neblina"
+      "temp_max": 29.9,
+      "temp_min": 19.3,
+      "chance_chuva": 0,
+      "condicao": "Céu limpo"
     }
   ],
   "noticias": [
@@ -1191,19 +1191,19 @@ window.PAINEL_DATA = {
       "data": "28/12 22:05"
     },
     {
-      "titulo": "Fluminense fecha acordo com Grupo Gazin e anuncia novo patrocínio para 2027 - Gazeta Esportiva",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONzZ0SVY2Y3pqVi1iQjJiRWNFdXhFREdfQlB2TkdXMHhoNWNpOXhrRW9OeVJONXhmTm9RSFJmWHNSdFdnd1c0UVJjUVhtRWJ6LXRFMGYtdmQ2UzlzMzhlakdUZkk5bWh1dF9URk1VdTN0SzNWUG5HWlQ1bWI0V0E5VklMc0w1YjFmVDAwblNJSXNVWFA0Wm1RSkhYLUJ6WGRRWVZ4TWw4ME1qVVBGZ2F2NnM3SW1mTjJHQ3kw0gHAAUFVX3lxTE5JMXV3UFJTS05mOFZJQk5VZDcxNzNEYm4wN0tMbmx0Zm5FYzFSV0JrdDk5dmdQc2FsUWU2SDA3MUNuYmpjM3dDc1dpY0hlQmRabC1EdW5kRVBIamNkLV8xR2RxR3lXdmszNzJtZnZFX09TTHY3Rm5IV1ZWME50WUxTMWJkaG9jUnkwck5jNUJRUnNxb3NnNy1TYm15Y2dMVVBBdmZKSkRYU1JoMWtFSG1YV3VHME5hSGcyX2o4ZDcyWg?oc=5",
-      "data": "28/12 22:58"
+      "titulo": "Resumo do Dia: Novo patrocinador, futuro de Lavega e movimentações no mercado da bola do Fluminense (28/12) - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObEFQYWsteTVCMnVCRzE2ZVczX214eFBHQzhMZnN2eDVQTl81U190TXBYWVh4SkJrNDF2T2NoSzNNNDltZU5SRWpzRkZFZzBOT3dfZGNyRVlOeFFiTkpPVzh2cGpjZUxuOU1kM0dLMzNJQWVZcVQzdTB0S2xTTG5DVzhCdXNFaWVsSWU4SnFGbVlrMW9ITy1Kb0t5dU9UeURTYjBob202UmY2RmxOVHlwanNPS2FJWVlmQ0czZEdtVEpqQ3U0T3p0MnhB?oc=5",
+      "data": "29/12 02:15"
     },
     {
-      "titulo": "Empresário de Kevin Serna se pronuncia sobre futuro do atacante no Fluminense - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNGo5NkQ1blVnWlBtS3BIWElfM3RPSmpXUmVFWmZMamhzay1FZ3hFR0V0NW5QeGIzTEpzeFBtckxqS3lDakt3MVhEMTVZTklmR2RtdEJ0QUJRZ2JEWmpuRG5jZFdNX3JfRjhaZ2h0Z1Q3b2xDUHRWU3BOYVpJbDRSbVBDOGNycXVGZ0ZtbHJUZ1EtTURIRkJ2SmdxV2RYSkxpVnFQV2pGeVJDazhIa3RCaGJTUndVNUlKaEVHcHhtWk9BcWg4d1JtTzBZSW5icWZWaDhlV0RXSTJDN2RRYjAwY1cxWFNzXzVpSlZPV2pFN0ZxSklFd2VDV2M5ZzI?oc=5",
-      "data": "30/12 00:31"
+      "titulo": "Lezcano retorna de empréstimo do Olimpia, mas futuro no Fluminense está indefinido - ge",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTjN2VF9iRlltb2V2OXRWLUJkR0gta3VrQVdGYkhZRlFFN0hKeTdaVG14dVNRZW1LX1pTdUQ4STlwa1RKSlhTVTl1ZVRGYkI0Z0p0TUF0SVFKa0xJTXRCUDctX0xFZWNDcTN6MzhTZTE1aEdRNW1PQTh6WGRsZVFpY0VSb0pycXZWaUpWOWZxNDQ2RGs0NTZYU1ZGcVBURjRBVG4xQXlHZTJESTQ3TE5zMm4zTmR6cktlTEhzVHZtNHN5TUc2V3RDM21wMGJQdGpaSkZSWV92OWM5bTdNMUUwRTZOcG1lR0XSAfYBQVVfeXFMUFNILVVnVFFpZk14dERlbFRtU2lvbXcxUmxfeHducmtRZTYwQnpSazYybE8xTkVBcWc3UlowTG5ndTlSUGlBRG8tOGhIVTJydlBVeWdHRzFGVGxSampBbUZEY0phRjVXTWtBbDhxWG9zNzhXb3lXVUJEcjBfU1RhdHlRV09FdmVlSzQwMDRfN1FzME9teVdralNCUzJyOWl6Rk02eFZhZ3p6WWlHSzZlN3BlQV9Ca0hCTDBJWF9WQUYyYnIxSTQ0MWloUWNZR0twSnlDRU04aDRTTzJVRW9KZWs5YU9aWXMyN3dsMkx5LTBycFQtRWxR?oc=5",
+      "data": "29/12 07:05"
     },
     {
-      "titulo": "Clube peruano esbarra em valores, e Serna deverá seguir no Brasil - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWTl2c1RnRTJJSDVadGJIczkzcmRUY0Vza2VUSEZMZGJXQ0RxOEk0ZWJCcEYxMzFJb3JoSm5wX0FKUTc3SEt6QWotakhjZUpCcDFBRDJRZnpUYnhrdW9CcDN0bVpOX29aVnRGdmJhc25vQlpwMlNkY2FEaWdDa2tJVlJMLTRfdzdiYTY3LXNXTkw0THoxUUl3SFUxUDZaTDNHZUxZd1l0RTl1UWJYUzNvNWJOcXE0WUZ6OVJ3bjBGSXJUc1NjaGfSAcsBQVVfeXFMUHVIWlJ2WEJseURsaTEyeTB1bTVmRngxVHNpYXJpNVZhQ2lzMWVRR0ZYajZUcmNULVdLRTdGeDVaZTk4VWpaV25oajNOU1FwZnBmZUFhMHhHaF9RNWYzZEktY29Mb25UbkxwRkFEV2lubGJUWEFBTjFSekhwVHlGYzZMMzZ0MFFkRUEtUGgtZjRoMlYwUmxyQlNndnoxRjBISE9reW1jQ1lZWVo3MjZfNDMxRVBPTWN6Z2tnT2NnNk44cGgtLUw2ODhvT1U?oc=5",
-      "data": "28/12 15:30"
+      "titulo": "Athletic anuncia ex-Cruzeiro, São Paulo e Fluminense, como diretor de futebol - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQlpneDNPY3ZpaUNXN0hVYzNQVHRjbHdPOWx4Q1NVbUN2a3dfOG9KaG45UmZuRFN4TzZwRm1LaTJDZTVaVHdVejRQRnBoUzhOazNGTFpYdk1mWVdhZF9ZdS1xRjBTTE5Wc2VvSlBlRm5yODM3RkE5dXBLeXlGNERsYk8wNENEdjNHdDBLUWg0YzdXRVliQ3NuQWgyTzVpNEU1VTAya3dnZmhzdG94RW9LNE1WWnlIQlI0YlVvOTNlSQ?oc=5",
+      "data": "29/12 13:29"
     }
   ],
   "avisos": [
