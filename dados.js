@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "30/12/2026 13:49",
+  "atualizado_em": "30/12/2026 19:38",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,28 +1152,28 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 34.9,
+      "temp_max": 36.1,
       "temp_min": 26.1,
       "chance_chuva": 0,
       "condicao": "Céu limpo"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 36.5,
+      "temp_max": 36.9,
       "temp_min": 25.6,
       "chance_chuva": 0,
       "condicao": "Céu limpo"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 28.3,
+      "temp_max": 28.4,
       "temp_min": 19.5,
       "chance_chuva": 0,
       "condicao": "Garoa fraca"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 29.9,
+      "temp_max": 29.8,
       "temp_min": 19.1,
       "chance_chuva": 0,
       "condicao": "Poucas nuvens"
@@ -1181,29 +1181,29 @@ window.PAINEL_DATA = {
   ],
   "noticias": [
     {
-      "titulo": "Fluminense assina contrato com novo patrocinador para o uniforme - ge",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV2JldmVEeDFhT0lkYVg4a29hazVWenkyN0VWS3RwTzFINlc3c3RScHZEeVBjRzNtcF9KMFJOTF9sd1lNN0gxV0VTYnAxMzlWeEtDR0E4bDdUcXRMcG5XT1E5amQ4a2JDcGhheFVKZ242c3FtRXpLN0xqMGFDa2lNN0hTQmpDSTBZQW5HWm1Pd2pGMWtPazA5RWlwNVZKX1U3OHZKb0pyRkJ6eHRTUDRyTXRSMXBXekM3WnpBQ1dmaTA5UEZNWldZMHVldzMzeUVQ0gHfAUFVX3lxTE9tZXhaSW9xVmFEZm1HcUdnX2hVV2VRZmZ5RnpVdHRGQzFZYnJyaVlVTThzY3lLdnZ4azdXSjJPTDR3SktVa1lEUWpVQzhJeHg4eldNd2ZCTGZBUzBJYUNhWi1URzJwVll0YjlHSVcxRzA4ampsZlZTNU9CRlREYnFoelZ0aVRqbHFYV1ZJUHprb0FXU2JnSXI1WXhsS3RSVnFHUV84LTZIT3M2STNFdkZVSk02SmhMSlY0ZlVIUlVESTBuVXNGelVIcXdOT3BaMks2ZVRaS3lQTFllR0FoMnc?oc=5",
-      "data": "28/12 21:29"
+      "titulo": "Fluminense fecha venda de Riquelme para o Bragantino - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQblYxd1B3OHJVaEFsY3d3Q1lweUxYenF2UGk2SkNQZE42SXJMbnctOUNDSUkzS0lwbk5vTFhpRmNvNWxNdlZCTDBaWTk2Zm5vemRLNEM4TDBaNU1UZTBTYVVyWlBpcjk2TVR4MmxrSTlmc2tTazAzUkgxY1lHVEpzRUpEd0ZQX0NwM09INi05S1dzQTZOYXdDLTZGS2JOU25PMlNKT2lubC1oRDF2YUhlOHZmUTA?oc=5",
+      "data": "30/12 14:28"
     },
     {
-      "titulo": "Fluminense acerta retorno de patrocinador após quatro anos; veja detalhes - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUUh4bUF0V21kTXRYYlh0eXJ1WUhRUXdOWlpxNFdlclRFTlI5V0xBdDA0ZDJKNVFyVFlZWEx6OFgwRGh6WnZBZkNIOEJ1b3h4eXRkZW5neHFnVXowc19RcWhuaGVnZ3BqTXVhSkloSkJET3U1RXF5LTVob1ptaDk5amI4bGViQlU0OFplWW1sRjhWWU9rNUxpa3hsemRQS1NlQVo0a05YN1JPN2RibmdVcUJMNA?oc=5",
-      "data": "28/12 22:05"
+      "titulo": "Torcida do Fluminense reage à venda de Riquelme: 'Vergonha' - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRm05cDB5M2dCaWdEQzh4V0pVN1hoQ181QjhQRTZCQWhKdnVPNE0xU3NtNUlDUDdKUWp1dzFiZTBkOXpsZ0NLLXlOWVJqa0o2NmlMazJoNXpuZFZ4RF9XSlVCQjg1WG1JREZOUWROVDdEblJ5TUNwQXV5THVkSnltbW9HbEl1YVNzazZxN1Y4N1ZwVTVISG5NZU5oOEdYa2JjMmc?oc=5",
+      "data": "30/12 18:24"
     },
     {
-      "titulo": "Fluminense acerta com novo patrocinador para a temporada de 2027 - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWHdsSTJDcXZPMjdncGtadGp0MWF6WGVveWg1bnZINVVBbS1pTGJOM1NVNzR1bkV3YzBWdUZEZWFkQnNkNzRod1RuMi1qX29EZzk1dWZYak5fa0NDV2tBT0lUUUVEOVBRR1MtZk8xTzd3ZjA4TERrbkg0bXhSZk5NOTdYb3Q4WlBhazFfdFE4eWRGLWd6ODdvRHktdXV1WFlIblFzcy1CS2RNNnN1NTVsZ2pHWjVfRzRRZXVZTGw4djAyZ19HQkktWkFvaTM3czhvYmQxa2x3V2lSbFI0OWxJNkx0aU5yOFpJWmc?oc=5",
-      "data": "29/12 00:23"
+      "titulo": "Fluminense acerta venda de joia para RB Bragantino por cifras que podem chegar a R$ 48 milhões - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcDB4QlN2bU9qYXhKQTUzSWJMWDRybElIQ09JWW9hOTlZTnJFWkhvb08yTGZ0cDN5aE1SYlloako4VG01azgxR3UwTTZiNFNUMG5sVXBIdDkzeHVVUVM2cFNneFVVczVZaHRYcHp0S2RQTW5tYmRZS005MTJnQmNETVBXQUdPdGhrYUpKd3hueUVsQ0h3aUZSdHhicXdwT2ZtRnFnNVRMeXh3RWtfM3Q2SVdlZG9jOGR3b3A0dkNfVFJ3WGV0d182LXdFZWlYQ1JZUkF1M3lyM2tNNDRtT2J5cGhBRlo2UnVZbENlZGl2ZXJ1dFVwLUowamlvRGYyUENiMDZHUVQwMEZ5NDRTdGtXdg?oc=5",
+      "data": "30/12 15:28"
     },
     {
-      "titulo": "Empresário afirma que Kevin Serna irá seguir no Fluminense em 2027 - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMXlzVmJnZEJfMmtyWTEybDNQQVVqb0RyR0VCV1NObG8wSXJ6MTJQQWpTdkFObVg0MHhqTUM0eWllQ0hmZUk1UnVfcXhLVUlveDZVeXF1dGxHb0JFRjdxRjFBQmdyV0padGpzQ1h2eU12X0RpTDhnNlNWai0wZ2ZsNWY4a0xIcXBkdGl4eUp6dE9MMUE1OVRpNzRkMFpRMGM3UHl0WmVaM2hkdEE0dXcxODhVR3lhTEUtS2pxd18xS2QwejRFMEltZNIBzgFBVV95cUxOYk54M0x0VVZLcFUyc09HYllLVjRFUlJSQ3pyUDFueVc3dDB0ZmNNYmZ2aG5qam5nak5WanNzdUp6Q3ZEdWVXN2ZXaExBRHFySWJhOHVDN3VORmpEOWxKN3FsRElVS25fS0tyMFZ6UW9oWERSMGl4VnNUd0RIal9RdVVWdUdEZnRaN1RMdVpEQzVFSU0wR2UtMHE2aU1ULTNJWkFBTi1EWmtCX0lqU2RBenp4QnVVRTFxWnEtNlFHTkF6SEhqQTlySldEcmNwUQ?oc=5",
-      "data": "30/12 16:21"
+      "titulo": "Clube uruguaio tem interesse na contratação de atacante do Fluminense - O Dia",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTVU2LVIwMkwxYnN0azQ4cl8tRW9fZ28taUpMRVRtYzVIX0daTW9TbXRRZjZLcVlnX0Q4YV9ZZzNHVGdoTm5XWmlIczB4YnVsZUx0T1dkUlljdUdkdEwzY09xZ1dBRmlGWkJITVdjNEp0Z3hlTVJERjAxRWFHR1lBbmRQZGFRLUVEVkF4aHV1Smlrb2E4b1pNZ2tWQXJwbTRwUnVISjRsSEdtLXh1S0oxTG96TUl6eDdmdkdET1BJTF9Qay1hOW9MVVdoLXPSAdIBQVVfeXFMUDVsR1JlYy1hRVNob0F2NDR3OW00V013aVlteC1xbFlJOTVBTEVYdTAybWlwQ0hHemhFd0E3bkNSSERRRTdoZDBGOU53UGpMRjBPYUhraWU0bDNHcS1nU2otUVp4aFNZTHJuY1AzeHl0eWZjWC1TbUp6U0lBTmlSdWNZXy1zNlNaQTRrT2xvbWROWXBQcDZqNmxhNEs5MWJscVRfTG5ad1E1YVNORlNrSzd3bmdFOHVxRE16bTBwYzdZUEl2VlduWXJTcGVSN0Zqdlh3?oc=5",
+      "data": "29/12 14:27"
     },
     {
-      "titulo": "Empresário de Kevin Serna se pronuncia sobre futuro do atacante no Fluminense - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNGo5NkQ1blVnWlBtS3BIWElfM3RPSmpXUmVFWmZMamhzay1FZ3hFR0V0NW5QeGIzTEpzeFBtckxqS3lDakt3MVhEMTVZTklmR2RtdEJ0QUJRZ2JEWmpuRG5jZFdNX3JfRjhaZ2h0Z1Q3b2xDUHRWU3BOYVpJbDRSbVBDOGNycXVGZ0ZtbHJUZ1EtTURIRkJ2SmdxV2RYSkxpVnFQV2pGeVJDazhIa3RCaGJTUndVNUlKaEVHcHhtWk9BcWg4d1JtTzBZSW5icWZWaDhlV0RXSTJDN2RRYjAwY1cxWFNzXzVpSlZPV2pFN0ZxSklFd2VDV2M5ZzI?oc=5",
-      "data": "30/12 00:31"
+      "titulo": "Presidente do Nacional revela interesse em atacante do Fluminense - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU1JsT3g5em9FazhvYTdjMEFqWGFoNVpZTzZqYU03YWVHUVB3aHJWa1dvMWZQaXlvNXBCaDdtWlM4c2xYb0xhLWplcE1Bc0VOd21hdHJlVjNBY3pyTEVqY0JCclpHd1UyRlU4TnVQMGxKRWpxeU5UeXlvckdtaVlSSkFObGRScnZ5Q1hhWlBkOFJZcHVxMEF2dnl6X05VYU5pVklnYU5Eejh4UQ?oc=5",
+      "data": "30/12 10:00"
     }
   ],
   "avisos": [
