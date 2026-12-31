@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "30/12/2026 19:38",
+  "atualizado_em": "31/12/2026 00:22",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,38 +1152,48 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 36.1,
-      "temp_min": 26.1,
+      "temp_max": 37.6,
+      "temp_min": 26.5,
       "chance_chuva": 0,
       "condicao": "Céu limpo"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 36.9,
-      "temp_min": 25.6,
+      "temp_max": 37.3,
+      "temp_min": 25.8,
       "chance_chuva": 0,
       "condicao": "Céu limpo"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 28.4,
-      "temp_min": 19.5,
-      "chance_chuva": 0,
-      "condicao": "Garoa fraca"
+      "temp_max": 29.2,
+      "temp_min": 19.8,
+      "chance_chuva": 8,
+      "condicao": "Céu limpo"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 29.8,
-      "temp_min": 19.1,
-      "chance_chuva": 0,
+      "temp_max": 31.3,
+      "temp_min": 19.5,
+      "chance_chuva": 18,
       "condicao": "Poucas nuvens"
     }
   ],
   "noticias": [
     {
-      "titulo": "Fluminense fecha venda de Riquelme para o Bragantino - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQblYxd1B3OHJVaEFsY3d3Q1lweUxYenF2UGk2SkNQZE42SXJMbnctOUNDSUkzS0lwbk5vTFhpRmNvNWxNdlZCTDBaWTk2Zm5vemRLNEM4TDBaNU1UZTBTYVVyWlBpcjk2TVR4MmxrSTlmc2tTazAzUkgxY1lHVEpzRUpEd0ZQX0NwM09INi05S1dzQTZOYXdDLTZGS2JOU25PMlNKT2lubC1oRDF2YUhlOHZmUTA?oc=5",
-      "data": "30/12 14:28"
+      "titulo": "Atacante do Fluminense é sondado por clubes dos Estados Unidos - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX19VN2YyYThfb1hrWjcxcWRXSzMtRHRhVVdJOTVYWmpvTlF4d3FseE9JUkJnSzdKRGJ5c1B6NUJ1c3FaNndhSXdfdTZRYkhwbzdSblJXSk40SVljbWI4MEpZVFdpTENFRHFKbnk4bnBNNzhnQVZHanQxdWhPd205S0JiVFNiYkdwdi03MU1wYlMyOU0?oc=5",
+      "data": "31/12 00:29"
+    },
+    {
+      "titulo": "Direitos de transmissão rendem R$ 3 bilhões à FFU, bloco do Fluminense - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRWhNS3NaZTJTenh2QThxVEUyZFVHNk54SnowMmd2a29vS05hajIzUXA4MDFRWURLS2NmOHptbm5mTDJ1Qm5kMFZXUWo4eGR6Y0tKLVRKUVViOElCU0QtNkJldW9yN2YxNFlYM1dKZHlPMFVBWHRlZncxUnlsd1Z1QzVpZkxTWHlpSjln?oc=5",
+      "data": "31/12 00:02"
+    },
+    {
+      "titulo": "Zagueiro mira título pelo Fluminense e elege clássico favorito do Tricolor - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdmVNRkJ2WXlHdENzSERYWE1JTklHSlZnMGVsbWZoWjVrZXRXZ05aOGFXNmlCR1JNNk14eXZzay1xbDIzTTVUNHdsRDJCalU0TkU1VmlsWTQyLVlXeEtOd3JYdnRydVJ3NmlQaTczWmIxZkxYclhabTA5MkFsdDltOS1NNFU1dVhVbEhNQ0JSaDc2ZWN1ME9aSzZ0X09QSVRCU213?oc=5",
+      "data": "30/12 22:35"
     },
     {
       "titulo": "Torcida do Fluminense reage à venda de Riquelme: 'Vergonha' - LANCE!",
@@ -1191,19 +1201,9 @@
       "data": "30/12 18:24"
     },
     {
-      "titulo": "Fluminense acerta venda de joia para RB Bragantino por cifras que podem chegar a R$ 48 milhões - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcDB4QlN2bU9qYXhKQTUzSWJMWDRybElIQ09JWW9hOTlZTnJFWkhvb08yTGZ0cDN5aE1SYlloako4VG01azgxR3UwTTZiNFNUMG5sVXBIdDkzeHVVUVM2cFNneFVVczVZaHRYcHp0S2RQTW5tYmRZS005MTJnQmNETVBXQUdPdGhrYUpKd3hueUVsQ0h3aUZSdHhicXdwT2ZtRnFnNVRMeXh3RWtfM3Q2SVdlZG9jOGR3b3A0dkNfVFJ3WGV0d182LXdFZWlYQ1JZUkF1M3lyM2tNNDRtT2J5cGhBRlo2UnVZbENlZGl2ZXJ1dFVwLUowamlvRGYyUENiMDZHUVQwMEZ5NDRTdGtXdg?oc=5",
-      "data": "30/12 15:28"
-    },
-    {
-      "titulo": "Clube uruguaio tem interesse na contratação de atacante do Fluminense - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTVU2LVIwMkwxYnN0azQ4cl8tRW9fZ28taUpMRVRtYzVIX0daTW9TbXRRZjZLcVlnX0Q4YV9ZZzNHVGdoTm5XWmlIczB4YnVsZUx0T1dkUlljdUdkdEwzY09xZ1dBRmlGWkJITVdjNEp0Z3hlTVJERjAxRWFHR1lBbmRQZGFRLUVEVkF4aHV1Smlrb2E4b1pNZ2tWQXJwbTRwUnVISjRsSEdtLXh1S0oxTG96TUl6eDdmdkdET1BJTF9Qay1hOW9MVVdoLXPSAdIBQVVfeXFMUDVsR1JlYy1hRVNob0F2NDR3OW00V013aVlteC1xbFlJOTVBTEVYdTAybWlwQ0hHemhFd0E3bkNSSERRRTdoZDBGOU53UGpMRjBPYUhraWU0bDNHcS1nU2otUVp4aFNZTHJuY1AzeHl0eWZjWC1TbUp6U0lBTmlSdWNZXy1zNlNaQTRrT2xvbWROWXBQcDZqNmxhNEs5MWJscVRfTG5ad1E1YVNORlNrSzd3bmdFOHVxRE16bTBwYzdZUEl2VlduWXJTcGVSN0Zqdlh3?oc=5",
-      "data": "29/12 14:27"
-    },
-    {
-      "titulo": "Presidente do Nacional revela interesse em atacante do Fluminense - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU1JsT3g5em9FazhvYTdjMEFqWGFoNVpZTzZqYU03YWVHUVB3aHJWa1dvMWZQaXlvNXBCaDdtWlM4c2xYb0xhLWplcE1Bc0VOd21hdHJlVjNBY3pyTEVqY0JCclpHd1UyRlU4TnVQMGxKRWpxeU5UeXlvckdtaVlSSkFObGRScnZ5Q1hhWlBkOFJZcHVxMEF2dnl6X05VYU5pVklnYU5Eejh4UQ?oc=5",
-      "data": "30/12 10:00"
+      "titulo": "Atacante deve seguir no Fluminense; veja números do colombiano - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNlN6QkFnZmxMdkN1dy1sdjVpQ1lKMlVMUExYSk5ad2NRRTRDMC1Na1dwUmg0TTRLallxV1ctRGRpeWhCSDRVcGk5aWJrRWdiS0NDc2V4RFRyNWUxVHFTdnpCWUFEZXd0enl6Y05ta1NDUGlGaTc5TmdzOFRYczNzT1JvX3RzZnVESHpjY05zT09idw?oc=5",
+      "data": "30/12 21:18"
     }
   ],
   "avisos": [
