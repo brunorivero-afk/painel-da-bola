@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "31/12/2026 00:22",
+  "atualizado_em": "31/12/2026 08:52",
   "jogos": [
     {
       "sport": "futebol",
@@ -1153,57 +1153,57 @@
     {
       "cidade": "Rio de Janeiro",
       "temp_max": 37.6,
-      "temp_min": 26.5,
+      "temp_min": 26.6,
       "chance_chuva": 0,
       "condicao": "Céu limpo"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 37.3,
-      "temp_min": 25.8,
+      "temp_max": 37.1,
+      "temp_min": 25.9,
       "chance_chuva": 0,
       "condicao": "Céu limpo"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 29.2,
+      "temp_max": 29.3,
       "temp_min": 19.8,
-      "chance_chuva": 8,
+      "chance_chuva": 0,
       "condicao": "Céu limpo"
     },
     {
       "cidade": "Teresópolis",
       "temp_max": 31.3,
-      "temp_min": 19.5,
-      "chance_chuva": 18,
+      "temp_min": 19.1,
+      "chance_chuva": 2,
       "condicao": "Poucas nuvens"
     }
   ],
   "noticias": [
     {
-      "titulo": "Atacante do Fluminense é sondado por clubes dos Estados Unidos - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX19VN2YyYThfb1hrWjcxcWRXSzMtRHRhVVdJOTVYWmpvTlF4d3FseE9JUkJnSzdKRGJ5c1B6NUJ1c3FaNndhSXdfdTZRYkhwbzdSblJXSk40SVljbWI4MEpZVFdpTENFRHFKbnk4bnBNNzhnQVZHanQxdWhPd205S0JiVFNiYkdwdi03MU1wYlMyOU0?oc=5",
-      "data": "31/12 00:29"
+      "titulo": "Yeferson Soteldo, do Fluminense, no Grêmio? Veja o que apuramos - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWjdJSFJpR0dLaWNVWlZMSllmVXBMcVZFLUFTd1M5b1hlTUZUa1ZJRktsRWhZVTBuamhpTTZGNGlnSWJqZTZTbmNnMHVWT0lxUWEwMlQ2SjZBbGo2WTRxN1JsaE41eWFmZjc0cWltWlQxRmpmR2gzZzIxX1lZWDhGeFVSdEZWNFNMMW9rZGhubzQ0OWJkdFByeXFPcjdxUEw4WjIxbkE2WUQ0dlhXZHJiM3k1M0xVNlVyRlBRY1hsVUduUV85UXFKUnQ2bmdUMUJ2NzZDaVEwSmlCWVkyQzA2eG1EdEpzcl9ROS02LWl2d1pPVHBZUXU0?oc=5",
+      "data": "31/12 10:15"
     },
     {
-      "titulo": "Direitos de transmissão rendem R$ 3 bilhões à FFU, bloco do Fluminense - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRWhNS3NaZTJTenh2QThxVEUyZFVHNk54SnowMmd2a29vS05hajIzUXA4MDFRWURLS2NmOHptbm5mTDJ1Qm5kMFZXUWo4eGR6Y0tKLVRKUVViOElCU0QtNkJldW9yN2YxNFlYM1dKZHlPMFVBWHRlZncxUnlsd1Z1QzVpZkxTWHlpSjln?oc=5",
-      "data": "31/12 00:02"
+      "titulo": "Fluminense reencontra Fast Clube cinco anos após duelo na Copinha - O Fluminense",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU2E3eG1QY3VrT3NvSlN6elZTVDUxRmRDd1N1VmE4eW1qUWo2dTllMmE3NEQtZk9vUVFBOUVmVFlNMGcxdW1SNklpZlRZWFFDNzVkYWxBOFdoaFh4SGRGZF9sTkVzQUF0d2RHNmJVX0l1am84Z1NpckxvelQwclVaZzRWVU0?oc=5",
+      "data": "30/12 10:07"
     },
     {
-      "titulo": "Zagueiro mira título pelo Fluminense e elege clássico favorito do Tricolor - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdmVNRkJ2WXlHdENzSERYWE1JTklHSlZnMGVsbWZoWjVrZXRXZ05aOGFXNmlCR1JNNk14eXZzay1xbDIzTTVUNHdsRDJCalU0TkU1VmlsWTQyLVlXeEtOd3JYdnRydVJ3NmlQaTczWmIxZkxYclhabTA5MkFsdDltOS1NNFU1dVhVbEhNQ0JSaDc2ZWN1ME9aSzZ0X09QSVRCU213?oc=5",
-      "data": "30/12 22:35"
-    },
-    {
-      "titulo": "Torcida do Fluminense reage à venda de Riquelme: 'Vergonha' - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRm05cDB5M2dCaWdEQzh4V0pVN1hoQ181QjhQRTZCQWhKdnVPNE0xU3NtNUlDUDdKUWp1dzFiZTBkOXpsZ0NLLXlOWVJqa0o2NmlMazJoNXpuZFZ4RF9XSlVCQjg1WG1JREZOUWROVDdEblJ5TUNwQXV5THVkSnltbW9HbEl1YVNzazZxN1Y4N1ZwVTVISG5NZU5oOEdYa2JjMmc?oc=5",
-      "data": "30/12 18:24"
+      "titulo": "Veja quanto o Fluminense receberá pela venda de Riquelme ao Bragantino - ge",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZWp3d1NIYnlrMFFJeURKMXhrSnVjQ0JCSU9HYzVqNjRGNzFpbFhVRkJlTEl5b1lGa3UxMnJLbXF1YWo0OEQ3S3ZHSWN5YjA4VHUwbjFPMFFoSi02bE1lTk9LLVYzWmdWVnNlZHp1clVQd1NyVk4zVDRESHh0ZVE3SXl5eUp2ZGFBMjZ2ZDBZSzd1NG5LYUV5Z0VYRld3S0FQeldYenhaaWJxbXl2MDh2VUN5Vzl0QW5QcWtPX2tCbWp6bHlneWEzeGE2RS0zSy1nTlBJZEZ0N1nSAecBQVVfeXFMT1o4NDB5dVpKbDBMX3lvN2ZMR1dqUGdJUkdYRm9aZnhpcVR2Z3FNOUxMN0J5UVFTd1ZiR2xEbG8tZy1ZRlpReGRyR3ZYTXlId2h1RDdUUGhlMHRTdWFHdlpTbnRwVXJmRlpwLWRMQTRETVNEd0dQRUdKSlgtZXJra2w1eU1EZ2t6OWxXUG1fMEVqcGMtZzZvUEJLc0V4dzZkb3Z1Si01amllNV9oYlppZzhBNVJTaFFSQWlIMG5teklaa3BBMW43OVhJZXVsN0ZFYXNlQ05oNVNvbGk0VFZsTk1CRHRsbl80?oc=5",
+      "data": "31/12 07:00"
     },
     {
       "titulo": "Atacante deve seguir no Fluminense; veja números do colombiano - NETFLU",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNlN6QkFnZmxMdkN1dy1sdjVpQ1lKMlVMUExYSk5ad2NRRTRDMC1Na1dwUmg0TTRLallxV1ctRGRpeWhCSDRVcGk5aWJrRWdiS0NDc2V4RFRyNWUxVHFTdnpCWUFEZXd0enl6Y05ta1NDUGlGaTc5TmdzOFRYczNzT1JvX3RzZnVESHpjY05zT09idw?oc=5",
       "data": "30/12 21:18"
+    },
+    {
+      "titulo": "Empresário afirma que Kevin Serna irá seguir no Fluminense em 2027 - O Dia",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMXlzVmJnZEJfMmtyWTEybDNQQVVqb0RyR0VCV1NObG8wSXJ6MTJQQWpTdkFObVg0MHhqTUM0eWllQ0hmZUk1UnVfcXhLVUlveDZVeXF1dGxHb0JFRjdxRjFBQmdyV0padGpzQ1h2eU12X0RpTDhnNlNWai0wZ2ZsNWY4a0xIcXBkdGl4eUp6dE9MMUE1OVRpNzRkMFpRMGM3UHl0WmVaM2hkdEE0dXcxODhVR3lhTEUtS2pxd18xS2QwejRFMEltZNIBzgFBVV95cUxOYk54M0x0VVZLcFUyc09HYllLVjRFUlJSQ3pyUDFueVc3dDB0ZmNNYmZ2aG5qam5nak5WanNzdUp6Q3ZEdWVXN2ZXaExBRHFySWJhOHVDN3VORmpEOWxKN3FsRElVS25fS0tyMFZ6UW9oWERSMGl4VnNUd0RIal9RdVVWdUdEZnRaN1RMdVpEQzVFSU0wR2UtMHE2aU1ULTNJWkFBTi1EWmtCX0lqU2RBenp4QnVVRTFxWnEtNlFHTkF6SEhqQTlySldEcmNwUQ?oc=5",
+      "data": "30/12 16:21"
     }
   ],
   "avisos": [
