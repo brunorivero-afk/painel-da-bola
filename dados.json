@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "31/12/2026 08:52",
+  "atualizado_em": "31/12/2026 16:27",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,58 +1152,58 @@
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 37.6,
-      "temp_min": 26.6,
+      "temp_max": 37.9,
+      "temp_min": 26.5,
       "chance_chuva": 0,
-      "condicao": "Céu limpo"
+      "condicao": "Poucas nuvens"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 37.1,
-      "temp_min": 25.9,
+      "temp_max": 37.3,
+      "temp_min": 25.7,
       "chance_chuva": 0,
       "condicao": "Céu limpo"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 29.3,
-      "temp_min": 19.8,
+      "temp_max": 29.2,
+      "temp_min": 19.9,
       "chance_chuva": 0,
       "condicao": "Céu limpo"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 31.3,
-      "temp_min": 19.1,
-      "chance_chuva": 2,
+      "temp_max": 31.2,
+      "temp_min": 18.9,
+      "chance_chuva": 0,
       "condicao": "Poucas nuvens"
     }
   ],
   "noticias": [
     {
-      "titulo": "Yeferson Soteldo, do Fluminense, no Grêmio? Veja o que apuramos - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWjdJSFJpR0dLaWNVWlZMSllmVXBMcVZFLUFTd1M5b1hlTUZUa1ZJRktsRWhZVTBuamhpTTZGNGlnSWJqZTZTbmNnMHVWT0lxUWEwMlQ2SjZBbGo2WTRxN1JsaE41eWFmZjc0cWltWlQxRmpmR2gzZzIxX1lZWDhGeFVSdEZWNFNMMW9rZGhubzQ0OWJkdFByeXFPcjdxUEw4WjIxbkE2WUQ0dlhXZHJiM3k1M0xVNlVyRlBRY1hsVUduUV85UXFKUnQ2bmdUMUJ2NzZDaVEwSmlCWVkyQzA2eG1EdEpzcl9ROS02LWl2d1pPVHBZUXU0?oc=5",
-      "data": "31/12 10:15"
+      "titulo": "Coritiba tem proposta recusada por Igor Rabello, do Fluminense - ge",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbG16YUJUY09fN2FrWnAwQ25CYklRTlA5TG41Q3hNVEFBSFE0bUxjUmFfTExmdVN4OHJVTFU5cldhTzRZLTQ1czRBeTZCOGtFVVdCQXc1bXl5dS1Pa090UXJ2bDE4QVBic0FmbDZWc003aTV6WlBHSVQzcnR0TGU2bjdybWMtYnNLQnZKMU5DaXVQXzNIZjI4LV9ZR1lPdW10Skg2bnN1TUVRMUZBRWpYRnBJbFpnTTFPVlHSAcgBQVVfeXFMTzIxenM2Yjhvb3M1SUI4eU4zZ0FlRmZQdlNqQlQ4aldSRlNiSFZHR09YdXBWZGlqRmNPNVg4cDczamxiUFg5SWZXRDJNZGpyX3NBTEZBeWZfN1dzeEVxOXF3MEM3VWRIbkhuYkF6YkM4MGpTeDNPTDNmdXJEb3NqcHhWM2Qydm9fNGpBWGJLTFl1bENRX2I2MmxoS0doQ0lraTdEN20weXlRMm94VmNkTmxsNmpReldCcVRzc1ZocFYxbktRMmhkTXc?oc=5",
+      "data": "31/12 18:45"
     },
     {
-      "titulo": "Fluminense reencontra Fast Clube cinco anos após duelo na Copinha - O Fluminense",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU2E3eG1QY3VrT3NvSlN6elZTVDUxRmRDd1N1VmE4eW1qUWo2dTllMmE3NEQtZk9vUVFBOUVmVFlNMGcxdW1SNklpZlRZWFFDNzVkYWxBOFdoaFh4SGRGZF9sTkVzQUF0d2RHNmJVX0l1am84Z1NpckxvelQwclVaZzRWVU0?oc=5",
-      "data": "30/12 10:07"
+      "titulo": "Zagueiro do Fluminense rejeita proposta de clube da Série A - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEJEeGs0NTF4T2VMS1h5ODJoMWdFNHZZYzFuX2hqZTNTU0NUaFhLbkpBRDR6c0hXUFFtMWJURWtPRmVGOVAyZmRrclI2UGJNY3ktTkJhR3hyQ0RXUUN3Mk1Xd3lfaUhMSFRhakRlSWZHVng2S2hWTm1qRFhHYWVUNkxBWmZvOFRBY3VkVTdFb1daMU1MU3NGc2ZWSmZFdjBNNVE?oc=5",
+      "data": "31/12 17:32"
     },
     {
-      "titulo": "Veja quanto o Fluminense receberá pela venda de Riquelme ao Bragantino - ge",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZWp3d1NIYnlrMFFJeURKMXhrSnVjQ0JCSU9HYzVqNjRGNzFpbFhVRkJlTEl5b1lGa3UxMnJLbXF1YWo0OEQ3S3ZHSWN5YjA4VHUwbjFPMFFoSi02bE1lTk9LLVYzWmdWVnNlZHp1clVQd1NyVk4zVDRESHh0ZVE3SXl5eUp2ZGFBMjZ2ZDBZSzd1NG5LYUV5Z0VYRld3S0FQeldYenhaaWJxbXl2MDh2VUN5Vzl0QW5QcWtPX2tCbWp6bHlneWEzeGE2RS0zSy1nTlBJZEZ0N1nSAecBQVVfeXFMT1o4NDB5dVpKbDBMX3lvN2ZMR1dqUGdJUkdYRm9aZnhpcVR2Z3FNOUxMN0J5UVFTd1ZiR2xEbG8tZy1ZRlpReGRyR3ZYTXlId2h1RDdUUGhlMHRTdWFHdlpTbnRwVXJmRlpwLWRMQTRETVNEd0dQRUdKSlgtZXJra2w1eU1EZ2t6OWxXUG1fMEVqcGMtZzZvUEJLc0V4dzZkb3Z1Si01amllNV9oYlppZzhBNVJTaFFSQWlIMG5teklaa3BBMW43OVhJZXVsN0ZFYXNlQ05oNVNvbGk0VFZsTk1CRHRsbl80?oc=5",
-      "data": "31/12 07:00"
-    },
-    {
-      "titulo": "Atacante deve seguir no Fluminense; veja números do colombiano - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNlN6QkFnZmxMdkN1dy1sdjVpQ1lKMlVMUExYSk5ad2NRRTRDMC1Na1dwUmg0TTRLallxV1ctRGRpeWhCSDRVcGk5aWJrRWdiS0NDc2V4RFRyNWUxVHFTdnpCWUFEZXd0enl6Y05ta1NDUGlGaTc5TmdzOFRYczNzT1JvX3RzZnVESHpjY05zT09idw?oc=5",
-      "data": "30/12 21:18"
+      "titulo": "Coritiba encaminha chegada de zagueiro revelação da base do Fluminense - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlVLTGhaSjRDd3prU3dCZXFJd0oyWnNvUTFVYXBQdkMtUXQ1SG1maVlTb1l0SWVjQURPejRUTkk4dll1aUZ5T19pTTZxYkNmN0xKMnhFRzZ2blhNbDMyQlRCNWlSZU5vVVo4ZDByb0Vydl9tNk9SR2pjRzMxS1RrY3pVYVl1YmdCdHpJcl94bWhKeGVZckVQM0thV1d0QWpRZV9sOHMzNUZqdW5UR2JCcE5n0gG3AUFVX3lxTFB1QTRzNlJvUkNMWWhhU3pvc0g1aEpDZlh4b004UGdjSWpRLVZfMm50SDZ4SnBQdWVnQVFNWEI1SHQ1TDhpdWJTTndOWTVYT0VIdUpVT09DcmFfOFdfUk95aDRNYzhpVGE4ajQ2TFVUNE5sQi1tQk5DWXBSWmk0U3lBVDNHVXFKZ1F1TkQ3eHFWNHpaOUo0WTFNTGxxek0xRXFtLW9fR21VUm5YUThoVjNfNXZsOGxWdw?oc=5",
+      "data": "31/12 15:54"
     },
     {
       "titulo": "Empresário afirma que Kevin Serna irá seguir no Fluminense em 2027 - O Dia",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMXlzVmJnZEJfMmtyWTEybDNQQVVqb0RyR0VCV1NObG8wSXJ6MTJQQWpTdkFObVg0MHhqTUM0eWllQ0hmZUk1UnVfcXhLVUlveDZVeXF1dGxHb0JFRjdxRjFBQmdyV0padGpzQ1h2eU12X0RpTDhnNlNWai0wZ2ZsNWY4a0xIcXBkdGl4eUp6dE9MMUE1OVRpNzRkMFpRMGM3UHl0WmVaM2hkdEE0dXcxODhVR3lhTEUtS2pxd18xS2QwejRFMEltZNIBzgFBVV95cUxOYk54M0x0VVZLcFUyc09HYllLVjRFUlJSQ3pyUDFueVc3dDB0ZmNNYmZ2aG5qam5nak5WanNzdUp6Q3ZEdWVXN2ZXaExBRHFySWJhOHVDN3VORmpEOWxKN3FsRElVS25fS0tyMFZ6UW9oWERSMGl4VnNUd0RIal9RdVVWdUdEZnRaN1RMdVpEQzVFSU0wR2UtMHE2aU1ULTNJWkFBTi1EWmtCX0lqU2RBenp4QnVVRTFxWnEtNlFHTkF6SEhqQTlySldEcmNwUQ?oc=5",
       "data": "30/12 16:21"
+    },
+    {
+      "titulo": "E o Coritiba? Clube uruguaio consulta Joaquín Lavega e muda planos do Fluminense - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQLVJVSTdCaktMc0ZkMWZYcHcxelg4MXR5N3RDeUVXN0xQYS0xQWMydFFaWWdoT1RIUFZ3ZjBpcnZzTzNjRmdWMzNIRVd2ZUxQdkZUdkpsYm0xYWtSb0lGRFAzTzhJcHZEYlkzM1hRa2Rzaml5bVVrRUpBX0F2NjZ5dW90eE1sMHhnd04xOFdPNjlwSGtmdGdhekY4THVZREVpWjEyVExOVE9MSDBnc25MQzZCaEZva2VDQW5EQnNkTGhmZE15X3kwUmJjOXpmTlZJcjBOR1gtV05RMk9pbURCcjFIU2h2NnVwbEMzY3hKZUpTTVZvSTFyR2t6OA?oc=5",
+      "data": "30/12 22:05"
     }
   ],
   "avisos": [
