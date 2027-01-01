@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "31/12/2026 22:08",
+  "atualizado_em": "01/01/2027 06:13",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,49 +1152,34 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 37.9,
-      "temp_min": 26.5,
-      "chance_chuva": 0,
-      "condicao": "Céu limpo"
+      "temp_max": 32.2,
+      "temp_min": 26.0,
+      "chance_chuva": 33,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 37.3,
-      "temp_min": 25.7,
-      "chance_chuva": 0,
-      "condicao": "Céu limpo"
+      "temp_max": 32.7,
+      "temp_min": 25.3,
+      "chance_chuva": 25,
+      "condicao": "Nublado"
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 29.4,
-      "temp_min": 19.9,
-      "chance_chuva": 0,
-      "condicao": "Céu limpo"
+      "temp_max": 30.2,
+      "temp_min": 20.5,
+      "chance_chuva": 96,
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 31.2,
-      "temp_min": 18.9,
-      "chance_chuva": 0,
-      "condicao": "Poucas nuvens"
+      "temp_max": 29.4,
+      "temp_min": 20.3,
+      "chance_chuva": 99,
+      "condicao": "Trovoada"
     }
   ],
   "noticias": [
-    {
-      "titulo": "Zagueiro do Fluminense rejeita proposta de clube da Série A - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEJEeGs0NTF4T2VMS1h5ODJoMWdFNHZZYzFuX2hqZTNTU0NUaFhLbkpBRDR6c0hXUFFtMWJURWtPRmVGOVAyZmRrclI2UGJNY3ktTkJhR3hyQ0RXUUN3Mk1Xd3lfaUhMSFRhakRlSWZHVng2S2hWTm1qRFhHYWVUNkxBWmZvOFRBY3VkVTdFb1daMU1MU3NGc2ZWSmZFdjBNNVE?oc=5",
-      "data": "31/12 17:32"
-    },
-    {
-      "titulo": "Igor Rabello recusa proposta de clube da Série A e quer seguir no Fluminense em 2027 - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRUYxal96X01abmtSdnhVZFJBVFVKRnp3U0tRejJtdmU1TjRIYVBwN0RkZUo2STU1OVp2V043dmpFRkU1U25FOWU4TThKYnBpdmU0aXZ3a0ZVRXQ3RlhNaG1LdFIwZkRNSHVhb1JWSDc1MWhMNlE5MTREMnhGcTFHWUczQnR3dklqeTBRYzQ0Wl9NaFJDdHFkaFEzRV9mTV9Qam1HOGYzdUJOUVUwUU91Zw?oc=5",
-      "data": "31/12 17:42"
-    },
-    {
-      "titulo": "Proposta de outro clube coloca futuro de Igor Rabello no Fluminense em pauta - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZzUwanBCUzlaSXRCMlZTZ2Myd3VJaVlTZTQwc0dvem9KWG9SNXlMOTZiM2RPbmlMUERqbHpBeC1ZdzkxaGh0cm9zcy0tZjdEWGZsd2RrV2dnR1ZSemw1emFqUURBdjB6bUw1S3VmNXFRQmFlclZyeUozVjZiWXVHbGxHSDRqd3dhaXAwS2NPQXFUUjJpUWtUaTM1WjFlWnJEYTBDZW43b2d6VWJscV9PMHdSbkhIWEVPRC1WRU43WExaSkc2eHFYb1pHVFgtM2N6eEhybDNoejRyUEI1ZE9jQXVSNUJqbHdlV2MxWEl5VzVWbEpYRkI0WnM2OA?oc=5",
-      "data": "31/12 22:20"
-    },
     {
       "titulo": "Ganso se despede e lamenta saída do Fluminense: \"Nem tudo depende da nossa vontade\" - ge",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUVZ5Vm1vNlVsVjNhalRqbFdIM2xMV3ZDZndUdWp2WXZCV3hiMGFMZ21uTjRkZDJQUUN5QjZWczJsYkMya1d6bkMtMzRRRTl4OXpoNmNfZG9CRkxoZVhOUEpCcnJValZaQTRzczl5cFhkUTZxUjM2OW9LejB0X1BUaXdmYTBIVnV3N2dCR2hJMGFmQV9qVzlLREdxczB5T3NCdjg1Ry1tT1o1czZnUHVUakplSXlVVnBpRW9PaEprZFROdUF4NVJkQVcyWnlzeVVBTWJNSlVjR1Z0LWhoZlRUcjFn0gHwAUFVX3lxTFBQSUF3dFJEQmRaYnlLUHZkSDlZbWR5YWtfd0pMUUkwYzJ4cHpiU2tadzVHM2I1a2VOTnBYemN4Q0pRSHZXNURlZmhHVEJzQ01iUldHQ2lTTkdiVTBpbkNRR2ZWUUFvYm56enpCQnB6R0pDbURYUUYwdHZ0Q1c4blROaVhVUHdFS0VIZGpPUjJySUdUQ0dZQ0Z0UXh3RS1nM3pvd0VLdXNzQXpjaDlINmVfcWJ5MFJXYVB4UUJPUTZNUkhRXzVYcWZibk5PN3pxeEtRRUU4aW12YnY5cnpSMVJKSUcxS3dmYks0TktiNXd3Tw?oc=5",
@@ -1204,6 +1189,21 @@ window.PAINEL_DATA = {
       "titulo": "Ganso lamenta saída do Fluminense no dia da sua despedida: ‘Nem tudo depende da nossa vontade’ - Terra",
       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMS1RMXcyN2lSQjhwU0RIUEtRbFFxTVBFaWZrYUZQeFV0RTdPVnFKVll5aEUybFkwQS1iZ0VfT3dyTVNobVJ3THdrLWtQTEhtNm5ybTRrOUNiUnhVSGxWX2NPVFA1LVZRSDVpd3pmQjg0SGZUWDJHcWl4X1p4M0pOM1gzRlFrSzZYcjI4WmVLRGo2a3J5RUQ0Q3E5WjBhTzNNLXNyN1kzalhUaDRxbWlQbXA3WEV1NTJ0SVg1OUxwdDhNNVpfVWRkRVQ2YWk3N3EwRThFWGpib1hCdS00UkloYVFSbzFaUlpZNDUwc0hGbFN1aDN2eEpkeDJCTm1vSUF5eE9sYkdkSDJ0MTg?oc=5",
       "data": "31/12 22:58"
+    },
+    {
+      "titulo": "Ganso se despede do Fluminense: 'Ninguém pode apagar' - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYWRKenVsT3g0eS1Tdm9KbTR0TUVKSFYwdHg4Yk1VMkNNOTMtZ2V6RjhMdkZXXzVyY1E0bGhSOTVkSTJfWFBVQnlGU0J0aHR2dVpKOTk2cWd1azVZajYwV0JOVDdIWnRkYU1HaDEzZnlXZlgwSzB0RGY3c256WHAyWmg1Uy1UWkZzVU9pTU5FT2NxRzczTlE?oc=5",
+      "data": "31/12 20:00"
+    },
+    {
+      "titulo": "Igor Rabello recusa proposta de clube da Série A e quer seguir no Fluminense em 2027 - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRUYxal96X01abmtSdnhVZFJBVFVKRnp3U0tRejJtdmU1TjRIYVBwN0RkZUo2STU1OVp2V043dmpFRkU1U25FOWU4TThKYnBpdmU0aXZ3a0ZVRXQ3RlhNaG1LdFIwZkRNSHVhb1JWSDc1MWhMNlE5MTREMnhGcTFHWUczQnR3dklqeTBRYzQ0Wl9NaFJDdHFkaFEzRV9mTV9Qam1HOGYzdUJOUVUwUU91Zw?oc=5",
+      "data": "31/12 17:42"
+    },
+    {
+      "titulo": "Coritiba tem proposta recusada por Igor Rabello, do Fluminense - ge",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbG16YUJUY09fN2FrWnAwQ25CYklRTlA5TG41Q3hNVEFBSFE0bUxjUmFfTExmdVN4OHJVTFU5cldhTzRZLTQ1czRBeTZCOGtFVVdCQXc1bXl5dS1Pa090UXJ2bDE4QVBic0FmbDZWc003aTV6WlBHSVQzcnR0TGU2bjdybWMtYnNLQnZKMU5DaXVQXzNIZjI4LV9ZR1lPdW10Skg2bnN1TUVRMUZBRWpYRnBJbFpnTTFPVlHSAcgBQVVfeXFMTzIxenM2Yjhvb3M1SUI4eU4zZ0FlRmZQdlNqQlQ4aldSRlNiSFZHR09YdXBWZGlqRmNPNVg4cDczamxiUFg5SWZXRDJNZGpyX3NBTEZBeWZfN1dzeEVxOXF3MEM3VWRIbkhuYkF6YkM4MGpTeDNPTDNmdXJEb3NqcHhWM2Qydm9fNGpBWGJLTFl1bENRX2I2MmxoS0doQ0lraTdEN20weXlRMm94VmNkTmxsNmpReldCcVRzc1ZocFYxbktRMmhkTXc?oc=5",
+      "data": "31/12 18:45"
     }
   ],
   "avisos": [
