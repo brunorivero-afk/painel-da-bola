@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "01/01/2027 14:54",
+  "atualizado_em": "01/01/2027 20:11",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,14 +1152,14 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 32.5,
-      "temp_min": 26.2,
+      "temp_max": 32.6,
+      "temp_min": 26.1,
       "chance_chuva": 49,
-      "condicao": "Parcialmente nublado"
+      "condicao": "Garoa fraca"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 33.3,
+      "temp_max": 33.6,
       "temp_min": 25.4,
       "chance_chuva": 8,
       "condicao": "Nublado"
@@ -1169,21 +1169,21 @@ window.PAINEL_DATA = {
       "temp_max": 29.9,
       "temp_min": 20.2,
       "chance_chuva": 100,
-      "condicao": "Garoa fraca"
+      "condicao": "Garoa"
     },
     {
       "cidade": "Teresópolis",
-      "temp_max": 29.4,
+      "temp_max": 29.5,
       "temp_min": 20.0,
       "chance_chuva": 100,
-      "condicao": "Trovoada"
+      "condicao": "Pancadas de chuva"
     }
   ],
   "noticias": [
     {
-      "titulo": "Jornalista detona contratação de Soteldo: “Piores negócios da história” - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLWNoNm9IZjFVZzZKbGlHRzNvM3JJc0prQUxBMDh3VWY2V3RwZ2VKcVRPMGRVZ0FFN2podE9qaURaSEVlVEd2VVpmWGI1bTIxeTh4NUNKVW1sNWNITU1VUGJydGxkN3c1eVc3UHZDUnhGQ0JXQkVKb0xYenVveVV3ZUtpUXEtTHJLWThtQTcxSHB4NGRma3pSUHBtcw?oc=5",
-      "data": "01/01 15:43"
+      "titulo": "Fluminense acerta permanência de Soteldo; veja quanto Santos receberá - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNE91ZUlDRW5hR21JQUFkbXQ5TnB3N1VveW9GY3BNcksyN0t6NDdEeHFWTTN4RFdXSnlQWk1kZ2dKT1hJekwwY0Y4S2Y4MFJ0OXBseVB1MDVCRjJmWHg1NC1XMUk3dkZnRGlrdVBPSjdvQmVTMWdldDAyZDdTTEpWNkRlZVhuSlNkLTFIbWhTd3M0YUU4dm42LXV4ZGdYWGF6b3NQb3JDZnNOenhXbEE?oc=5",
+      "data": "01/01 14:56"
     },
     {
       "titulo": "Soteldo permanece no Fluminense, que pagará mais R$ 11 milhões ao Santos - ge",
