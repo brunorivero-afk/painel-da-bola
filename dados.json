@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "31/12/2026 16:27",
+  "atualizado_em": "31/12/2026 22:08",
   "jogos": [
     {
       "sport": "futebol",
@@ -1155,7 +1155,7 @@
       "temp_max": 37.9,
       "temp_min": 26.5,
       "chance_chuva": 0,
-      "condicao": "Poucas nuvens"
+      "condicao": "Céu limpo"
     },
     {
       "cidade": "Araruama",
@@ -1166,7 +1166,7 @@
     },
     {
       "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 29.2,
+      "temp_max": 29.4,
       "temp_min": 19.9,
       "chance_chuva": 0,
       "condicao": "Céu limpo"
@@ -1181,29 +1181,29 @@
   ],
   "noticias": [
     {
-      "titulo": "Coritiba tem proposta recusada por Igor Rabello, do Fluminense - ge",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbG16YUJUY09fN2FrWnAwQ25CYklRTlA5TG41Q3hNVEFBSFE0bUxjUmFfTExmdVN4OHJVTFU5cldhTzRZLTQ1czRBeTZCOGtFVVdCQXc1bXl5dS1Pa090UXJ2bDE4QVBic0FmbDZWc003aTV6WlBHSVQzcnR0TGU2bjdybWMtYnNLQnZKMU5DaXVQXzNIZjI4LV9ZR1lPdW10Skg2bnN1TUVRMUZBRWpYRnBJbFpnTTFPVlHSAcgBQVVfeXFMTzIxenM2Yjhvb3M1SUI4eU4zZ0FlRmZQdlNqQlQ4aldSRlNiSFZHR09YdXBWZGlqRmNPNVg4cDczamxiUFg5SWZXRDJNZGpyX3NBTEZBeWZfN1dzeEVxOXF3MEM3VWRIbkhuYkF6YkM4MGpTeDNPTDNmdXJEb3NqcHhWM2Qydm9fNGpBWGJLTFl1bENRX2I2MmxoS0doQ0lraTdEN20weXlRMm94VmNkTmxsNmpReldCcVRzc1ZocFYxbktRMmhkTXc?oc=5",
-      "data": "31/12 18:45"
-    },
-    {
       "titulo": "Zagueiro do Fluminense rejeita proposta de clube da Série A - LANCE!",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEJEeGs0NTF4T2VMS1h5ODJoMWdFNHZZYzFuX2hqZTNTU0NUaFhLbkpBRDR6c0hXUFFtMWJURWtPRmVGOVAyZmRrclI2UGJNY3ktTkJhR3hyQ0RXUUN3Mk1Xd3lfaUhMSFRhakRlSWZHVng2S2hWTm1qRFhHYWVUNkxBWmZvOFRBY3VkVTdFb1daMU1MU3NGc2ZWSmZFdjBNNVE?oc=5",
       "data": "31/12 17:32"
     },
     {
-      "titulo": "Coritiba encaminha chegada de zagueiro revelação da base do Fluminense - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlVLTGhaSjRDd3prU3dCZXFJd0oyWnNvUTFVYXBQdkMtUXQ1SG1maVlTb1l0SWVjQURPejRUTkk4dll1aUZ5T19pTTZxYkNmN0xKMnhFRzZ2blhNbDMyQlRCNWlSZU5vVVo4ZDByb0Vydl9tNk9SR2pjRzMxS1RrY3pVYVl1YmdCdHpJcl94bWhKeGVZckVQM0thV1d0QWpRZV9sOHMzNUZqdW5UR2JCcE5n0gG3AUFVX3lxTFB1QTRzNlJvUkNMWWhhU3pvc0g1aEpDZlh4b004UGdjSWpRLVZfMm50SDZ4SnBQdWVnQVFNWEI1SHQ1TDhpdWJTTndOWTVYT0VIdUpVT09DcmFfOFdfUk95aDRNYzhpVGE4ajQ2TFVUNE5sQi1tQk5DWXBSWmk0U3lBVDNHVXFKZ1F1TkQ3eHFWNHpaOUo0WTFNTGxxek0xRXFtLW9fR21VUm5YUThoVjNfNXZsOGxWdw?oc=5",
-      "data": "31/12 15:54"
+      "titulo": "Igor Rabello recusa proposta de clube da Série A e quer seguir no Fluminense em 2027 - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRUYxal96X01abmtSdnhVZFJBVFVKRnp3U0tRejJtdmU1TjRIYVBwN0RkZUo2STU1OVp2V043dmpFRkU1U25FOWU4TThKYnBpdmU0aXZ3a0ZVRXQ3RlhNaG1LdFIwZkRNSHVhb1JWSDc1MWhMNlE5MTREMnhGcTFHWUczQnR3dklqeTBRYzQ0Wl9NaFJDdHFkaFEzRV9mTV9Qam1HOGYzdUJOUVUwUU91Zw?oc=5",
+      "data": "31/12 17:42"
     },
     {
-      "titulo": "Empresário afirma que Kevin Serna irá seguir no Fluminense em 2027 - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMXlzVmJnZEJfMmtyWTEybDNQQVVqb0RyR0VCV1NObG8wSXJ6MTJQQWpTdkFObVg0MHhqTUM0eWllQ0hmZUk1UnVfcXhLVUlveDZVeXF1dGxHb0JFRjdxRjFBQmdyV0padGpzQ1h2eU12X0RpTDhnNlNWai0wZ2ZsNWY4a0xIcXBkdGl4eUp6dE9MMUE1OVRpNzRkMFpRMGM3UHl0WmVaM2hkdEE0dXcxODhVR3lhTEUtS2pxd18xS2QwejRFMEltZNIBzgFBVV95cUxOYk54M0x0VVZLcFUyc09HYllLVjRFUlJSQ3pyUDFueVc3dDB0ZmNNYmZ2aG5qam5nak5WanNzdUp6Q3ZEdWVXN2ZXaExBRHFySWJhOHVDN3VORmpEOWxKN3FsRElVS25fS0tyMFZ6UW9oWERSMGl4VnNUd0RIal9RdVVWdUdEZnRaN1RMdVpEQzVFSU0wR2UtMHE2aU1ULTNJWkFBTi1EWmtCX0lqU2RBenp4QnVVRTFxWnEtNlFHTkF6SEhqQTlySldEcmNwUQ?oc=5",
-      "data": "30/12 16:21"
+      "titulo": "Proposta de outro clube coloca futuro de Igor Rabello no Fluminense em pauta - Terra",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZzUwanBCUzlaSXRCMlZTZ2Myd3VJaVlTZTQwc0dvem9KWG9SNXlMOTZiM2RPbmlMUERqbHpBeC1ZdzkxaGh0cm9zcy0tZjdEWGZsd2RrV2dnR1ZSemw1emFqUURBdjB6bUw1S3VmNXFRQmFlclZyeUozVjZiWXVHbGxHSDRqd3dhaXAwS2NPQXFUUjJpUWtUaTM1WjFlWnJEYTBDZW43b2d6VWJscV9PMHdSbkhIWEVPRC1WRU43WExaSkc2eHFYb1pHVFgtM2N6eEhybDNoejRyUEI1ZE9jQXVSNUJqbHdlV2MxWEl5VzVWbEpYRkI0WnM2OA?oc=5",
+      "data": "31/12 22:20"
     },
     {
-      "titulo": "E o Coritiba? Clube uruguaio consulta Joaquín Lavega e muda planos do Fluminense - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQLVJVSTdCaktMc0ZkMWZYcHcxelg4MXR5N3RDeUVXN0xQYS0xQWMydFFaWWdoT1RIUFZ3ZjBpcnZzTzNjRmdWMzNIRVd2ZUxQdkZUdkpsYm0xYWtSb0lGRFAzTzhJcHZEYlkzM1hRa2Rzaml5bVVrRUpBX0F2NjZ5dW90eE1sMHhnd04xOFdPNjlwSGtmdGdhekY4THVZREVpWjEyVExOVE9MSDBnc25MQzZCaEZva2VDQW5EQnNkTGhmZE15X3kwUmJjOXpmTlZJcjBOR1gtV05RMk9pbURCcjFIU2h2NnVwbEMzY3hKZUpTTVZvSTFyR2t6OA?oc=5",
-      "data": "30/12 22:05"
+      "titulo": "Ganso se despede e lamenta saída do Fluminense: \"Nem tudo depende da nossa vontade\" - ge",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUVZ5Vm1vNlVsVjNhalRqbFdIM2xMV3ZDZndUdWp2WXZCV3hiMGFMZ21uTjRkZDJQUUN5QjZWczJsYkMya1d6bkMtMzRRRTl4OXpoNmNfZG9CRkxoZVhOUEpCcnJValZaQTRzczl5cFhkUTZxUjM2OW9LejB0X1BUaXdmYTBIVnV3N2dCR2hJMGFmQV9qVzlLREdxczB5T3NCdjg1Ry1tT1o1czZnUHVUakplSXlVVnBpRW9PaEprZFROdUF4NVJkQVcyWnlzeVVBTWJNSlVjR1Z0LWhoZlRUcjFn0gHwAUFVX3lxTFBQSUF3dFJEQmRaYnlLUHZkSDlZbWR5YWtfd0pMUUkwYzJ4cHpiU2tadzVHM2I1a2VOTnBYemN4Q0pRSHZXNURlZmhHVEJzQ01iUldHQ2lTTkdiVTBpbkNRR2ZWUUFvYm56enpCQnB6R0pDbURYUUYwdHZ0Q1c4blROaVhVUHdFS0VIZGpPUjJySUdUQ0dZQ0Z0UXh3RS1nM3pvd0VLdXNzQXpjaDlINmVfcWJ5MFJXYVB4UUJPUTZNUkhRXzVYcWZibk5PN3pxeEtRRUU4aW12YnY5cnpSMVJKSUcxS3dmYks0TktiNXd3Tw?oc=5",
+      "data": "31/12 19:23"
+    },
+    {
+      "titulo": "Ganso lamenta saída do Fluminense no dia da sua despedida: ‘Nem tudo depende da nossa vontade’ - Terra",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMS1RMXcyN2lSQjhwU0RIUEtRbFFxTVBFaWZrYUZQeFV0RTdPVnFKVll5aEUybFkwQS1iZ0VfT3dyTVNobVJ3THdrLWtQTEhtNm5ybTRrOUNiUnhVSGxWX2NPVFA1LVZRSDVpd3pmQjg0SGZUWDJHcWl4X1p4M0pOM1gzRlFrSzZYcjI4WmVLRGo2a3J5RUQ0Q3E5WjBhTzNNLXNyN1kzalhUaDRxbWlQbXA3WEV1NTJ0SVg1OUxwdDhNNVpfVWRkRVQ2YWk3N3EwRThFWGpib1hCdS00UkloYVFSbzFaUlpZNDUwc0hGbFN1aDN2eEpkeDJCTm1vSUF5eE9sYkdkSDJ0MTg?oc=5",
+      "data": "31/12 22:58"
     }
   ],
   "avisos": [
