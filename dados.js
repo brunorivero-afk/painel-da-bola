@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "01/01/2027 20:11",
+  "atualizado_em": "02/01/2027 01:39",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,58 +1152,58 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 32.6,
-      "temp_min": 26.1,
-      "chance_chuva": 49,
+      "temp_max": 30.6,
+      "temp_min": 25.6,
+      "chance_chuva": 38,
       "condicao": "Garoa fraca"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 33.6,
-      "temp_min": 25.4,
-      "chance_chuva": 8,
-      "condicao": "Nublado"
-    },
-    {
-      "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 29.9,
-      "temp_min": 20.2,
-      "chance_chuva": 100,
+      "temp_max": 29.2,
+      "temp_min": 24.1,
+      "chance_chuva": 90,
       "condicao": "Garoa"
     },
     {
-      "cidade": "Teresópolis",
-      "temp_max": 29.5,
-      "temp_min": 20.0,
+      "cidade": "Itaipava (Petrópolis)",
+      "temp_max": 28.6,
+      "temp_min": 19.7,
       "chance_chuva": 100,
-      "condicao": "Pancadas de chuva"
+      "condicao": "Trovoada"
+    },
+    {
+      "cidade": "Teresópolis",
+      "temp_max": 27.2,
+      "temp_min": 19.0,
+      "chance_chuva": 78,
+      "condicao": "Garoa forte"
     }
   ],
   "noticias": [
-    {
-      "titulo": "Fluminense acerta permanência de Soteldo; veja quanto Santos receberá - LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNE91ZUlDRW5hR21JQUFkbXQ5TnB3N1VveW9GY3BNcksyN0t6NDdEeHFWTTN4RFdXSnlQWk1kZ2dKT1hJekwwY0Y4S2Y4MFJ0OXBseVB1MDVCRjJmWHg1NC1XMUk3dkZnRGlrdVBPSjdvQmVTMWdldDAyZDdTTEpWNkRlZVhuSlNkLTFIbWhTd3M0YUU4dm42LXV4ZGdYWGF6b3NQb3JDZnNOenhXbEE?oc=5",
-      "data": "01/01 14:56"
-    },
     {
       "titulo": "Soteldo permanece no Fluminense, que pagará mais R$ 11 milhões ao Santos - ge",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdUp4OHlrQXVSOTFSbmx4Y3liLUJjSFU2bzJtQlBkV1BOd2YwNEpVNDhjV1FvSnExUlZ0YUROZjdka2NBN2ZXYTJyT1U3NFpEZVhtWkY2NGFXNnlVaHNXWTF5TXd4LVdCX1JFOExiSUs2ZXhKNldhRmtLekFMZmRnOE05LTBNbkV4NnR6TW9hV0VRczJmaWZqMnRkVWN1UmNvaVpYZzNCSlN5RXZUUHlLNmxVU29fWkJPSlBVWGxuOWM0WDBJeVBwbmJoS2pnaktnalpNRFhGRHjSAecBQVVfeXFMUG9QcHZEalhtTXZjZFR3Qzh0eEZnV0ZFYkVZVEkzNFc4cElqbDNrVEZtU0pLc0QxTzY5WW5QbjFZSDlRTG1OSEpmcDNlZk81YlRReTlzOGlaZHlLdE95NFViZkM2QmhnYzR3b0hubDBkWklUZXFYR25tclVONjIwZXdNTGVCaWMtQVNGcm11LWhQMjhuUkpvWkQzc1otRzFDOThzV0gxcEVCd2JTLXRxbU56U0p4OWs3OUlKSWwySWxMTzlSa3pJNFB6eGoxRmtWbnlKXzA2eVJKTjdtdWVxRXBMNjF4UkRB?oc=5",
       "data": "01/01 11:12"
     },
     {
-      "titulo": "Sem vender Soteldo, Fluminense terá de pagar R$ 11 milhões ao Santos - iG Esportes",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQazh6RW02cjlCX29uTERnVFJaUW5BVEpCZ29BZ01rSGNobFZuYm9GM21MWDlnbUxSakRPdmlCTVdOV0xNa2IyZEJVVU1Cd0cxY24xMThhZlhJUHNpOHRjQ0p0Z0NfWnVKRXg5dkFjRGZubXNZcG51eXpBYXdWcUgyNEd1SlRHcWRjY2FYOExkXzMyN1hkRTNUMGdRaXViRFUxM1JzN3Y4RjZsSDZLOGhxYVlJbVpvLUxfOXNrLVhfNUsxNDJ3dVNpUdIBzgFBVV95cUxOTUJSVXZ2end3RExGb0JKSkNrQXU1Yi1RSlRwNjdfVko5WEc0S3p6bG1IRWgzQW1TZ3g0T09RUVpOYmJrR2hFTS1iU09CMVltSVR4azBhZDlYOFhiZlRRcE9mYmI2TlV3SGJJN21xVXUwcFdwRHFPeHdpWVZQZzVmbjJIYjQ0RzY5T3p3bEg1YjhfejZjVUxRLXdfS1ZaS0JBVEU4eEZBRlBlcThQRjUxaENmTjBRUzJReWswWnV3S3dDamp1OTl2WHM3YWQtQQ?oc=5",
-      "data": "01/01 15:52"
+      "titulo": "Fluminense acerta permanência de Soteldo; veja quanto Santos receberá - LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNE91ZUlDRW5hR21JQUFkbXQ5TnB3N1VveW9GY3BNcksyN0t6NDdEeHFWTTN4RFdXSnlQWk1kZ2dKT1hJekwwY0Y4S2Y4MFJ0OXBseVB1MDVCRjJmWHg1NC1XMUk3dkZnRGlrdVBPSjdvQmVTMWdldDAyZDdTTEpWNkRlZVhuSlNkLTFIbWhTd3M0YUU4dm42LXV4ZGdYWGF6b3NQb3JDZnNOenhXbEE?oc=5",
+      "data": "01/01 14:56"
+    },
+    {
+      "titulo": "Resumo do Dia: Situação de Freytes, valor final da contratação de Soteldo e ex-Flu novo CEO de rival (01/01) - NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMWlhN296dmxEemtqQ3N2RzdIWktmYXNnZnRUa29GVGpSOVExT2FlYm1QeFd2N0VKWFhIMzRLUnhEZE5tR1pnaWpGWm5QcDRHaWlhRm14bDExSEVRTHZJYm9nSGJ3Tk5DTkxBVHRoOEMtYlpsQjhDNHN1VWNKam1nYnFxZ2lrUFZWUjJSMXJ0ZnplR3JlM242WWhsTnlmSVl2clFTeTZDY3Y2eVlPZEhabVJlNzYwazN6cHdsbTRnOC1vdVVJVFo4X2ptUQ?oc=5",
+      "data": "02/01 00:51"
+    },
+    {
+      "titulo": "Ganso publica despedida do Fluminense e revela sentimento sobre fim do ciclo - CartaCapital",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVBwZ2p2NW9fMmdoeno0UmtaZlZvSXVCdVBvTDZpSWJmSTFiZjFQYWlLazNwVXZEdGlpNGllQUhwdFJCOVVVWmtNcUdObHBrZXRWLVBCM0JOZURucTd0U1ItWFJHVFVCS2xLYUgxb1pfNnhULXpCVS1JcklodnNnVFJFdUZLLXBWR2RzRF8wa3pSSUJhcGExZmlJTGtLUEFhZE1CcWoyaDVER05DUTRPb2hSR1lUV3pm?oc=5",
+      "data": "31/12 22:13"
     },
     {
       "titulo": "Ganso se despede e lamenta saída do Fluminense: \"Nem tudo depende da nossa vontade\" - ge",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUVZ5Vm1vNlVsVjNhalRqbFdIM2xMV3ZDZndUdWp2WXZCV3hiMGFMZ21uTjRkZDJQUUN5QjZWczJsYkMya1d6bkMtMzRRRTl4OXpoNmNfZG9CRkxoZVhOUEpCcnJValZaQTRzczl5cFhkUTZxUjM2OW9LejB0X1BUaXdmYTBIVnV3N2dCR2hJMGFmQV9qVzlLREdxczB5T3NCdjg1Ry1tT1o1czZnUHVUakplSXlVVnBpRW9PaEprZFROdUF4NVJkQVcyWnlzeVVBTWJNSlVjR1Z0LWhoZlRUcjFn0gHwAUFVX3lxTFBQSUF3dFJEQmRaYnlLUHZkSDlZbWR5YWtfd0pMUUkwYzJ4cHpiU2tadzVHM2I1a2VOTnBYemN4Q0pRSHZXNURlZmhHVEJzQ01iUldHQ2lTTkdiVTBpbkNRR2ZWUUFvYm56enpCQnB6R0pDbURYUUYwdHZ0Q1c4blROaVhVUHdFS0VIZGpPUjJySUdUQ0dZQ0Z0UXh3RS1nM3pvd0VLdXNzQXpjaDlINmVfcWJ5MFJXYVB4UUJPUTZNUkhRXzVYcWZibk5PN3pxeEtRRUU4aW12YnY5cnpSMVJKSUcxS3dmYks0TktiNXd3Tw?oc=5",
       "data": "31/12 19:23"
-    },
-    {
-      "titulo": "Ganso lamenta saída do Fluminense no dia da sua despedida: ‘Nem tudo depende da nossa vontade’ - Terra",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMS1RMXcyN2lSQjhwU0RIUEtRbFFxTVBFaWZrYUZQeFV0RTdPVnFKVll5aEUybFkwQS1iZ0VfT3dyTVNobVJ3THdrLWtQTEhtNm5ybTRrOUNiUnhVSGxWX2NPVFA1LVZRSDVpd3pmQjg0SGZUWDJHcWl4X1p4M0pOM1gzRlFrSzZYcjI4WmVLRGo2a3J5RUQ0Q3E5WjBhTzNNLXNyN1kzalhUaDRxbWlQbXA3WEV1NTJ0SVg1OUxwdDhNNVpfVWRkRVQ2YWk3N3EwRThFWGpib1hCdS00UkloYVFSbzFaUlpZNDUwc0hGbFN1aDN2eEpkeDJCTm1vSUF5eE9sYkdkSDJ0MTg?oc=5",
-      "data": "31/12 22:58"
     }
   ],
   "avisos": [
