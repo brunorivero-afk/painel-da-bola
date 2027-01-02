@@ -1,5 +1,5 @@
 window.PAINEL_DATA = {
-  "atualizado_em": "02/01/2027 01:39",
+  "atualizado_em": "02/01/2027 08:55",
   "jogos": [
     {
       "sport": "futebol",
@@ -1152,48 +1152,48 @@ window.PAINEL_DATA = {
   "clima": [
     {
       "cidade": "Rio de Janeiro",
-      "temp_max": 30.6,
-      "temp_min": 25.6,
-      "chance_chuva": 38,
-      "condicao": "Garoa fraca"
+      "temp_max": 30.4,
+      "temp_min": 24.5,
+      "chance_chuva": 92,
+      "condicao": "Nublado"
     },
     {
       "cidade": "Araruama",
-      "temp_max": 29.2,
+      "temp_max": 29.9,
       "temp_min": 24.1,
-      "chance_chuva": 90,
-      "condicao": "Garoa"
-    },
-    {
-      "cidade": "Itaipava (Petrópolis)",
-      "temp_max": 28.6,
-      "temp_min": 19.7,
-      "chance_chuva": 100,
+      "chance_chuva": 51,
       "condicao": "Trovoada"
     },
     {
+      "cidade": "Itaipava (Petrópolis)",
+      "temp_max": 28.4,
+      "temp_min": 19.4,
+      "chance_chuva": 94,
+      "condicao": "Garoa"
+    },
+    {
       "cidade": "Teresópolis",
-      "temp_max": 27.2,
-      "temp_min": 19.0,
-      "chance_chuva": 78,
+      "temp_max": 27.0,
+      "temp_min": 18.9,
+      "chance_chuva": 80,
       "condicao": "Garoa forte"
     }
   ],
   "noticias": [
-    {
-      "titulo": "Soteldo permanece no Fluminense, que pagará mais R$ 11 milhões ao Santos - ge",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdUp4OHlrQXVSOTFSbmx4Y3liLUJjSFU2bzJtQlBkV1BOd2YwNEpVNDhjV1FvSnExUlZ0YUROZjdka2NBN2ZXYTJyT1U3NFpEZVhtWkY2NGFXNnlVaHNXWTF5TXd4LVdCX1JFOExiSUs2ZXhKNldhRmtLekFMZmRnOE05LTBNbkV4NnR6TW9hV0VRczJmaWZqMnRkVWN1UmNvaVpYZzNCSlN5RXZUUHlLNmxVU29fWkJPSlBVWGxuOWM0WDBJeVBwbmJoS2pnaktnalpNRFhGRHjSAecBQVVfeXFMUG9QcHZEalhtTXZjZFR3Qzh0eEZnV0ZFYkVZVEkzNFc4cElqbDNrVEZtU0pLc0QxTzY5WW5QbjFZSDlRTG1OSEpmcDNlZk81YlRReTlzOGlaZHlLdE95NFViZkM2QmhnYzR3b0hubDBkWklUZXFYR25tclVONjIwZXdNTGVCaWMtQVNGcm11LWhQMjhuUkpvWkQzc1otRzFDOThzV0gxcEVCd2JTLXRxbU56U0p4OWs3OUlKSWwySWxMTzlSa3pJNFB6eGoxRmtWbnlKXzA2eVJKTjdtdWVxRXBMNjF4UkRB?oc=5",
-      "data": "01/01 11:12"
-    },
     {
       "titulo": "Fluminense acerta permanência de Soteldo; veja quanto Santos receberá - LANCE!",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNE91ZUlDRW5hR21JQUFkbXQ5TnB3N1VveW9GY3BNcksyN0t6NDdEeHFWTTN4RFdXSnlQWk1kZ2dKT1hJekwwY0Y4S2Y4MFJ0OXBseVB1MDVCRjJmWHg1NC1XMUk3dkZnRGlrdVBPSjdvQmVTMWdldDAyZDdTTEpWNkRlZVhuSlNkLTFIbWhTd3M0YUU4dm42LXV4ZGdYWGF6b3NQb3JDZnNOenhXbEE?oc=5",
       "data": "01/01 14:56"
     },
     {
-      "titulo": "Resumo do Dia: Situação de Freytes, valor final da contratação de Soteldo e ex-Flu novo CEO de rival (01/01) - NETFLU",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMWlhN296dmxEemtqQ3N2RzdIWktmYXNnZnRUa29GVGpSOVExT2FlYm1QeFd2N0VKWFhIMzRLUnhEZE5tR1pnaWpGWm5QcDRHaWlhRm14bDExSEVRTHZJYm9nSGJ3Tk5DTkxBVHRoOEMtYlpsQjhDNHN1VWNKam1nYnFxZ2lrUFZWUjJSMXJ0ZnplR3JlM242WWhsTnlmSVl2clFTeTZDY3Y2eVlPZEhabVJlNzYwazN6cHdsbTRnOC1vdVVJVFo4X2ptUQ?oc=5",
-      "data": "02/01 00:51"
+      "titulo": "Soteldo permanece no Fluminense, que pagará mais R$ 11 milhões ao Santos - ge",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdUp4OHlrQXVSOTFSbmx4Y3liLUJjSFU2bzJtQlBkV1BOd2YwNEpVNDhjV1FvSnExUlZ0YUROZjdka2NBN2ZXYTJyT1U3NFpEZVhtWkY2NGFXNnlVaHNXWTF5TXd4LVdCX1JFOExiSUs2ZXhKNldhRmtLekFMZmRnOE05LTBNbkV4NnR6TW9hV0VRczJmaWZqMnRkVWN1UmNvaVpYZzNCSlN5RXZUUHlLNmxVU29fWkJPSlBVWGxuOWM0WDBJeVBwbmJoS2pnaktnalpNRFhGRHjSAecBQVVfeXFMUG9QcHZEalhtTXZjZFR3Qzh0eEZnV0ZFYkVZVEkzNFc4cElqbDNrVEZtU0pLc0QxTzY5WW5QbjFZSDlRTG1OSEpmcDNlZk81YlRReTlzOGlaZHlLdE95NFViZkM2QmhnYzR3b0hubDBkWklUZXFYR25tclVONjIwZXdNTGVCaWMtQVNGcm11LWhQMjhuUkpvWkQzc1otRzFDOThzV0gxcEVCd2JTLXRxbU56U0p4OWs3OUlKSWwySWxMTzlSa3pJNFB6eGoxRmtWbnlKXzA2eVJKTjdtdWVxRXBMNjF4UkRB?oc=5",
+      "data": "01/01 11:12"
+    },
+    {
+      "titulo": "Sem vender Soteldo, Fluminense terá de pagar R$ 11 milhões ao Santos - iG Esportes",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQazh6RW02cjlCX29uTERnVFJaUW5BVEpCZ29BZ01rSGNobFZuYm9GM21MWDlnbUxSakRPdmlCTVdOV0xNa2IyZEJVVU1Cd0cxY24xMThhZlhJUHNpOHRjQ0p0Z0NfWnVKRXg5dkFjRGZubXNZcG51eXpBYXdWcUgyNEd1SlRHcWRjY2FYOExkXzMyN1hkRTNUMGdRaXViRFUxM1JzN3Y4RjZsSDZLOGhxYVlJbVpvLUxfOXNrLVhfNUsxNDJ3dVNpUdIBzgFBVV95cUxOTUJSVXZ2end3RExGb0JKSkNrQXU1Yi1RSlRwNjdfVko5WEc0S3p6bG1IRWgzQW1TZ3g0T09RUVpOYmJrR2hFTS1iU09CMVltSVR4azBhZDlYOFhiZlRRcE9mYmI2TlV3SGJJN21xVXUwcFdwRHFPeHdpWVZQZzVmbjJIYjQ0RzY5T3p3bEg1YjhfejZjVUxRLXdfS1ZaS0JBVEU4eEZBRlBlcThQRjUxaENmTjBRUzJReWswWnV3S3dDamp1OTl2WHM3YWQtQQ?oc=5",
+      "data": "01/01 15:52"
     },
     {
       "titulo": "Ganso publica despedida do Fluminense e revela sentimento sobre fim do ciclo - CartaCapital",
